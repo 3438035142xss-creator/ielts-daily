@@ -1,83 +1,83 @@
 {
-  "date": "2026-11-22",
-  "weekday": "Sunday",
-  "generatedAt": "2026-11-22T05:24:47.429Z",
+  "date": "2026-11-23",
+  "weekday": "Monday",
+  "generatedAt": "2026-11-23T06:01:30.872Z",
   "word": {
-    "word": "meticulous",
-    "phonetic": "/məˈtɪkjələs/",
+    "word": "ubiquitous",
+    "phonetic": "/juːˈbɪkwɪtəs/",
     "partOfSpeech": "adj.",
-    "definition": "极注意细节的；严谨的",
-    "example": "The researcher was meticulous in recording every experimental detail.",
-    "exampleTranslation": "这位研究员在记录每一个实验细节时都极为严谨。",
+    "definition": "无处不在的；普遍存在的",
+    "example": "Smartphones have become ubiquitous in modern society.",
+    "exampleTranslation": "智能手机在现代社会中已变得无处不在。",
     "ieltsLevel": "7+",
     "priority": "high",
     "movieQuote": {
-      "quote": "I've always been meticulous about my work.",
-      "movie": "The Bourne Identity",
-      "year": 2002,
-      "character": "Jason Bourne"
+      "quote": "Surveillance is ubiquitous in this city.",
+      "movie": "The Dark Knight",
+      "year": 2008,
+      "character": "Lucius Fox"
     },
-    "youglish": "https://youglish.com/getbyword?q=meticulous"
+    "youglish": "https://youglish.com/getbyword?q=ubiquitous"
   },
   "grammar": {
-    "title": "强调句型",
-    "category": "特殊句式",
-    "explanation": "强调句用于突出句中某一部分，结构为It is/was + 被强调部分 + that/who + 句子其余部分。",
-    "structure": "It is/was + 强调部分 + that/who + 其余",
+    "title": "比较级与最高级",
+    "category": "形容词副词",
+    "explanation": "比较级用于两者比较，最高级用于三者及以上。比较级前可用much, far, a lot, even, still等修饰；最高级前通常加the。",
+    "structure": "more + 多音节形容词; 形容词-er + than; the + 最高级",
     "examples": [
       {
-        "sentence": "It was in 2008 that the Olympics were held in Beijing.",
-        "translation": "正是在2008年奥运会在北京举办。",
-        "note": "强调时间状语"
+        "sentence": "Urban residents face significantly more pressure than rural dwellers.",
+        "translation": "城市居民面临比农村居民大得多的压力。",
+        "note": "more + 多音节词"
       },
       {
-        "sentence": "It is the government that should take responsibility.",
-        "translation": "正是政府应当承担责任。",
-        "note": "强调主语"
+        "sentence": "This is the most challenging task I have ever undertaken.",
+        "translation": "这是我承担过的最具挑战性的任务。",
+        "note": "最高级"
       }
     ],
-    "ieltsTip": "雅思口语Part 3和写作中使用强调句，可让观点表达更有力。"
+    "ieltsTip": "雅思写作Task 1比较数据时，比较级是核心工具，注意修饰词的使用以体现精确度。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Technology",
+    "topic": "Urbanization",
     "questions": [
-      "How has technology affected the way people communicate?",
-      "Do you think social media brings people closer or pushes them apart?",
-      "What are the potential dangers of over-reliance on technology?",
-      "How should children be introduced to technology?"
+      "What are the advantages and disadvantages of living in a big city?",
+      "How can cities become more livable?",
+      "Do you think urbanization will continue in the future?",
+      "What challenges do rural areas face as cities grow?"
     ],
-    "sampleAnswer": "Technology has fundamentally transformed communication, making it instantaneous and borderless, yet arguably more superficial. Social media is a classic double-edged sword: it enables us to maintain connections across vast distances, but it can also foster shallow interactions and social comparison, sometimes leaving users feeling more isolated than connected. Over-reliance on technology poses genuine risks, including diminished face-to-face communication skills, shortened attention spans, and privacy concerns stemming from the constant data collection. When introducing children to technology, I believe a balanced and gradual approach is essential—parents should set clear boundaries on screen time, actively engage with their children during digital activities, and ensure that technology serves as a tool for learning rather than a substitute for human interaction or outdoor play.",
+    "sampleAnswer": "Living in a metropolis offers undeniable advantages: access to quality healthcare, diverse educational opportunities, and vibrant cultural life. However, these benefits come at a cost—sky-high housing prices, severe traffic congestion, and deteriorating air quality are common grievances. To make cities more livable, urban planners should prioritize green spaces, efficient public transportation, and sustainable architecture that reduces energy consumption. Urbanization will almost certainly continue, driven by economic opportunities and demographic shifts, but the challenge lies in managing this growth responsibly. As cities expand, rural areas face the dual threat of brain drain and economic decline, as young, educated individuals migrate in search of better prospects. Addressing this imbalance requires targeted policies that promote rural development and ensure equitable resource distribution.",
     "keywords": [
-      "instantaneous",
-      "borderless",
-      "superficial",
-      "diminished",
-      "substitute"
+      "metropolis",
+      "vibrant",
+      "deteriorating",
+      "brain drain",
+      "equitable"
     ],
-    "tips": "科技话题常用利弊对比，注意使用转折连词。"
+    "tips": "城市话题常用因果分析，注意使用专业词汇。"
   },
   "news": [
     {
-      "title": "From Karakoram to Arabian Sea, Ep. 9: New Roads, New Opportunities",
-      "description": "From Karakoram to Arabian Sea, Ep. 9: New Roads, New Opportunities",
-      "link": "https://news.cgtn.com/news/2026-11-21/From-Karakoram-to-Arabian-Sea-Ep-9-New-Roads-New-Opportunities-1SfIIUGLfMY/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Experts: One-China principle unshakable, 'Taiwan independence' doomed",
+      "description": "The recent meeting between the heads of state of China and the United States and the China-Russia-US summit have sent a clear message: the Taiwan question is at the heart of China's core interests and",
+      "link": "https://news.cgtn.com/news/2026-11-22/Experts-One-China-principle-unshakable-Taiwan-independence-doomed-1SgSzqUxqEM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "What a historic trilateral meeting means to the world",
-      "description": "The China-Russia-US trilateral meeting sends a positive signal to the world and carries significant implications for the regional and broader global community, international experts say.",
-      "link": "https://news.cgtn.com/news/2026-11-21/What-a-historic-trilateral-meeting-means-to-the-world-1SfmGLCdn8s/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Rescuers say 3 killed, dozens missing after Indonesia factory fire",
+      "description": "Rescuers say 3 killed, dozens missing after Indonesia factory fire",
+      "link": "https://news.cgtn.com/news/2026-11-22/news-1Sh1Lh8OCHK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "John Lee outlines Hong Kong's development priorities",
-      "description": "John Lee outlines Hong Kong's development priorities",
-      "link": "https://news.cgtn.com/news/2026-11-19/John-Lee-outlines-Hong-Kong-s-development-priorities-1ScEFFKV0ME/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "El Salvador, Haitian forces launch joint anti-gang military operation",
+      "description": "El Salvador, Haitian forces launch joint anti-gang military operation",
+      "link": "https://newsus.cgtn.com/news/2026-11-21/El-Salvador-Haitian-forces-launch-joint-anti-gang-military-operation-1SeZHhuHqlq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Top Drug Kingpin Is Captured by Mexican Army as Gunfire Erupts",
-      "description": "The arrest of Fausto Isidro Meza Flores, who is known as El Chapo Isidro and was one of the F.B.I.’s 10 most wanted, was a victory for the Mexican government.",
-      "link": "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html",
+      "title": "China’s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
+      "description": "China’s espionage agency has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector, officials say.",
+      "link": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Catherine, Princess of Wales, Documents Life With Cancer in BBC Film",
-      "description": "“Cancer does change you,” Catherine, who is in remission, says in a trailer for the film. It will be released this month.",
-      "link": "https://www.nytimes.com/2026/11/21/world/europe/princess-kate-bbc-cancer-film.html",
+      "title": "Canada’s Boreal Forest Is Reshaped by Logging and Climate Change",
+      "description": "Canada has framed the preservation of its boreal forest as a model for the world, but commercial logging combined with climate change is inflicting severe damage.",
+      "link": "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Pentagon Issued Memo Limiting ‘Social Activities’ With Canadian Military",
-      "description": "The latest salvo in the fraught U.S. relationship with Canada has not affected their vast joint military operation, including the shared airspace command, NORAD.",
-      "link": "https://www.nytimes.com/2026/11/21/world/canada/defense-department-canada-military-trump.html",
+      "title": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
+      "description": "U.S. and Mexican authorities shared intelligence for weeks to track Fausto Isidro Meza Flores, a drug cartel leader that a U.S. official called the most dangerous man in Mexico.",
+      "link": "https://www.nytimes.com/2026/11/21/world/americas/mexico-captures-drug-kingpin.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-      "description": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Longest-ever UN climate talks end with no deal as deep divisions exposed",
+      "description": "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Russia-bound ship attacked in Gulf of Finland",
-      "description": "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel.",
-      "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&amp;at_campaign=rss",
+      "title": "What's next after no deal at COP31 climate talks?",
+      "description": "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end.",
+      "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-      "description": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
+      "description": "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 1,
-    "grammarIndex": 7,
-    "speakingIndex": 13,
+    "wordIndex": 2,
+    "grammarIndex": 8,
+    "speakingIndex": 14,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 1,
+    "wordPriorityPosition": 2,
     "wordPriorityTotal": 18
   }
 }
