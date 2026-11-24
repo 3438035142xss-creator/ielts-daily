@@ -1,83 +1,83 @@
 {
-  "date": "2026-11-23",
-  "weekday": "Monday",
-  "generatedAt": "2026-11-23T06:01:30.872Z",
+  "date": "2026-11-24",
+  "weekday": "Tuesday",
+  "generatedAt": "2026-11-24T08:41:29.656Z",
   "word": {
-    "word": "ubiquitous",
-    "phonetic": "/juːˈbɪkwɪtəs/",
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
     "partOfSpeech": "adj.",
-    "definition": "无处不在的；普遍存在的",
-    "example": "Smartphones have become ubiquitous in modern society.",
-    "exampleTranslation": "智能手机在现代社会中已变得无处不在。",
-    "ieltsLevel": "7+",
+    "definition": "务实的；实用主义的",
+    "example": "We need a pragmatic approach to solve this complex problem.",
+    "exampleTranslation": "我们需要一种务实的方法来解决这个复杂问题。",
+    "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "Surveillance is ubiquitous in this city.",
-      "movie": "The Dark Knight",
-      "year": 2008,
-      "character": "Lucius Fox"
+      "quote": "We must be pragmatic about our chances.",
+      "movie": "The Martian",
+      "year": 2015,
+      "character": "Mark Watney"
     },
-    "youglish": "https://youglish.com/getbyword?q=ubiquitous"
+    "youglish": "https://youglish.com/getbyword?q=pragmatic"
   },
   "grammar": {
-    "title": "比较级与最高级",
-    "category": "形容词副词",
-    "explanation": "比较级用于两者比较，最高级用于三者及以上。比较级前可用much, far, a lot, even, still等修饰；最高级前通常加the。",
-    "structure": "more + 多音节形容词; 形容词-er + than; the + 最高级",
+    "title": "情态动词表推测",
+    "category": "情态动词",
+    "explanation": "must/may/might/could/can't + 动词原形表示对现在的推测；加have + 过去分词表示对过去的推测。",
+    "structure": "must/may/might/can't + have + 过去分词",
     "examples": [
       {
-        "sentence": "Urban residents face significantly more pressure than rural dwellers.",
-        "translation": "城市居民面临比农村居民大得多的压力。",
-        "note": "more + 多音节词"
+        "sentence": "He must have missed the train, for he hasn't arrived yet.",
+        "translation": "他肯定没赶上火车，因为他还没到。",
+        "note": "must have done表肯定推测"
       },
       {
-        "sentence": "This is the most challenging task I have ever undertaken.",
-        "translation": "这是我承担过的最具挑战性的任务。",
-        "note": "最高级"
+        "sentence": "She can't have finished the work so quickly.",
+        "translation": "她不可能这么快就完成工作。",
+        "note": "can't have done表否定推测"
       }
     ],
-    "ieltsTip": "雅思写作Task 1比较数据时，比较级是核心工具，注意修饰词的使用以体现精确度。"
+    "ieltsTip": "雅思阅读推理题中，理解情态动词的推测含义有助于准确判断作者态度。"
   },
   "speaking": {
-    "part": "Part 3",
-    "topic": "Urbanization",
+    "part": "Part 1",
+    "topic": "Music",
     "questions": [
-      "What are the advantages and disadvantages of living in a big city?",
-      "How can cities become more livable?",
-      "Do you think urbanization will continue in the future?",
-      "What challenges do rural areas face as cities grow?"
+      "What kind of music do you like?",
+      "Do you play any musical instruments?",
+      "How often do you listen to music?",
+      "Has your taste in music changed over the years?"
     ],
-    "sampleAnswer": "Living in a metropolis offers undeniable advantages: access to quality healthcare, diverse educational opportunities, and vibrant cultural life. However, these benefits come at a cost—sky-high housing prices, severe traffic congestion, and deteriorating air quality are common grievances. To make cities more livable, urban planners should prioritize green spaces, efficient public transportation, and sustainable architecture that reduces energy consumption. Urbanization will almost certainly continue, driven by economic opportunities and demographic shifts, but the challenge lies in managing this growth responsibly. As cities expand, rural areas face the dual threat of brain drain and economic decline, as young, educated individuals migrate in search of better prospects. Addressing this imbalance requires targeted policies that promote rural development and ensure equitable resource distribution.",
+    "sampleAnswer": "I have rather eclectic taste in music, but if I had to choose, I'd say I'm drawn to indie folk and classical music. I find the acoustic melodies of folk music deeply soothing, while classical compositions offer a kind of intellectual stimulation that few other genres can match. Although I don't play any instruments proficiently, I taught myself a bit of guitar during college. Music accompanies me throughout the day—I usually listen while commuting, working, or unwinding before bed. My taste has definitely evolved over time; as a teenager, I was obsessed with pop and rock, but as I've matured, I've developed an appreciation for more nuanced and sophisticated musical forms.",
     "keywords": [
-      "metropolis",
-      "vibrant",
-      "deteriorating",
-      "brain drain",
-      "equitable"
+      "eclectic",
+      "drawn to",
+      "soothing",
+      "proficiently",
+      "nuanced"
     ],
-    "tips": "城市话题常用因果分析，注意使用专业词汇。"
+    "tips": "谈论喜好时使用程度副词，体现表达的精准。"
   },
   "news": [
     {
-      "title": "Experts: One-China principle unshakable, 'Taiwan independence' doomed",
-      "description": "The recent meeting between the heads of state of China and the United States and the China-Russia-US summit have sent a clear message: the Taiwan question is at the heart of China's core interests and",
-      "link": "https://news.cgtn.com/news/2026-11-22/Experts-One-China-principle-unshakable-Taiwan-independence-doomed-1SgSzqUxqEM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "COP31 closing session ends, outcome document expected over weekend",
+      "description": "COP31 closing session ends, outcome document expected over weekend",
+      "link": "https://news.cgtn.com/news/2026-11-22/COP31-closing-session-ends-outcome-document-expected-over-weekend-1SgQGdQrFGE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Rescuers say 3 killed, dozens missing after Indonesia factory fire",
-      "description": "Rescuers say 3 killed, dozens missing after Indonesia factory fire",
-      "link": "https://news.cgtn.com/news/2026-11-22/news-1Sh1Lh8OCHK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "IRGC targets US radars in Bahrain as Trump seeks 'permanent deal'",
+      "description": "US President Donald Trump told Fox News on Saturday that he wants a \"permanent\" deal that stops Iran from getting a nuclear weapon. He said Iranian officials are \"very, very difficult.\"",
+      "link": "https://news.cgtn.com/news/2026-11-22/IRGC-targets-US-radars-in-Bahrain-as-Trump-seeks-permanent-deal--1SgRClAT5x6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "El Salvador, Haitian forces launch joint anti-gang military operation",
-      "description": "El Salvador, Haitian forces launch joint anti-gang military operation",
-      "link": "https://newsus.cgtn.com/news/2026-11-21/El-Salvador-Haitian-forces-launch-joint-anti-gang-military-operation-1SeZHhuHqlq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Premier Li: China ready to accelerate FTA upgrade talks with Singapore",
+      "description": "China stands ready to work with Singapore to accelerate negotiations on the China-Singapore Free Trade Agreement (FTA) 4.0 and promote a higher level of two-way opening-up, Chinese Premier Li Qiang sa",
+      "link": "https://news.cgtn.com/news/2026-11-21/Premier-Li-China-ready-to-accelerate-FTA-upgrade-talks-with-Singapore-1SfYdpSSpxe/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "China’s Spies Set Sights on A.I. Chips Years Before Nvidia Scandal",
-      "description": "China’s espionage agency has been running a secret campaign to help the country’s companies acquire advanced A.I. chips and to gather intelligence on the sector, officials say.",
-      "link": "https://www.nytimes.com/2026/11/21/world/asia/china-nvidia-spy-chips-state-security.html",
+      "title": "Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender",
+      "description": "What seem like frontline Russian radio stations are actually a Ukrainian psychological operation, hoping to sow despair among the Kremlin’s soldiers.",
+      "link": "https://www.nytimes.com/2026/11/24/world/europe/ukraine-russia-psyops-radio-izium.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Canada’s Boreal Forest Is Reshaped by Logging and Climate Change",
-      "description": "Canada has framed the preservation of its boreal forest as a model for the world, but commercial logging combined with climate change is inflicting severe damage.",
-      "link": "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
+      "title": "Pope Francis Diary Excerpts Published in New Book",
+      "description": "Over decades, before and after he became leader of the Roman Catholic Church, Francis recorded occasional entries about his fears and doubts.",
+      "link": "https://www.nytimes.com/2026/11/24/world/europe/pope-francis-diary.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Drones, Texts and Diversions: How Mexico Captured a Most Wanted Man",
-      "description": "U.S. and Mexican authorities shared intelligence for weeks to track Fausto Isidro Meza Flores, a drug cartel leader that a U.S. official called the most dangerous man in Mexico.",
-      "link": "https://www.nytimes.com/2026/11/21/world/americas/mexico-captures-drug-kingpin.html",
+      "title": "Netanyahu Wants to Attack Iran. Does That Serve Israel or Him?",
+      "description": "The Israeli prime minister, Benjamin Netanyahu, calls renewing strikes a matter of national security. Military analysts and opposition leaders say he’s prioritizing his own interests.",
+      "link": "https://www.nytimes.com/2026/11/23/world/middleeast/netanyahu-israel-iran.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Longest-ever UN climate talks end with no deal as deep divisions exposed",
-      "description": "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+      "description": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "What's next after no deal at COP31 climate talks?",
-      "description": "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end.",
-      "link": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "What China's Xi could take away from Jensen Huang's return to Nvidia",
+      "description": "Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-      "description": "Eleven people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
+      "description": "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 2,
-    "grammarIndex": 8,
-    "speakingIndex": 14,
+    "wordIndex": 3,
+    "grammarIndex": 9,
+    "speakingIndex": 15,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 2,
+    "wordPriorityPosition": 3,
     "wordPriorityTotal": 18
   }
 }
