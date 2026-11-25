@@ -1,83 +1,83 @@
 {
-  "date": "2026-11-24",
-  "weekday": "Tuesday",
-  "generatedAt": "2026-11-24T08:41:29.656Z",
+  "date": "2026-11-25",
+  "weekday": "Wednesday",
+  "generatedAt": "2026-11-25T07:15:48.206Z",
   "word": {
-    "word": "pragmatic",
-    "phonetic": "/præɡˈmætɪk/",
+    "word": "resilient",
+    "phonetic": "/rɪˈzɪliənt/",
     "partOfSpeech": "adj.",
-    "definition": "务实的；实用主义的",
-    "example": "We need a pragmatic approach to solve this complex problem.",
-    "exampleTranslation": "我们需要一种务实的方法来解决这个复杂问题。",
+    "definition": "有韧性的；能迅速恢复的",
+    "example": "Children are often more resilient than adults when facing setbacks.",
+    "exampleTranslation": "面对挫折时，儿童往往比成年人更有韧性。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "We must be pragmatic about our chances.",
-      "movie": "The Martian",
-      "year": 2015,
-      "character": "Mark Watney"
+      "quote": "Human beings are remarkably resilient creatures.",
+      "movie": "Cast Away",
+      "year": 2000,
+      "character": "Chuck Noland"
     },
-    "youglish": "https://youglish.com/getbyword?q=pragmatic"
+    "youglish": "https://youglish.com/getbyword?q=resilient"
   },
   "grammar": {
-    "title": "情态动词表推测",
-    "category": "情态动词",
-    "explanation": "must/may/might/could/can't + 动词原形表示对现在的推测；加have + 过去分词表示对过去的推测。",
-    "structure": "must/may/might/can't + have + 过去分词",
+    "title": "名词性从句",
+    "category": "从句",
+    "explanation": "名词性从句包括主语从句、宾语从句、表语从句、同位语从句，在句中起名词作用。常用that, whether, if及wh-词引导。",
+    "structure": "主句 + that/whether/wh- + 从句",
     "examples": [
       {
-        "sentence": "He must have missed the train, for he hasn't arrived yet.",
-        "translation": "他肯定没赶上火车，因为他还没到。",
-        "note": "must have done表肯定推测"
+        "sentence": "What surprised me most was his attitude.",
+        "translation": "最让我惊讶的是他的态度。",
+        "note": "主语从句"
       },
       {
-        "sentence": "She can't have finished the work so quickly.",
-        "translation": "她不可能这么快就完成工作。",
-        "note": "can't have done表否定推测"
+        "sentence": "The fact that she passed the exam delighted everyone.",
+        "translation": "她通过考试这个事实让所有人高兴。",
+        "note": "同位语从句"
       }
     ],
-    "ieltsTip": "雅思阅读推理题中，理解情态动词的推测含义有助于准确判断作者态度。"
+    "ieltsTip": "雅思写作中名词性从句是表达复杂观点的利器，尤其主语从句开头能增强句式多样性。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Music",
+    "topic": "Weather",
     "questions": [
-      "What kind of music do you like?",
-      "Do you play any musical instruments?",
-      "How often do you listen to music?",
-      "Has your taste in music changed over the years?"
+      "What is your favorite kind of weather?",
+      "Does the weather affect your mood?",
+      "Do you prefer hot or cold weather?",
+      "What do you do on rainy days?"
     ],
-    "sampleAnswer": "I have rather eclectic taste in music, but if I had to choose, I'd say I'm drawn to indie folk and classical music. I find the acoustic melodies of folk music deeply soothing, while classical compositions offer a kind of intellectual stimulation that few other genres can match. Although I don't play any instruments proficiently, I taught myself a bit of guitar during college. Music accompanies me throughout the day—I usually listen while commuting, working, or unwinding before bed. My taste has definitely evolved over time; as a teenager, I was obsessed with pop and rock, but as I've matured, I've developed an appreciation for more nuanced and sophisticated musical forms.",
+    "sampleAnswer": "I particularly enjoy crisp autumn days with clear blue skies and a gentle breeze—that perfect transition between summer's heat and winter's chill. Weather undeniably affects my mood; sunny days leave me feeling energetic and optimistic, whereas prolonged rainy spells tend to make me somewhat lethargic. Between hot and cold, I lean towards cooler weather, as I find it easier to bundle up in layers than to escape oppressive heat. On rainy days, I relish the opportunity to stay indoors with a good book and a hot cup of tea, finding the sound of rain against the window oddly comforting.",
     "keywords": [
-      "eclectic",
-      "drawn to",
-      "soothing",
-      "proficiently",
-      "nuanced"
+      "crisp",
+      "transition",
+      "prolonged",
+      "lethargic",
+      "relish"
     ],
-    "tips": "谈论喜好时使用程度副词，体现表达的精准。"
+    "tips": "描述天气时多用形容词，营造氛围。"
   },
   "news": [
     {
-      "title": "COP31 closing session ends, outcome document expected over weekend",
-      "description": "COP31 closing session ends, outcome document expected over weekend",
-      "link": "https://news.cgtn.com/news/2026-11-22/COP31-closing-session-ends-outcome-document-expected-over-weekend-1SgQGdQrFGE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China, Pakistan to conduct cooperative space station experiments",
+      "description": "China, Pakistan to conduct cooperative space station experiments",
+      "link": "https://news.cgtn.com/news/2026-11-24/China-Pakistan-to-conduct-cooperative-space-station-experiments-1SkkaMDlZnO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "IRGC targets US radars in Bahrain as Trump seeks 'permanent deal'",
-      "description": "US President Donald Trump told Fox News on Saturday that he wants a \"permanent\" deal that stops Iran from getting a nuclear weapon. He said Iranian officials are \"very, very difficult.\"",
-      "link": "https://news.cgtn.com/news/2026-11-22/IRGC-targets-US-radars-in-Bahrain-as-Trump-seeks-permanent-deal--1SgRClAT5x6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China calls for normal flow of key livelihood supplies in Black Sea",
+      "description": "A Chinese envoy on Monday called for ensuring the normal flow of essential supplies for people's livelihoods in the Black Sea, as the Ukraine crisis continues to drag on and hostilities keep escalatin",
+      "link": "https://news.cgtn.com/news/2026-11-24/China-calls-for-normal-flow-of-key-livelihood-supplies-in-Black-Sea-1SkihtS9eBq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Premier Li: China ready to accelerate FTA upgrade talks with Singapore",
-      "description": "China stands ready to work with Singapore to accelerate negotiations on the China-Singapore Free Trade Agreement (FTA) 4.0 and promote a higher level of two-way opening-up, Chinese Premier Li Qiang sa",
-      "link": "https://news.cgtn.com/news/2026-11-21/Premier-Li-China-ready-to-accelerate-FTA-upgrade-talks-with-Singapore-1SfYdpSSpxe/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "COP31 fails to reach consensus on Antalya Pact",
+      "description": "COP31 fails to reach consensus on Antalya Pact",
+      "link": "https://news.cgtn.com/news/2026-11-22/COP31-fails-to-reach-consensus-on-Antalya-Pact-1ShNqP9QQg0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Radio Offers Russian Troops Classic Rock, Nostalgia — and Pleas to Surrender",
-      "description": "What seem like frontline Russian radio stations are actually a Ukrainian psychological operation, hoping to sow despair among the Kremlin’s soldiers.",
-      "link": "https://www.nytimes.com/2026/11/24/world/europe/ukraine-russia-psyops-radio-izium.html",
+      "title": "Iraq’s Prime Minister Aims to Wrest More Power from Kurdistan Region",
+      "description": "Ali al-Zaidi, who just scored a symbolic victory against a powerful Iran-backed militia, has now moved to assert control over Kurdish border crossings and oil resources.",
+      "link": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Pope Francis Diary Excerpts Published in New Book",
-      "description": "Over decades, before and after he became leader of the Roman Catholic Church, Francis recorded occasional entries about his fears and doubts.",
-      "link": "https://www.nytimes.com/2026/11/24/world/europe/pope-francis-diary.html",
+      "title": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
+      "description": "The people were wounded in the strike on a building in Riyadh, the Saudi authorities said. The Iran-backed militia and Saudi Arabia have been exchanging escalating attacks for weeks.",
+      "link": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Netanyahu Wants to Attack Iran. Does That Serve Israel or Him?",
-      "description": "The Israeli prime minister, Benjamin Netanyahu, calls renewing strikes a matter of national security. Military analysts and opposition leaders say he’s prioritizing his own interests.",
-      "link": "https://www.nytimes.com/2026/11/23/world/middleeast/netanyahu-israel-iran.html",
+      "title": "For China, Jensen Huang’s Return to Nvidia Is a Mixed Blessing",
+      "description": "Beijing may welcome the return of the leading U.S. advocate for A.I. chip sales to China. But the saga could reinforce a Chinese push for self-reliance, analysts say.",
+      "link": "https://www.nytimes.com/2026/11/24/world/asia/jensen-huang-nvidia-china.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-      "description": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value.",
-      "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
+      "description": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "What China's Xi could take away from Jensen Huang's return to Nvidia",
-      "description": "Huang being back at the helm of Nvidia is no guarantee of relief for Beijing.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US attorney general dodges questions about Nvidia investigation",
+      "description": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
-      "description": "German media said Russia planned to launch a satellite with a nuclear warhead into space in coming weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage",
+      "description": "The mission is studying an asteroid deliberately knocked off course by a colliding spacecraft.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 3,
-    "grammarIndex": 9,
-    "speakingIndex": 15,
+    "wordIndex": 4,
+    "grammarIndex": 10,
+    "speakingIndex": 16,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 3,
+    "wordPriorityPosition": 4,
     "wordPriorityTotal": 18
   }
 }
