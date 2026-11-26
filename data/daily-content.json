@@ -1,83 +1,78 @@
 {
-  "date": "2026-11-25",
-  "weekday": "Wednesday",
-  "generatedAt": "2026-11-25T07:15:48.206Z",
+  "date": "2026-11-26",
+  "weekday": "Thursday",
+  "generatedAt": "2026-11-26T07:04:19.647Z",
   "word": {
-    "word": "resilient",
-    "phonetic": "/rɪˈzɪliənt/",
-    "partOfSpeech": "adj.",
-    "definition": "有韧性的；能迅速恢复的",
-    "example": "Children are often more resilient than adults when facing setbacks.",
-    "exampleTranslation": "面对挫折时，儿童往往比成年人更有韧性。",
-    "ieltsLevel": "7",
+    "word": "scrutinize",
+    "phonetic": "/ˈskruːtənaɪz/",
+    "partOfSpeech": "v.",
+    "definition": "仔细审查；详审",
+    "example": "The committee scrutinized every clause of the proposed contract.",
+    "exampleTranslation": "委员会仔细审查了拟议合同的每一个条款。",
+    "ieltsLevel": "7+",
     "priority": "high",
     "movieQuote": {
-      "quote": "Human beings are remarkably resilient creatures.",
-      "movie": "Cast Away",
-      "year": 2000,
-      "character": "Chuck Noland"
+      "quote": "They will scrutinize every detail of your story.",
+      "movie": "A Few Good Men",
+      "year": 1992,
+      "character": "Daniel Kaffee"
     },
-    "youglish": "https://youglish.com/getbyword?q=resilient"
+    "youglish": "https://youglish.com/getbyword?q=scrutinize"
   },
   "grammar": {
-    "title": "名词性从句",
+    "title": "让步状语从句",
     "category": "从句",
-    "explanation": "名词性从句包括主语从句、宾语从句、表语从句、同位语从句，在句中起名词作用。常用that, whether, if及wh-词引导。",
-    "structure": "主句 + that/whether/wh- + 从句",
+    "explanation": "although/though/even though/even if/while/whereas引导让步状语从句，表示尽管…但是…，主句不能再用but。",
+    "structure": "Although/Even though + 从句, 主句",
     "examples": [
       {
-        "sentence": "What surprised me most was his attitude.",
-        "translation": "最让我惊讶的是他的态度。",
-        "note": "主语从句"
+        "sentence": "Although the technology is advanced, it is not widely accessible.",
+        "translation": "虽然技术先进，但并未广泛普及。",
+        "note": "注意主句不用but"
       },
       {
-        "sentence": "The fact that she passed the exam delighted everyone.",
-        "translation": "她通过考试这个事实让所有人高兴。",
-        "note": "同位语从句"
+        "sentence": "While city life offers convenience, it also brings stress.",
+        "translation": "尽管城市生活便利，但也带来压力。",
+        "note": "while表让步"
       }
     ],
-    "ieltsTip": "雅思写作中名词性从句是表达复杂观点的利器，尤其主语从句开头能增强句式多样性。"
+    "ieltsTip": "雅思写作讨论利弊时，让步状语从句是体现辩证思维的必备结构。"
   },
   "speaking": {
-    "part": "Part 1",
-    "topic": "Weather",
-    "questions": [
-      "What is your favorite kind of weather?",
-      "Does the weather affect your mood?",
-      "Do you prefer hot or cold weather?",
-      "What do you do on rainy days?"
-    ],
-    "sampleAnswer": "I particularly enjoy crisp autumn days with clear blue skies and a gentle breeze—that perfect transition between summer's heat and winter's chill. Weather undeniably affects my mood; sunny days leave me feeling energetic and optimistic, whereas prolonged rainy spells tend to make me somewhat lethargic. Between hot and cold, I lean towards cooler weather, as I find it easier to bundle up in layers than to escape oppressive heat. On rainy days, I relish the opportunity to stay indoors with a good book and a hot cup of tea, finding the sound of rain against the window oddly comforting.",
+    "part": "Part 2",
+    "topic": "Describe a place you want to visit",
+    "cueCard": "Describe a place you would like to visit. You should say: where it is / how you know about it / what you would do there / and explain why you want to visit it.",
+    "sampleAnswer": "A place that has long captivated my imagination is Kyoto, Japan's former imperial capital. I first learned about it through a travel documentary that showcased its stunning temples, serene gardens, and well-preserved traditional architecture. If I had the chance to visit, I would spend my days exploring iconic sites like Kinkaku-ji and Fushimi Inari Shrine, participating in a traditional tea ceremony, and perhaps staying in a ryokan to experience authentic Japanese hospitality. What draws me to Kyoto is its remarkable harmony between nature and human craftsmanship—every garden, every temple seems designed to evoke a sense of tranquility and contemplation. In our fast-paced modern world, I believe Kyoto offers a rare opportunity to step back in time and reconnect with a more mindful way of living.",
     "keywords": [
-      "crisp",
-      "transition",
-      "prolonged",
-      "lethargic",
-      "relish"
+      "captivated",
+      "imperial",
+      "iconic",
+      "tranquility",
+      "contemplation"
     ],
-    "tips": "描述天气时多用形容词，营造氛围。"
+    "tips": "描述地点时调动多种感官，营造画面感。"
   },
   "news": [
     {
-      "title": "China, Pakistan to conduct cooperative space station experiments",
-      "description": "China, Pakistan to conduct cooperative space station experiments",
-      "link": "https://news.cgtn.com/news/2026-11-24/China-Pakistan-to-conduct-cooperative-space-station-experiments-1SkkaMDlZnO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China will actively support Nepal's post-disaster reconstruction",
+      "description": "China will actively support Nepal's post-disaster reconstruction efforts and help people in disaster-hit areas rebuild their homes and return to normal life and work as early as possible, Chinese Fore",
+      "link": "https://news.cgtn.com/news/2026-11-24/China-will-actively-support-Nepal-s-post-disaster-reconstruction-1Sk7cmoU6Xu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China calls for normal flow of key livelihood supplies in Black Sea",
-      "description": "A Chinese envoy on Monday called for ensuring the normal flow of essential supplies for people's livelihoods in the Black Sea, as the Ukraine crisis continues to drag on and hostilities keep escalatin",
-      "link": "https://news.cgtn.com/news/2026-11-24/China-calls-for-normal-flow-of-key-livelihood-supplies-in-Black-Sea-1SkihtS9eBq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Japan criticized for using conspiracy YouTuber in security campaign",
+      "description": "The Japanese government has come under fire for featuring a YouTuber known for discussing conspiracy theories and unverified claims in a public campaign promoting its national security policy, sparkin",
+      "link": "https://news.cgtn.com/news/2026-11-25/Japan-criticized-for-using-conspiracy-YouTuber-in-security-campaign-1Smk1UyjfwY/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "COP31 fails to reach consensus on Antalya Pact",
-      "description": "COP31 fails to reach consensus on Antalya Pact",
-      "link": "https://news.cgtn.com/news/2026-11-22/COP31-fails-to-reach-consensus-on-Antalya-Pact-1ShNqP9QQg0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China and Switzerland hold foreign ministers' strategic dialogue",
+      "description": "Chinese Foreign Minister Wang Yi and Swiss Federal Council Vice President and Foreign Minister Ignazio Cassis co-chaired the fifth round of China-Switzerland Foreign Ministers' Strategic Dialogue in N",
+      "link": "https://news.cgtn.com/news/2026-11-23/China-and-Switzerland-hold-foreign-ministers-strategic-dialogue-1SjcKHZ1ako/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Iraq’s Prime Minister Aims to Wrest More Power from Kurdistan Region",
-      "description": "Ali al-Zaidi, who just scored a symbolic victory against a powerful Iran-backed militia, has now moved to assert control over Kurdish border crossings and oil resources.",
-      "link": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
+      "title": "Island Paradise of Mauritius Has Sun, Beaches and Too Many Dogs",
+      "description": "Mauritius, a popular tourist destination off southern Africa, has become overrun with strays. With more and more residents chased and attacked, many are fed up.",
+      "link": "https://www.nytimes.com/2026/11/25/world/africa/maritius-stray-dogs.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
-      "description": "The people were wounded in the strike on a building in Riyadh, the Saudi authorities said. The Iran-backed militia and Saudi Arabia have been exchanging escalating attacks for weeks.",
-      "link": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
+      "title": "Judges in Israel Suggest Dropping Key Corruption Case Against Netanyahu",
+      "description": "Prime Minister Benjamin Netanyahu is accused of bribery, fraud and breach of trust in a long-running trial that has divided the country. He denies all wrongdoing.",
+      "link": "https://www.nytimes.com/2026/11/25/world/middleeast/judges-israel-corruption-case-netanyahu.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "For China, Jensen Huang’s Return to Nvidia Is a Mixed Blessing",
-      "description": "Beijing may welcome the return of the leading U.S. advocate for A.I. chip sales to China. But the saga could reinforce a Chinese push for self-reliance, analysts say.",
-      "link": "https://www.nytimes.com/2026/11/24/world/asia/jensen-huang-nvidia-china.html",
+      "title": "Hungary Threw Open Its Secret Police Files. Let the Finger Pointing Begin.",
+      "description": "The communist-era files have exposed the vast network of informants that kept Hungary in the Soviet orbit. But how reliable are they?",
+      "link": "https://www.nytimes.com/2026/11/25/world/europe/hungary-threw-open-its-secret-police-files-let-the-finger-pointing-begin.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
-      "description": "Leaked data reveal how the full-scale invasion of Ukraine has fundamentally changed mortality patterns in Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US announces new tariffs on host of countries including China",
+      "description": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
+      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "description": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC News - World",
-      "language": "en",
-      "category": "英文外刊"
-    },
-    {
-      "title": "Four years after huge asteroid crash, a spacecraft has now returned to assess the damage",
-      "description": "The mission is studying an asteroid deliberately knocked off course by a colliding spacecraft.",
+      "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+      "description": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
       "link": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News - World",
+      "language": "en",
+      "category": "英文外刊"
+    },
+    {
+      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
+      "description": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 4,
-    "grammarIndex": 10,
-    "speakingIndex": 16,
+    "wordIndex": 5,
+    "grammarIndex": 11,
+    "speakingIndex": 17,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 4,
+    "wordPriorityPosition": 5,
     "wordPriorityTotal": 18
   }
 }
