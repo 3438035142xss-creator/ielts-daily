@@ -1,78 +1,83 @@
 {
-  "date": "2026-11-27",
-  "weekday": "Friday",
-  "generatedAt": "2026-11-27T06:59:24.583Z",
+  "date": "2026-11-28",
+  "weekday": "Saturday",
+  "generatedAt": "2026-11-28T06:33:56.281Z",
   "word": {
-    "word": "deteriorate",
-    "phonetic": "/dɪˈtɪəriəreɪt/",
+    "word": "alleviate",
+    "phonetic": "/əˈliːvieɪt/",
     "partOfSpeech": "v.",
-    "definition": "恶化；退化",
-    "example": "Air quality tends to deteriorate during the winter months.",
-    "exampleTranslation": "冬季空气质量往往会恶化。",
+    "definition": "减轻；缓解",
+    "example": "The new policy aims to alleviate poverty in rural areas.",
+    "exampleTranslation": "新政策旨在缓解农村地区的贫困问题。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "His condition continues to deteriorate.",
-      "movie": "The Doctor",
-      "year": 1991,
-      "character": "Dr. Jack MacKee"
+      "quote": "This medicine will alleviate the pain.",
+      "movie": "Patch Adams",
+      "year": 1998,
+      "character": "Patch Adams"
     },
-    "youglish": "https://youglish.com/getbyword?q=deteriorate"
+    "youglish": "https://youglish.com/getbyword?q=alleviate"
   },
   "grammar": {
-    "title": "非谓语动词：不定式 vs 动名词",
-    "category": "非谓语动词",
-    "explanation": "某些动词后只能接不定式（decide, hope, agree等），某些只能接动名词（enjoy, avoid, finish等），有些两者均可但意义不同（stop, remember, forget）。",
-    "structure": "动词 + to do / 动词 + doing",
+    "title": "主谓一致",
+    "category": "一致性",
+    "explanation": "主语为单数概念时谓语用单数，复数概念用复数。注意集体名词、就近原则、就远原则等特殊情况。",
+    "structure": "主语 + 谓语（与主语数一致）",
     "examples": [
       {
-        "sentence": "He stopped smoking. vs He stopped to smoke.",
-        "translation": "他戒烟了。/ 他停下来去抽烟。",
-        "note": "意义不同"
+        "sentence": "The committee has/have reached a decision.",
+        "translation": "委员会已作出决定。",
+        "note": "强调整体用单数，强调成员用复数"
       },
       {
-        "sentence": "I remember locking the door. vs Remember to lock the door.",
-        "translation": "我记得锁了门。/ 记得去锁门。",
-        "note": "remember doing已做;remember to do未做"
+        "sentence": "Either the students or the teacher is responsible.",
+        "translation": "要么学生，要么老师负责。",
+        "note": "either...or...就近原则"
       }
     ],
-    "ieltsTip": "雅思语法题和完形填空中，非谓语动词的搭配是高频考点，需要熟记。"
+    "ieltsTip": "雅思写作中主谓一致错误是常见的失分点，写完后务必检查主谓数的一致性。"
   },
   "speaking": {
-    "part": "Part 2",
-    "topic": "Describe a challenging experience",
-    "cueCard": "Describe a challenge you faced and how you overcame it. You should say: what the challenge was / when it happened / how you dealt with it / and explain what you learned from the experience.",
-    "sampleAnswer": "One of the most daunting challenges I've faced was delivering a presentation in English at an international conference during my third year of university. As a non-native speaker with limited public speaking experience, the prospect of addressing an audience of experts was genuinely terrifying. To prepare, I devoted countless hours to refining my slides, rehearsing my delivery in front of a mirror, and seeking feedback from professors and peers. On the day of the presentation, my hands were shaking, but I focused on my breathing and reminded myself that I had prepared thoroughly. To my surprise, the presentation went smoothly, and the Q&A session that followed was intellectually stimulating rather than intimidating. This experience taught me that preparation is the best antidote to anxiety, and that growth often lies just beyond our comfort zones.",
-    "keywords": [
-      "daunting",
-      "prospect",
-      "refining",
-      "antidote",
-      "comfort zones"
+    "part": "Part 3",
+    "topic": "Globalization",
+    "questions": [
+      "What are the main advantages of globalization?",
+      "Does globalization threaten local cultures?",
+      "How has globalization affected developing countries?",
+      "Will globalization continue in the future?"
     ],
-    "tips": "讲述挑战时突出过程和心理变化，体现成长。"
+    "sampleAnswer": "Globalization has undeniably accelerated economic growth, facilitated technological diffusion, and fostered cross-cultural understanding on an unprecedented scale. However, it also poses a genuine threat to local cultures, as dominant global trends—often Western in origin—can overshadow indigenous traditions, languages, and artistic expressions. For developing countries, globalization is a mixed blessing: it brings investment, jobs, and access to global markets, yet it can also exacerbate inequality and create dependency on foreign capital. Looking ahead, while the trajectory of globalization may shift—perhaps becoming more regional or digital—it will almost certainly persist in some form, given the deep integration of global supply chains and communication networks. The key challenge for policymakers will be ensuring that globalization's benefits are distributed more equitably while preserving cultural diversity.",
+    "keywords": [
+      "accelerated",
+      "diffusion",
+      "unprecedented",
+      "exacerbate",
+      "dependency"
+    ],
+    "tips": "全球化话题常用经济文化双角度分析。"
   },
   "news": [
     {
-      "title": "US approves SpaceX plan for 1 million space data center satellites",
-      "description": "US approves SpaceX plan for 1 million space data center satellites",
-      "link": "https://news.cgtn.com/news/2026-11-27/US-approves-SpaceX-plan-for-1-million-space-data-center-satellites-1SpaGyCBlHa/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Chinese premier to meet 10 international economic organizations' heads",
+      "description": "Chinese Premier Li Qiang will hold the \"1+10\" Dialogue in the city of Xiamen, east China's Fujian Province, on the morning of December 2, a Chinese foreign ministry spokesperson announced on Friday.",
+      "link": "https://news.cgtn.com/news/2026-11-27/Chinese-premier-to-meet-10-international-economic-organizations-heads-1SpVKk0qFVu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Isak double lifts Liverpool past Brugge, Barcelona beats Sabah",
-      "description": "Isak double lifts Liverpool past Brugge, Barcelona beats Sabah",
-      "link": "https://news.cgtn.com/news/2026-11-26/Isak-double-lifts-Liverpool-past-Brugge-Barcelona-beats-Sabah-1SnEfWkag6s/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Guterres condemns a future with 'killer robots'",
+      "description": "AI capabilities are increasingly accessible to both state and non-state armed groups, Guterres said at the Security Council meeting this week. “The concentration of power in a handful of countries and",
+      "link": "https://newsus.cgtn.com/news/2026-11-26/Guterres-condemns-a-future-with-killer-robots--1Sn9I7Y6Zsk/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Shenzhou-24 mission to conduct over 90 space experiments, tests",
-      "description": "Shenzhou-24 mission to conduct over 90 space experiments, tests",
-      "link": "https://news.cgtn.com/news/2026-11-24/Shenzhou-24-mission-to-conduct-over-90-space-experiments-tests-1SkXDJgksAo/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "DPRK expels head of Swiss diplomatic office",
+      "description": "DPRK expels head of Swiss diplomatic office",
+      "link": "https://news.cgtn.com/news/2026-11-25/news-1SlZG7wMgKY/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-      "description": "Dozens of Brazilians were sent to the front lines with little training, and the high salaries they were promised, they say, turned out to be illusory.",
-      "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
+      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+      "description": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
-      "description": "More governments in Europe are telling citizens to prepare for emergencies. After unexpected disruptions, many are listening.",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "description": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
-      "description": "The drop was largely driven by fewer people arriving from outside the European Union. It reflects government action to restrict immigration after a public backlash.",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
+      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
+      "description": "Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "US too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC",
-      "description": "Ukraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.",
-      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-      "description": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts, heavy rain and flooding.",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "description": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-      "description": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-      "link": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 6,
-    "grammarIndex": 12,
-    "speakingIndex": 18,
+    "wordIndex": 7,
+    "grammarIndex": 13,
+    "speakingIndex": 19,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 6,
+    "wordPriorityPosition": 7,
     "wordPriorityTotal": 18
   }
 }
