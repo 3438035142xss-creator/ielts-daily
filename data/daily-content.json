@@ -1,83 +1,78 @@
 {
-  "date": "2026-11-28",
-  "weekday": "Saturday",
-  "generatedAt": "2026-11-28T06:33:56.281Z",
+  "date": "2026-11-29",
+  "weekday": "Sunday",
+  "generatedAt": "2026-11-29T05:54:28.271Z",
   "word": {
-    "word": "alleviate",
-    "phonetic": "/əˈliːvieɪt/",
-    "partOfSpeech": "v.",
-    "definition": "减轻；缓解",
-    "example": "The new policy aims to alleviate poverty in rural areas.",
-    "exampleTranslation": "新政策旨在缓解农村地区的贫困问题。",
-    "ieltsLevel": "7",
+    "word": "compromise",
+    "phonetic": "/ˈkɒmprəmaɪz/",
+    "partOfSpeech": "v./n.",
+    "definition": "妥协；折中；损害",
+    "example": "Both parties reached a compromise after lengthy negotiations.",
+    "exampleTranslation": "经过漫长的谈判，双方达成了妥协。",
+    "ieltsLevel": "6",
     "priority": "high",
     "movieQuote": {
-      "quote": "This medicine will alleviate the pain.",
-      "movie": "Patch Adams",
-      "year": 1998,
-      "character": "Patch Adams"
+      "quote": "We don't compromise on safety.",
+      "movie": "Sully",
+      "year": 2016,
+      "character": "Chesley Sullenberger"
     },
-    "youglish": "https://youglish.com/getbyword?q=alleviate"
+    "youglish": "https://youglish.com/getbyword?q=compromise"
   },
   "grammar": {
-    "title": "主谓一致",
-    "category": "一致性",
-    "explanation": "主语为单数概念时谓语用单数，复数概念用复数。注意集体名词、就近原则、就远原则等特殊情况。",
-    "structure": "主语 + 谓语（与主语数一致）",
+    "title": "虚拟语气（与过去事实相反）",
+    "category": "虚拟语气",
+    "explanation": "表达对过去事实的假设时，if从句用had + 过去分词，主句用would/could/should/might + have + 过去分词。",
+    "structure": "If + 主语 + had done, 主语 + would have done",
     "examples": [
       {
-        "sentence": "The committee has/have reached a decision.",
-        "translation": "委员会已作出决定。",
-        "note": "强调整体用单数，强调成员用复数"
-      },
-      {
-        "sentence": "Either the students or the teacher is responsible.",
-        "translation": "要么学生，要么老师负责。",
-        "note": "either...or...就近原则"
+        "sentence": "If I had studied harder, I would have passed the exam.",
+        "translation": "如果我当初更努力学习，就会通过考试了。",
+        "note": "与过去事实相反"
       }
     ],
-    "ieltsTip": "雅思写作中主谓一致错误是常见的失分点，写完后务必检查主谓数的一致性。"
+    "ieltsTip": "雅思口语讨论过去经历或后悔时，使用虚拟语气可让表达更地道。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Globalization",
+    "topic": "Health",
     "questions": [
-      "What are the main advantages of globalization?",
-      "Does globalization threaten local cultures?",
-      "How has globalization affected developing countries?",
-      "Will globalization continue in the future?"
+      "Why are more people suffering from stress nowadays?",
+      "How can individuals maintain a healthy lifestyle?",
+      "Should governments regulate fast food?",
+      "What role does mental health play in overall well-being?"
     ],
-    "sampleAnswer": "Globalization has undeniably accelerated economic growth, facilitated technological diffusion, and fostered cross-cultural understanding on an unprecedented scale. However, it also poses a genuine threat to local cultures, as dominant global trends—often Western in origin—can overshadow indigenous traditions, languages, and artistic expressions. For developing countries, globalization is a mixed blessing: it brings investment, jobs, and access to global markets, yet it can also exacerbate inequality and create dependency on foreign capital. Looking ahead, while the trajectory of globalization may shift—perhaps becoming more regional or digital—it will almost certainly persist in some form, given the deep integration of global supply chains and communication networks. The key challenge for policymakers will be ensuring that globalization's benefits are distributed more equitably while preserving cultural diversity.",
+    "sampleAnswer": "The rising prevalence of stress can be attributed to multiple factors: demanding work schedules, constant digital connectivity that blurs the boundary between work and rest, and mounting economic pressures, particularly in urban areas. To maintain a healthy lifestyle, individuals should prioritize regular exercise, balanced nutrition, adequate sleep, and mindful practices such as meditation or simply unplugging from devices. The question of whether governments should regulate fast food is contentious; while excessive regulation risks infringing on personal choice, measures such as clearer labeling and restrictions on marketing to children seem reasonable given the public health consequences of obesity. Mental health, once stigmatized and overlooked, is now rightly recognized as inseparable from physical well-being—chronic stress, anxiety, and depression can manifest as tangible physical ailments, underscoring the need for holistic approaches to health that address both mind and body.",
     "keywords": [
-      "accelerated",
-      "diffusion",
-      "unprecedented",
-      "exacerbate",
-      "dependency"
+      "prevalence",
+      "blurs",
+      "contentious",
+      "stigmatized",
+      "holistic"
     ],
-    "tips": "全球化话题常用经济文化双角度分析。"
+    "tips": "健康话题常用因果和建议结构。"
   },
   "news": [
     {
-      "title": "Chinese premier to meet 10 international economic organizations' heads",
-      "description": "Chinese Premier Li Qiang will hold the \"1+10\" Dialogue in the city of Xiamen, east China's Fujian Province, on the morning of December 2, a Chinese foreign ministry spokesperson announced on Friday.",
-      "link": "https://news.cgtn.com/news/2026-11-27/Chinese-premier-to-meet-10-international-economic-organizations-heads-1SpVKk0qFVu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
+      "description": "Yemen's Houthi group has claimed to have carried out five operations targeting Saudi infrastructure over the past 48 hours, while the Saudi-led coalition said it had intercepted several missiles launc",
+      "link": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Guterres condemns a future with 'killer robots'",
-      "description": "AI capabilities are increasingly accessible to both state and non-state armed groups, Guterres said at the Security Council meeting this week. “The concentration of power in a handful of countries and",
-      "link": "https://newsus.cgtn.com/news/2026-11-26/Guterres-condemns-a-future-with-killer-robots--1Sn9I7Y6Zsk/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Renowned scientists gather in Guangzhou for World Life-Sci Conference",
+      "description": "Themed \"Life Science: Openness, Integration and Innovation,\" the 2026 World Life Science Conference opened at the Guangzhou Baiyun International Convention Center on Saturday.",
+      "link": "https://news.cgtn.com/news/2026-11-28/Renowned-scientists-gather-in-Guangzhou-for-World-Life-Sci-Conference-1Sr3d7Lr2x2/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "DPRK expels head of Swiss diplomatic office",
-      "description": "DPRK expels head of Swiss diplomatic office",
-      "link": "https://news.cgtn.com/news/2026-11-25/news-1SlZG7wMgKY/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Israel kills Hamas official overseeing economy, education",
+      "description": "Israel kills Hamas official overseeing economy, education",
+      "link": "https://news.cgtn.com/news/2026-11-26/news-1SnTCsxOXcI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
-      "description": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+      "description": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "description": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
+      "description": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
-      "description": "Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "description": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "description": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "description": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 7,
-    "grammarIndex": 13,
-    "speakingIndex": 19,
+    "wordIndex": 8,
+    "grammarIndex": 14,
+    "speakingIndex": 20,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 7,
+    "wordPriorityPosition": 8,
     "wordPriorityTotal": 18
   }
 }
