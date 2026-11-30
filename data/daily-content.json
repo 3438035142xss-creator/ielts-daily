@@ -1,78 +1,83 @@
 {
-  "date": "2026-11-29",
-  "weekday": "Sunday",
-  "generatedAt": "2026-11-29T05:54:28.271Z",
+  "date": "2026-11-30",
+  "weekday": "Monday",
+  "generatedAt": "2026-11-30T06:33:18.643Z",
   "word": {
-    "word": "compromise",
-    "phonetic": "/ˈkɒmprəmaɪz/",
-    "partOfSpeech": "v./n.",
-    "definition": "妥协；折中；损害",
-    "example": "Both parties reached a compromise after lengthy negotiations.",
-    "exampleTranslation": "经过漫长的谈判，双方达成了妥协。",
-    "ieltsLevel": "6",
+    "word": "discrepancy",
+    "phonetic": "/dɪsˈkrepənsi/",
+    "partOfSpeech": "n.",
+    "definition": "差异；不一致",
+    "example": "There was a discrepancy between the official report and eyewitness accounts.",
+    "exampleTranslation": "官方报告与目击者陈述之间存在差异。",
+    "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "We don't compromise on safety.",
-      "movie": "Sully",
-      "year": 2016,
-      "character": "Chesley Sullenberger"
+      "quote": "There's a discrepancy in the financial records.",
+      "movie": "The Big Short",
+      "year": 2015,
+      "character": "Michael Burry"
     },
-    "youglish": "https://youglish.com/getbyword?q=compromise"
+    "youglish": "https://youglish.com/getbyword?q=discrepancy"
   },
   "grammar": {
-    "title": "虚拟语气（与过去事实相反）",
-    "category": "虚拟语气",
-    "explanation": "表达对过去事实的假设时，if从句用had + 过去分词，主句用would/could/should/might + have + 过去分词。",
-    "structure": "If + 主语 + had done, 主语 + would have done",
+    "title": "独立主格结构",
+    "category": "特殊句式",
+    "explanation": "独立主格结构由名词/代词 + 分词/形容词/副词/不定式/介词短语构成，其逻辑主语与主句主语不同，作状语表伴随、原因、条件等。",
+    "structure": "名词 + 分词/形容词, 主句",
     "examples": [
       {
-        "sentence": "If I had studied harder, I would have passed the exam.",
-        "translation": "如果我当初更努力学习，就会通过考试了。",
-        "note": "与过去事实相反"
+        "sentence": "Weather permitting, we will go hiking tomorrow.",
+        "translation": "天气允许的话，我们明天去远足。",
+        "note": "名词+现在分词"
+      },
+      {
+        "sentence": "The work finished, we went home happily.",
+        "translation": "工作完成了，我们高兴地回家了。",
+        "note": "名词+过去分词"
       }
     ],
-    "ieltsTip": "雅思口语讨论过去经历或后悔时，使用虚拟语气可让表达更地道。"
+    "ieltsTip": "雅思写作中独立主格结构是高级句式的体现，但需确保逻辑主语清晰。"
   },
   "speaking": {
-    "part": "Part 3",
-    "topic": "Health",
+    "part": "Part 1",
+    "topic": "Daily Routine",
     "questions": [
-      "Why are more people suffering from stress nowadays?",
-      "How can individuals maintain a healthy lifestyle?",
-      "Should governments regulate fast food?",
-      "What role does mental health play in overall well-being?"
+      "When do you usually get up?",
+      "What part of the day do you like most?",
+      "Has your routine changed much recently?",
+      "What would you like to change about your routine?"
     ],
-    "sampleAnswer": "The rising prevalence of stress can be attributed to multiple factors: demanding work schedules, constant digital connectivity that blurs the boundary between work and rest, and mounting economic pressures, particularly in urban areas. To maintain a healthy lifestyle, individuals should prioritize regular exercise, balanced nutrition, adequate sleep, and mindful practices such as meditation or simply unplugging from devices. The question of whether governments should regulate fast food is contentious; while excessive regulation risks infringing on personal choice, measures such as clearer labeling and restrictions on marketing to children seem reasonable given the public health consequences of obesity. Mental health, once stigmatized and overlooked, is now rightly recognized as inseparable from physical well-being—chronic stress, anxiety, and depression can manifest as tangible physical ailments, underscoring the need for holistic approaches to health that address both mind and body.",
+    "sampleAnswer": "I'm admittedly not a morning person, so I typically drag myself out of bed around 7:30. My favorite part of the day is undeniably the evening, when I can finally unwind after a long day and devote time to reading or pursuing personal projects. My routine has shifted considerably in recent months—I used to commute to an office, but now I work remotely, which has given me more flexibility but also blurred the boundaries between work and leisure. If I could change one thing, I would wake up earlier to exercise; I know it would boost my energy levels, but breaking the habit of late nights has proven challenging.",
     "keywords": [
-      "prevalence",
-      "blurs",
-      "contentious",
-      "stigmatized",
-      "holistic"
+      "drag myself",
+      "undeniably",
+      "unwind",
+      "blurred",
+      "boost"
     ],
-    "tips": "健康话题常用因果和建议结构。"
+    "tips": "描述日常时使用频率副词，体现自然流畅。"
   },
   "news": [
     {
-      "title": "Houthis claim 5 attacks on Saudi targets amid Yemen escalation",
-      "description": "Yemen's Houthi group has claimed to have carried out five operations targeting Saudi infrastructure over the past 48 hours, while the Saudi-led coalition said it had intercepted several missiles launc",
-      "link": "https://news.cgtn.com/news/2026-11-29/Houthis-claim-5-attacks-on-Saudi-targets-amid-Yemen-escalation-1SswCj2Ezjq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+      "description": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
+      "link": "https://news.cgtn.com/news/2026-11-29/Nobel-laureate-Michael-Levitt-Global-health-cooperation-inevitable-1Stror61xx6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Renowned scientists gather in Guangzhou for World Life-Sci Conference",
-      "description": "Themed \"Life Science: Openness, Integration and Innovation,\" the 2026 World Life Science Conference opened at the Guangzhou Baiyun International Convention Center on Saturday.",
-      "link": "https://news.cgtn.com/news/2026-11-28/Renowned-scientists-gather-in-Guangzhou-for-World-Life-Sci-Conference-1Sr3d7Lr2x2/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Vietnam to host over 200 activities during APEC 2027",
+      "description": "Vietnam expects to organize more than 200 activities during Asia-Pacific Economic Cooperation (APEC) Year 2027, including 11 ministerial meetings and high-level dialogues, Standing Deputy Minister of ",
+      "link": "https://news.cgtn.com/news/2026-11-27/Vietnam-to-host-over-200-activities-during-APEC-2027-1SpEoIuLWXC/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Israel kills Hamas official overseeing economy, education",
-      "description": "Israel kills Hamas official overseeing economy, education",
-      "link": "https://news.cgtn.com/news/2026-11-26/news-1SnTCsxOXcI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Nepal and UN roll out $49.94m flood defense for Himalayan communities",
+      "description": "Nepal and UN roll out $49.94m flood defense for Himalayan communities",
+      "link": "https://news.cgtn.com/news/2026-11-26/Nepal-and-UN-roll-out-49-94m-flood-defense-for-Himalayan-communities-1SnKwEsyMY8/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-      "description": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+      "description": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Afrikaners Cry Foul Over White Supremacy Accusations",
-      "description": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
-      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+      "description": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "description": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "description": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "description": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
+      "description": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 8,
-    "grammarIndex": 14,
-    "speakingIndex": 20,
+    "wordIndex": 9,
+    "grammarIndex": 15,
+    "speakingIndex": 21,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 8,
+    "wordPriorityPosition": 9,
     "wordPriorityTotal": 18
   }
 }
