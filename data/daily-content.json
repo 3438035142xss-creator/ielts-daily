@@ -1,83 +1,78 @@
 {
-  "date": "2026-11-30",
-  "weekday": "Monday",
-  "generatedAt": "2026-11-30T06:33:18.643Z",
+  "date": "2026-12-01",
+  "weekday": "Tuesday",
+  "generatedAt": "2026-12-01T14:36:52.268Z",
   "word": {
-    "word": "discrepancy",
-    "phonetic": "/dɪsˈkrepənsi/",
-    "partOfSpeech": "n.",
-    "definition": "差异；不一致",
-    "example": "There was a discrepancy between the official report and eyewitness accounts.",
-    "exampleTranslation": "官方报告与目击者陈述之间存在差异。",
+    "word": "fluctuate",
+    "phonetic": "/ˈflʌktʃueɪt/",
+    "partOfSpeech": "v.",
+    "definition": "波动；起伏",
+    "example": "Oil prices fluctuated wildly throughout the year.",
+    "exampleTranslation": "全年油价波动剧烈。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "There's a discrepancy in the financial records.",
-      "movie": "The Big Short",
-      "year": 2015,
-      "character": "Michael Burry"
+      "quote": "The markets fluctuate, but the principle remains.",
+      "movie": "The Wolf of Wall Street",
+      "year": 2013,
+      "character": "Jordan Belfort"
     },
-    "youglish": "https://youglish.com/getbyword?q=discrepancy"
+    "youglish": "https://youglish.com/getbyword?q=fluctuate"
   },
   "grammar": {
-    "title": "独立主格结构",
-    "category": "特殊句式",
-    "explanation": "独立主格结构由名词/代词 + 分词/形容词/副词/不定式/介词短语构成，其逻辑主语与主句主语不同，作状语表伴随、原因、条件等。",
-    "structure": "名词 + 分词/形容词, 主句",
+    "title": "间接引语",
+    "category": "引语",
+    "explanation": "间接引语转述他人话语时，需注意时态呼应（主句过去时，从句时态前移）、人称变化、时间地点状语变化。",
+    "structure": "主语 + said/told + (that) + 宾语从句",
     "examples": [
       {
-        "sentence": "Weather permitting, we will go hiking tomorrow.",
-        "translation": "天气允许的话，我们明天去远足。",
-        "note": "名词+现在分词"
-      },
-      {
-        "sentence": "The work finished, we went home happily.",
-        "translation": "工作完成了，我们高兴地回家了。",
-        "note": "名词+过去分词"
+        "sentence": "He said, \"I am tired.\" → He said (that) he was tired.",
+        "translation": "他说：「我累了。」→ 他说他累了。",
+        "note": "时态前移"
       }
     ],
-    "ieltsTip": "雅思写作中独立主格结构是高级句式的体现，但需确保逻辑主语清晰。"
+    "ieltsTip": "雅思听力中常出现间接引语转述，注意时态和人称的变化。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Daily Routine",
+    "topic": "Friends",
     "questions": [
-      "When do you usually get up?",
-      "What part of the day do you like most?",
-      "Has your routine changed much recently?",
-      "What would you like to change about your routine?"
+      "Do you prefer spending time with friends or alone?",
+      "What do you usually do with your friends?",
+      "Do you think friends should have similar personalities?",
+      "How do you make new friends?"
     ],
-    "sampleAnswer": "I'm admittedly not a morning person, so I typically drag myself out of bed around 7:30. My favorite part of the day is undeniably the evening, when I can finally unwind after a long day and devote time to reading or pursuing personal projects. My routine has shifted considerably in recent months—I used to commute to an office, but now I work remotely, which has given me more flexibility but also blurred the boundaries between work and leisure. If I could change one thing, I would wake up earlier to exercise; I know it would boost my energy levels, but breaking the habit of late nights has proven challenging.",
+    "sampleAnswer": "I value both solitude and companionship, but I lean towards spending quality time with close friends—it's invigorating to share ideas and laughter with people who truly understand me. When we meet, we often grab coffee, explore new restaurants, or simply hang out at someone's place playing board games. While similar personalities can make friendships effortless, I actually appreciate having friends with diverse temperaments and interests—they challenge my perspectives and introduce me to new experiences. Making new friends as an adult is admittedly trickier than in school, but I find that joining clubs, attending workshops, and being open to conversations with strangers all help expand my social circle organically.",
     "keywords": [
-      "drag myself",
-      "undeniably",
-      "unwind",
-      "blurred",
-      "boost"
+      "solitude",
+      "invigorating",
+      "diverse temperaments",
+      "organically",
+      "social circle"
     ],
-    "tips": "描述日常时使用频率副词，体现自然流畅。"
+    "tips": "谈论人际关系时使用情感词汇，体现深度。"
   },
   "news": [
     {
-      "title": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
-      "description": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
-      "link": "https://news.cgtn.com/news/2026-11-29/Nobel-laureate-Michael-Levitt-Global-health-cooperation-inevitable-1Stror61xx6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Pakistan's PM congratulates astronauts on historic space mission",
+      "description": "Pakistani Prime Minister Shehbaz Sharif on Monday congratulated Pakistani astronaut Muhammad Zeeshan Ali and his Chinese crewmates on their successful return to Earth following a historic space missio",
+      "link": "https://news.cgtn.com/news/2026-11-30/Pakistan-s-PM-congratulates-astronauts-on-historic-space-mission-1SuWqDp0aEU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Vietnam to host over 200 activities during APEC 2027",
-      "description": "Vietnam expects to organize more than 200 activities during Asia-Pacific Economic Cooperation (APEC) Year 2027, including 11 ministerial meetings and high-level dialogues, Standing Deputy Minister of ",
-      "link": "https://news.cgtn.com/news/2026-11-27/Vietnam-to-host-over-200-activities-during-APEC-2027-1SpEoIuLWXC/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Fatah urges concrete international action to end Israeli occupation",
+      "description": "The Palestinian National Liberation Movement (Fatah) on Saturday urged the international community to translate growing solidarity with the Palestinian people into concrete measures to end the Israeli",
+      "link": "https://news.cgtn.com/news/2026-11-28/Fatah-urges-concrete-international-action-to-end-Israeli-occupation-1SrK6kxxvz2/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Nepal and UN roll out $49.94m flood defense for Himalayan communities",
-      "description": "Nepal and UN roll out $49.94m flood defense for Himalayan communities",
-      "link": "https://news.cgtn.com/news/2026-11-26/Nepal-and-UN-roll-out-49-94m-flood-defense-for-Himalayan-communities-1SnKwEsyMY8/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Global runoff and surface water hit record lows during 2023-24 heat",
+      "description": "Global runoff and surface water hit record lows during 2023-24 heat",
+      "link": "https://news.cgtn.com/news/2026-11-28/Global-runoff-and-surface-water-hit-record-lows-during-2023-24-heat-1SrePmM0gZW/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-      "description": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+      "description": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-      "description": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+      "title": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+      "description": "The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "description": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+      "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+      "description": "Allies have expressed concern as attacks in the Mediterranean and Baltic Seas have risked affecting European countries.",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Spain's far right eyeing role in power for first time in 51 years",
-      "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "description": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-      "description": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+      "description": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+      "description": "Defence lawyers for the former Philippine president question the existence of a  death squad in the city where he was once mayor.",
+      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 9,
-    "grammarIndex": 15,
-    "speakingIndex": 21,
+    "wordIndex": 10,
+    "grammarIndex": 16,
+    "speakingIndex": 22,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 9,
+    "wordPriorityPosition": 10,
     "wordPriorityTotal": 18
   }
 }
