@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-02",
-  "weekday": "Wednesday",
-  "generatedAt": "2026-12-02T20:22:47.060Z",
+  "date": "2026-12-03",
+  "weekday": "Thursday",
+  "generatedAt": "2026-12-03T23:58:53.286Z",
   "word": {
-    "word": "implement",
-    "phonetic": "/ˈɪmplɪment/",
-    "partOfSpeech": "v./n.",
-    "definition": "实施；执行；工具",
-    "example": "The government implemented new regulations to protect the environment.",
-    "exampleTranslation": "政府实施了新规以保护环境。",
-    "ieltsLevel": "6",
+    "word": "jeopardize",
+    "phonetic": "/ˈdʒepədaɪz/",
+    "partOfSpeech": "v.",
+    "definition": "危及；损害",
+    "example": "Smoking can jeopardize your health and that of those around you.",
+    "exampleTranslation": "吸烟会危及你及周围人的健康。",
+    "ieltsLevel": "7+",
     "priority": "high",
     "movieQuote": {
-      "quote": "We must implement the plan before dawn.",
-      "movie": "Ocean's Eleven",
-      "year": 2001,
-      "character": "Danny Ocean"
+      "quote": "Don't jeopardize everything we've built.",
+      "movie": "The Godfather Part II",
+      "year": 1974,
+      "character": "Michael Corleone"
     },
-    "youglish": "https://youglish.com/getbyword?q=implement"
+    "youglish": "https://youglish.com/getbyword?q=jeopardize"
   },
   "grammar": {
-    "title": "It作形式主语/宾语",
-    "category": "特殊句式",
-    "explanation": "当真正的主语或宾语较长（如不定式短语、动名词短语、主语从句）时，用it作形式主语或形式宾语，避免头重脚轻。",
-    "structure": "It + be + adj. + to do/that从句; 主语 + v. + it + adj. + to do",
+    "title": "同位语",
+    "category": "句法",
+    "explanation": "同位语是对前面名词的补充说明，可以是名词、代词、动名词、不定式、从句等。同位语从句常用that引导。",
+    "structure": "名词 + 同位成分（名词/that从句）",
     "examples": [
       {
-        "sentence": "It is essential to maintain a healthy work-life balance.",
-        "translation": "保持健康的工作生活平衡是必要的。",
-        "note": "形式主语"
+        "sentence": "Beijing, the capital of China, is a bustling metropolis.",
+        "translation": "北京，中国的首都，是个繁华的大都市。",
+        "note": "名词作同位语"
       },
       {
-        "sentence": "I find it difficult to concentrate in noisy environments.",
-        "translation": "我发现自己在嘈杂环境中很难集中注意力。",
-        "note": "形式宾语"
+        "sentence": "The news that our team won the championship spread quickly.",
+        "translation": "我们队夺冠的消息传得很快。",
+        "note": "同位语从句"
       }
     ],
-    "ieltsTip": "雅思写作中it作形式主语是常见的高级句式，能让句子更平衡。"
+    "ieltsTip": "雅思阅读中同位语常用来解释生词或专有名词，识别同位语有助于猜词。"
   },
   "speaking": {
     "part": "Part 2",
-    "topic": "Describe a useful invention",
-    "cueCard": "Describe an invention that has changed how people live. You should say: what it is / how it works / who uses it / and explain why it is important.",
-    "sampleAnswer": "I'd like to talk about the smartphone, arguably the most transformative invention of the 21st century. Essentially a pocket-sized computer, it combines communication, computing, photography, navigation, and countless other functions through a touch-sensitive screen and internet connectivity. Virtually everyone—from young children to the elderly—now relies on smartphones for daily tasks ranging from messaging friends to managing finances. The importance of this invention cannot be overstated: it has democratized access to information, revolutionized industries from transportation to healthcare, and connected billions of people across the globe. However, this ubiquity comes with consequences—smartphones have also contributed to shortened attention spans, digital addiction, and the erosion of face-to-face interaction. Like any powerful tool, the smartphone's impact depends entirely on how thoughtfully we choose to use it.",
+    "topic": "Describe a goal you achieved",
+    "cueCard": "Describe a goal you set and worked hard to achieve. You should say: what the goal was / why you set it / how you achieved it / and explain how you felt when you achieved it.",
+    "sampleAnswer": "A goal that required tremendous effort was running a half marathon, which I set my sights on two years ago after years of being decidedly unfit. I chose this goal because I wanted to prove to myself that I could commit to something demanding and see it through. The training spanned six months, during which I gradually increased my weekly mileage, joined a running club for accountability, and overhauled my diet to support my physical exertion. There were moments of doubt, especially during cold winter mornings when the temptation to skip training was overwhelming. When I finally crossed the finish line, the sense of accomplishment was indescribable—part exhilaration, part relief, and a profound realization that discipline and perseverance can transform seemingly impossible aspirations into reality.",
     "keywords": [
-      "transformative",
-      "democratized",
-      "revolutionized",
-      "ubiquity",
-      "erosion"
+      "decidedly",
+      "accountability",
+      "overhauled",
+      "indescribable",
+      "perseverance"
     ],
-    "tips": "描述发明时既谈优点也谈缺点，体现思辨能力。"
+    "tips": "描述目标时强调努力过程，体现意志力。"
   },
   "news": [
     {
-      "title": "Arabic edition of  'Xi Jinping: The Governance of China' launched",
-      "description": "Arabic edition of  'Xi Jinping: The Governance of China' launched",
-      "link": "https://news.cgtn.com/news/2026-12-01/Arabic-edition-of-Xi-Jinping-The-Governance-of-China-launched-1SwyYe2tJII/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "UAE announces immediate withdrawal from Quad on Sudan",
+      "description": "The United Arab Emirates (UAE) announced on Wednesday its decision to withdraw from the Quad on Sudan with immediate effect, citing disputes over the priorities for resolving the conflict in the north",
+      "link": "https://news.cgtn.com/news/2026-12-02/news-1SxXyzf9g2Y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
-      "description": "Nobel laureate Michael Levitt: Global health cooperation inevitable",
-      "link": "https://news.cgtn.com/news/2026-11-29/Nobel-laureate-Michael-Levitt-Global-health-cooperation-inevitable-1Stror61xx6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Somalia targets 1.4 million children in polio drive",
+      "description": "Somalia has launched a five-day polio vaccination campaign aimed at immunizing approximately 1.4 million children under the age of five.",
+      "link": "https://newsaf.cgtn.com/news/2026-11-30/Somalia-targets-1-4-million-children-in-polio-drive-1SuzfteaASI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Nagasaki museum quietly drops Nanjing 'massacre' for 'incident'",
-      "description": "The Japanese city of Nagasaki is quietly trying to rewrite history.",
-      "link": "https://news.cgtn.com/news/2026-11-28/Nagasaki-museum-quietly-drops-Nanjing-massacre-for-incident--1SrDJ7WdkfS/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Colombian president opens new mega-prison",
+      "description": "Colombian president opens new mega-prison",
+      "link": "https://newsus.cgtn.com/news/2026-12-01/Colombian-president-opens-new-mega-prison-1Svj42Kcwgw/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-      "description": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+      "description": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-      "description": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+      "description": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-      "description": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+      "description": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "description": "The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
-      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-      "description": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
-      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "description": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 11,
-    "grammarIndex": 17,
-    "speakingIndex": 23,
+    "wordIndex": 12,
+    "grammarIndex": 18,
+    "speakingIndex": 24,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 11,
+    "wordPriorityPosition": 12,
     "wordPriorityTotal": 18
   }
 }
