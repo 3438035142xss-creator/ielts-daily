@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-04",
-  "weekday": "Friday",
-  "generatedAt": "2026-12-04T13:23:00.661Z",
+  "date": "2026-12-05",
+  "weekday": "Saturday",
+  "generatedAt": "2026-12-05T06:19:53.528Z",
   "word": {
-    "word": "lucrative",
-    "phonetic": "/ˈluːkrətɪv/",
-    "partOfSpeech": "adj.",
-    "definition": "获利丰厚的；赚钱的",
-    "example": "Software development has become a highly lucrative career path.",
-    "exampleTranslation": "软件开发已成为一条高利润的职业道路。",
-    "ieltsLevel": "7",
+    "word": "mitigate",
+    "phonetic": "/ˈmɪtɪɡeɪt/",
+    "partOfSpeech": "v.",
+    "definition": "减轻；缓和",
+    "example": "Planting trees can help mitigate the effects of climate change.",
+    "exampleTranslation": "植树有助于缓解气候变化的影响。",
+    "ieltsLevel": "7+",
     "priority": "high",
     "movieQuote": {
-      "quote": "It's a lucrative offer, but I have conditions.",
-      "movie": "The Social Network",
-      "year": 2010,
-      "character": "Sean Parker"
+      "quote": "We must mitigate the damage before it spreads.",
+      "movie": "Contagion",
+      "year": 2011,
+      "character": "Dr. Ellis Cheever"
     },
-    "youglish": "https://youglish.com/getbyword?q=lucrative"
+    "youglish": "https://youglish.com/getbyword?q=mitigate"
   },
   "grammar": {
-    "title": "将来时态的表达",
-    "category": "时态",
-    "explanation": "英语表达将来有多种方式：will/shall + do（即时决定/预测）；be going to + do（计划/迹象）；be to + do（安排）；be about to + do（即将）。",
-    "structure": "will do / be going to do / be to do / be about to do",
+    "title": "冠词的用法",
+    "category": "冠词",
+    "explanation": "a/an用于单数可数名词前表泛指或首次提及；the用于特指；零冠词用于泛指复数或不可数名词、专有名词、抽象名词等。",
+    "structure": "a/an + 单数可数名词; the + 名词; 零冠词 + 名词",
     "examples": [
       {
-        "sentence": "Look at the clouds! It is going to rain.",
-        "translation": "看那些云！要下雨了。",
-        "note": "表迹象"
+        "sentence": "A dog is a loyal animal. / The dog is a loyal animal. / Dogs are loyal animals.",
+        "translation": "狗是忠诚的动物。（三种泛指表达）",
+        "note": "泛指的三种方式"
       },
       {
-        "sentence": "The Prime Minister is to visit China next month.",
-        "translation": "首相将于下个月访问中国。",
-        "note": "官方安排"
+        "sentence": "Love is more important than money.",
+        "translation": "爱比金钱更重要。",
+        "note": "抽象名词零冠词"
       }
     ],
-    "ieltsTip": "雅思口语Part 2描述未来计划时，准确使用将来时态表达能让语言更地道。"
+    "ieltsTip": "冠词错误是雅思写作评分中常扣分的细节，特别是不可数名词前零冠词的使用。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Media",
+    "topic": "Family",
     "questions": [
-      "How has the media changed in recent years?",
-      "Do you trust the news media?",
-      "What responsibilities do journalists have?",
-      "How does social media influence public opinion?"
+      "How have family structures changed in your country?",
+      "What role do grandparents play in modern families?",
+      "Is it better for children to grow up in large or small families?",
+      "How will family relationships change in the future?"
     ],
-    "sampleAnswer": "The media landscape has been radically reshaped by digitalization, with traditional outlets losing ground to social platforms and independent content creators. Trust in mainstream media has declined in many countries, partly due to sensationalism, political bias, and the proliferation of misinformation that exploits social media algorithms. Journalists bear profound responsibilities: to verify facts rigorously, present multiple perspectives, and hold power to account—all while navigating commercial pressures and tight deadlines. Social media's influence on public opinion is profound but double-edged: it democratizes information sharing and gives voice to marginalized groups, yet it also creates echo chambers that reinforce existing beliefs and amplifies emotionally charged content at the expense of nuanced discussion. Cultivating media literacy has never been more essential.",
+    "sampleAnswer": "Family structures in China have undergone significant transformations, shifting from extended multi-generational households to smaller nuclear families, particularly in urban areas where housing constraints and career demands prevail. Grandparents still play vital roles, often serving as primary caregivers for grandchildren while parents work, though this arrangement can sometimes generate intergenerational conflicts over child-rearing philosophies. Whether large or small families are preferable depends on context: large families offer richer social support and diverse role models, while small families can provide more individualized attention and resources per child. Looking ahead, I expect family relationships will become more diverse and flexible, with rising acceptance of single-parent families, blended families, and child-free couples. The fundamental function of families—providing love, support, and belonging—will endure, even as their forms multiply.",
     "keywords": [
-      "radically",
-      "sensationalism",
-      "proliferation",
-      "echo chambers",
-      "media literacy"
+      "transformations",
+      "nuclear",
+      "caregivers",
+      "intergenerational",
+      "endure"
     ],
-    "tips": "媒体话题常用变化和影响分析。"
+    "tips": "家庭话题常用对比和趋势分析。"
   },
   "news": [
     {
-      "title": "WMO: El Nino to persist into 2027, prolonging extreme weather risks",
-      "description": "WMO: El Nino to persist into 2027, prolonging extreme weather risks",
-      "link": "https://news.cgtn.com/news/2026-12-03/WMO-El-Nino-to-persist-into-2027-prolonging-extreme-weather-risks-1SzHauef7TG/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "10th session of China-Australia High Level Dialogue held in Sydney",
+      "description": "The 10th session of the China-Australia High Level Dialogue, co-hosted by the Chinese People's Institute of Foreign Affairs and the National Foundation for Australia-China Relations, was held in Sydne",
+      "link": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China slams Japan for renaming Nanjing Massacre 'Nanjing Incident'",
-      "description": "China on Tuesday slammed Nagasaki's Atomic Bomb Museum for renaming Nanjing Massacre with the term \"Nanjing Incident.\"",
-      "link": "https://news.cgtn.com/news/2026-12-01/China-slams-Japan-for-renaming-Nanjing-Massacre-Nanjing-Incident--1SwofrCEcHC/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "FAA targets video gamers to fill air traffic controller positions",
+      "description": "The U.S. Federal Aviation Administration is turning to video gamers to help address a nationwide shortage of air traffic controllers.",
+      "link": "https://newsus.cgtn.com/news/2026-12-02/FAA-targets-video-gamers-to-fill-air-traffic-controller-positions-1SxfD9Y4AsE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "African governments urged to protect HIV treatment access for migrants",
-      "description": "As World AIDS Day is observed on December 1 under the theme \"Ending AIDS starts with access,\" calls are growing to make HIV prevention, testing and treatment available to everyone, including people wh",
-      "link": "https://newsaf.cgtn.com/news/2026-12-01/African-governments-urged-to-protect-HIV-treatment-access-for-migrants-1SwFAEhPQOs/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Sierra Leone begins 2026 population and housing census",
+      "description": "In a national address on December 1, Bio said the census would establish the country's population size, where people live and their living conditions, providing data to guide the allocation of public ",
+      "link": "https://newsaf.cgtn.com/news/2026-12-02/Sierra-Leone-begins-2026-population-and-housing-census-1SyrKIyHMNq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,7 +107,15 @@
       "category": "中文媒体"
     },
     {
-      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "description": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "source": "NYT - World",
+      "language": "en",
+      "category": "国际综合"
+    },
+    {
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "description": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
       "source": "NYT - World",
@@ -115,41 +123,33 @@
       "category": "国际综合"
     },
     {
-      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-      "description": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-      "source": "NYT - World",
-      "language": "en",
-      "category": "国际综合"
-    },
-    {
-      "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
-      "description": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "description": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "description": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Huang said 'I do not recall' 138 times in closed-door testimony",
+      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 13,
-    "grammarIndex": 19,
-    "speakingIndex": 25,
+    "wordIndex": 14,
+    "grammarIndex": 20,
+    "speakingIndex": 26,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 13,
+    "wordPriorityPosition": 14,
     "wordPriorityTotal": 18
   }
 }
