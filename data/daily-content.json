@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-05",
-  "weekday": "Saturday",
-  "generatedAt": "2026-12-05T06:19:53.528Z",
+  "date": "2026-12-06",
+  "weekday": "Sunday",
+  "generatedAt": "2026-12-06T06:04:33.564Z",
   "word": {
-    "word": "mitigate",
-    "phonetic": "/ˈmɪtɪɡeɪt/",
-    "partOfSpeech": "v.",
-    "definition": "减轻；缓和",
-    "example": "Planting trees can help mitigate the effects of climate change.",
-    "exampleTranslation": "植树有助于缓解气候变化的影响。",
-    "ieltsLevel": "7+",
+    "word": "notion",
+    "phonetic": "/ˈnəʊʃn/",
+    "partOfSpeech": "n.",
+    "definition": "概念；观念",
+    "example": "The notion of working from home was once considered unusual.",
+    "exampleTranslation": "在家办公的概念曾经被认为是反常的。",
+    "ieltsLevel": "6",
     "priority": "high",
     "movieQuote": {
-      "quote": "We must mitigate the damage before it spreads.",
-      "movie": "Contagion",
-      "year": 2011,
-      "character": "Dr. Ellis Cheever"
+      "quote": "The notion of freedom is what we fight for.",
+      "movie": "Braveheart",
+      "year": 1995,
+      "character": "William Wallace"
     },
-    "youglish": "https://youglish.com/getbyword?q=mitigate"
+    "youglish": "https://youglish.com/getbyword?q=notion"
   },
   "grammar": {
-    "title": "冠词的用法",
-    "category": "冠词",
-    "explanation": "a/an用于单数可数名词前表泛指或首次提及；the用于特指；零冠词用于泛指复数或不可数名词、专有名词、抽象名词等。",
-    "structure": "a/an + 单数可数名词; the + 名词; 零冠词 + 名词",
+    "title": "分词作定语",
+    "category": "非谓语动词",
+    "explanation": "现在分词（-ing）作定语表主动或进行；过去分词（-ed）作定语表被动或完成。可前置也可后置。",
+    "structure": "名词 + -ing/-ed(短语)",
     "examples": [
       {
-        "sentence": "A dog is a loyal animal. / The dog is a loyal animal. / Dogs are loyal animals.",
-        "translation": "狗是忠诚的动物。（三种泛指表达）",
-        "note": "泛指的三种方式"
+        "sentence": "The exciting news spread quickly.",
+        "translation": "这个令人兴奋的消息传得很快。",
+        "note": "现在分词表主动"
       },
       {
-        "sentence": "Love is more important than money.",
-        "translation": "爱比金钱更重要。",
-        "note": "抽象名词零冠词"
+        "sentence": "The book written by him is a bestseller.",
+        "translation": "他写的书是畅销书。",
+        "note": "过去分词表被动"
       }
     ],
-    "ieltsTip": "冠词错误是雅思写作评分中常扣分的细节，特别是不可数名词前零冠词的使用。"
+    "ieltsTip": "雅思阅读中分词作定语常让句子变长，识别分词及其修饰对象是理解长难句的关键。"
   },
   "speaking": {
-    "part": "Part 3",
-    "topic": "Family",
+    "part": "Part 1",
+    "topic": "Reading",
     "questions": [
-      "How have family structures changed in your country?",
-      "What role do grandparents play in modern families?",
-      "Is it better for children to grow up in large or small families?",
-      "How will family relationships change in the future?"
+      "Do you like reading?",
+      "What kind of books do you read?",
+      "Do you prefer e-books or paper books?",
+      "What was the last book you read?"
     ],
-    "sampleAnswer": "Family structures in China have undergone significant transformations, shifting from extended multi-generational households to smaller nuclear families, particularly in urban areas where housing constraints and career demands prevail. Grandparents still play vital roles, often serving as primary caregivers for grandchildren while parents work, though this arrangement can sometimes generate intergenerational conflicts over child-rearing philosophies. Whether large or small families are preferable depends on context: large families offer richer social support and diverse role models, while small families can provide more individualized attention and resources per child. Looking ahead, I expect family relationships will become more diverse and flexible, with rising acceptance of single-parent families, blended families, and child-free couples. The fundamental function of families—providing love, support, and belonging—will endure, even as their forms multiply.",
+    "sampleAnswer": "I'm an avid reader, finding few pleasures as satisfying as getting lost in a good book. My reading tastes are fairly broad, encompassing literary fiction, biographies, and popular science. When it comes to format, I have a soft spot for paper books—the tactile sensation of turning pages and the unmistakable scent of printed paper create an irreplaceable reading experience. However, I also appreciate e-books for their convenience, especially when traveling. The last book I finished was 'Sapiens' by Yuval Noah Harari, a thought-provoking exploration of human history that fundamentally challenged my understanding of how civilizations develop.",
     "keywords": [
-      "transformations",
-      "nuclear",
-      "caregivers",
-      "intergenerational",
-      "endure"
+      "avid",
+      "encompassing",
+      "tactile",
+      "irreplaceable",
+      "thought-provoking"
     ],
-    "tips": "家庭话题常用对比和趋势分析。"
+    "tips": "描述阅读时使用具体书名和感受，体现真实性。"
   },
   "news": [
     {
-      "title": "10th session of China-Australia High Level Dialogue held in Sydney",
-      "description": "The 10th session of the China-Australia High Level Dialogue, co-hosted by the Chinese People's Institute of Foreign Affairs and the National Foundation for Australia-China Relations, was held in Sydne",
-      "link": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Poll: How people across 43 countries view the rise of the Global South",
+      "description": "To understand global views on the rise of the Global South, CGTN and Renmin University of China surveyed 25,000 respondents across 43 countries. Findings showed respondents generally believe Global So",
+      "link": "https://news.cgtn.com/news/2026-12-05/Poll-How-people-across-43-countries-view-the-rise-of-the-Global-South-1SCDGuvv07m/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "FAA targets video gamers to fill air traffic controller positions",
-      "description": "The U.S. Federal Aviation Administration is turning to video gamers to help address a nationwide shortage of air traffic controllers.",
-      "link": "https://newsus.cgtn.com/news/2026-12-02/FAA-targets-video-gamers-to-fill-air-traffic-controller-positions-1SxfD9Y4AsE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "'It is great to be home': American pickleball players return to China",
+      "description": "'It is great to be home': American pickleball players return to China",
+      "link": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Sierra Leone begins 2026 population and housing census",
-      "description": "In a national address on December 1, Bio said the census would establish the country's population size, where people live and their living conditions, providing data to guide the allocation of public ",
-      "link": "https://newsaf.cgtn.com/news/2026-12-02/Sierra-Leone-begins-2026-population-and-housing-census-1SyrKIyHMNq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Little girl tries to fight officer after her mom is tackled to ground",
+      "description": "Little girl tries to fight officer after her mom is tackled to ground",
+      "link": "https://newsus.cgtn.com/news/2026-12-04/Little-girl-tries-to-fight-officer-after-her-mom-is-tackled-to-ground-1SAiCaSPWNO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "description": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
-      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "description": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-      "description": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+      "description": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-      "description": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "description": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Huang said 'I do not recall' 138 times in closed-door testimony",
-      "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 14,
-    "grammarIndex": 20,
-    "speakingIndex": 26,
+    "wordIndex": 15,
+    "grammarIndex": 21,
+    "speakingIndex": 27,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 14,
+    "wordPriorityPosition": 15,
     "wordPriorityTotal": 18
   }
 }
