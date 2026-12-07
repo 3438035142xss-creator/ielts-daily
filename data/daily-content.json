@@ -1,83 +1,78 @@
 {
-  "date": "2026-12-06",
-  "weekday": "Sunday",
-  "generatedAt": "2026-12-06T06:04:33.564Z",
+  "date": "2026-12-07",
+  "weekday": "Monday",
+  "generatedAt": "2026-12-07T06:33:57.926Z",
   "word": {
-    "word": "notion",
-    "phonetic": "/ˈnəʊʃn/",
-    "partOfSpeech": "n.",
-    "definition": "概念；观念",
-    "example": "The notion of working from home was once considered unusual.",
-    "exampleTranslation": "在家办公的概念曾经被认为是反常的。",
-    "ieltsLevel": "6",
+    "word": "prevalent",
+    "phonetic": "/ˈprevələnt/",
+    "partOfSpeech": "adj.",
+    "definition": "普遍的；盛行的",
+    "example": "This disease is more prevalent in tropical regions.",
+    "exampleTranslation": "这种疾病在热带地区更为普遍。",
+    "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "The notion of freedom is what we fight for.",
-      "movie": "Braveheart",
-      "year": 1995,
-      "character": "William Wallace"
+      "quote": "Corruption is prevalent in these parts.",
+      "movie": "Traffic",
+      "year": 2000,
+      "character": "Javier Rodriguez"
     },
-    "youglish": "https://youglish.com/getbyword?q=notion"
+    "youglish": "https://youglish.com/getbyword?q=prevalent"
   },
   "grammar": {
-    "title": "分词作定语",
-    "category": "非谓语动词",
-    "explanation": "现在分词（-ing）作定语表主动或进行；过去分词（-ed）作定语表被动或完成。可前置也可后置。",
-    "structure": "名词 + -ing/-ed(短语)",
+    "title": "条件句的混合用法",
+    "category": "虚拟语气",
+    "explanation": "混合条件句指主从句时间不一致的条件句，需根据各自时间调整动词形式。如：与过去事实相反的条件 + 对现在的影响。",
+    "structure": "If + had done, would + do（过去条件+现在结果）",
     "examples": [
       {
-        "sentence": "The exciting news spread quickly.",
-        "translation": "这个令人兴奋的消息传得很快。",
-        "note": "现在分词表主动"
-      },
-      {
-        "sentence": "The book written by him is a bestseller.",
-        "translation": "他写的书是畅销书。",
-        "note": "过去分词表被动"
+        "sentence": "If I had studied medicine, I would be a doctor now.",
+        "translation": "如果我当初学医，现在就是医生了。",
+        "note": "过去条件+现在结果"
       }
     ],
-    "ieltsTip": "雅思阅读中分词作定语常让句子变长，识别分词及其修饰对象是理解长难句的关键。"
+    "ieltsTip": "雅思写作中混合条件句可体现对假设情况的深入分析，是高分句式。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Reading",
+    "topic": "Sports",
     "questions": [
-      "Do you like reading?",
-      "What kind of books do you read?",
-      "Do you prefer e-books or paper books?",
-      "What was the last book you read?"
+      "Do you like sports?",
+      "What sports do you enjoy watching or playing?",
+      "How often do you exercise?",
+      "Did you play sports when you were a child?"
     ],
-    "sampleAnswer": "I'm an avid reader, finding few pleasures as satisfying as getting lost in a good book. My reading tastes are fairly broad, encompassing literary fiction, biographies, and popular science. When it comes to format, I have a soft spot for paper books—the tactile sensation of turning pages and the unmistakable scent of printed paper create an irreplaceable reading experience. However, I also appreciate e-books for their convenience, especially when traveling. The last book I finished was 'Sapiens' by Yuval Noah Harari, a thought-provoking exploration of human history that fundamentally challenged my understanding of how civilizations develop.",
+    "sampleAnswer": "I genuinely enjoy sports, both as a participant and a spectator. As a player, I'm particularly fond of badminton and swimming—they provide excellent cardiovascular workouts while being relatively gentle on the joints. As a spectator, I'm captivated by tennis and football, especially during major tournaments. I try to exercise at least three times a week, though work commitments sometimes interfere with this routine. As a child, I was quite active, participating in school basketball teams and spending countless afternoons cycling with friends. Those early experiences instilled in me a lifelong appreciation for physical activity and team spirit.",
     "keywords": [
-      "avid",
-      "encompassing",
-      "tactile",
-      "irreplaceable",
-      "thought-provoking"
+      "cardiovascular",
+      "captivated",
+      "tournaments",
+      "instilled",
+      "team spirit"
     ],
-    "tips": "描述阅读时使用具体书名和感受，体现真实性。"
+    "tips": "谈论运动时使用动作动词，体现活力。"
   },
   "news": [
     {
-      "title": "Poll: How people across 43 countries view the rise of the Global South",
-      "description": "To understand global views on the rise of the Global South, CGTN and Renmin University of China surveyed 25,000 respondents across 43 countries. Findings showed respondents generally believe Global So",
-      "link": "https://news.cgtn.com/news/2026-12-05/Poll-How-people-across-43-countries-view-the-rise-of-the-Global-South-1SCDGuvv07m/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
+      "description": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
+      "link": "https://news.cgtn.com/news/2026-12-04/news-1SBAuC21ROU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "'It is great to be home': American pickleball players return to China",
-      "description": "'It is great to be home': American pickleball players return to China",
-      "link": "https://news.cgtn.com/news/2026-12-06/-It-is-great-to-be-home-American-pickleball-players-return-to-China-1SCS4D4aKis/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Ghana, South Africa reach final 2027 Women’s World Cup play-offs",
+      "description": "Ghana and South Africa have successfully cleared the final hurdle of the preliminary stage of the play-off tournament for the FIFA Women’s World Cup, Brazil 2027. Both African sides confirmed their qu",
+      "link": "https://newsaf.cgtn.com/news/2026-12-07/Ghana-South-Africa-reach-final-2027-Women-s-World-Cup-play-offs-1SERr09A9G0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Little girl tries to fight officer after her mom is tackled to ground",
-      "description": "Little girl tries to fight officer after her mom is tackled to ground",
-      "link": "https://newsus.cgtn.com/news/2026-12-04/Little-girl-tries-to-fight-officer-after-her-mom-is-tackled-to-ground-1SAiCaSPWNO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Japan's expanding missile deployments raise regional security concerns",
+      "description": "Japan's plan to deploy Type-25 Hyper Velocity Gliding Projectile missiles in Hokkaido, northern Japan, has sparked concerns over a potential breach of the country's exclusively defense-oriented policy",
+      "link": "https://news.cgtn.com/news/2026-12-04/Japan-s-expanding-missile-deployments-raise-regional-security-concerns-1SAV1v5rSo0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "description": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "description": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-      "description": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
-      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "description": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "description": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "description": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Eisenkot says he is ready to form Israeli government",
+      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "description": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "'They hate you', Zelensky warns UK about Russia",
+      "description": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 15,
-    "grammarIndex": 21,
-    "speakingIndex": 27,
+    "wordIndex": 16,
+    "grammarIndex": 22,
+    "speakingIndex": 28,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 15,
+    "wordPriorityPosition": 16,
     "wordPriorityTotal": 18
   }
 }
