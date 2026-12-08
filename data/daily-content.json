@@ -1,78 +1,73 @@
 {
-  "date": "2026-12-07",
-  "weekday": "Monday",
-  "generatedAt": "2026-12-07T06:33:57.926Z",
+  "date": "2026-12-08",
+  "weekday": "Tuesday",
+  "generatedAt": "2026-12-08T10:00:24.379Z",
   "word": {
-    "word": "prevalent",
-    "phonetic": "/ˈprevələnt/",
-    "partOfSpeech": "adj.",
-    "definition": "普遍的；盛行的",
-    "example": "This disease is more prevalent in tropical regions.",
-    "exampleTranslation": "这种疾病在热带地区更为普遍。",
+    "word": "undermine",
+    "phonetic": "/ˌʌndəˈmaɪn/",
+    "partOfSpeech": "v.",
+    "definition": "破坏；削弱",
+    "example": "Constant criticism can undermine a child's self-confidence.",
+    "exampleTranslation": "持续的批评会削弱孩子的自信心。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "Corruption is prevalent in these parts.",
-      "movie": "Traffic",
-      "year": 2000,
-      "character": "Javier Rodriguez"
+      "quote": "They will try to undermine your authority.",
+      "movie": "Lincoln",
+      "year": 2012,
+      "character": "Abraham Lincoln"
     },
-    "youglish": "https://youglish.com/getbyword?q=prevalent"
+    "youglish": "https://youglish.com/getbyword?q=undermine"
   },
   "grammar": {
-    "title": "条件句的混合用法",
+    "title": "wish和hope的用法",
     "category": "虚拟语气",
-    "explanation": "混合条件句指主从句时间不一致的条件句，需根据各自时间调整动词形式。如：与过去事实相反的条件 + 对现在的影响。",
-    "structure": "If + had done, would + do（过去条件+现在结果）",
+    "explanation": "wish表愿望，从句用虚拟语气（与现在相反用过去式，与过去相反用过去完成时）；hope表希望，从句用陈述语气。",
+    "structure": "wish + 过去式/过去完成时; hope + 现在时/将来时",
     "examples": [
       {
-        "sentence": "If I had studied medicine, I would be a doctor now.",
-        "translation": "如果我当初学医，现在就是医生了。",
-        "note": "过去条件+现在结果"
+        "sentence": "I wish I were taller. / I hope you will succeed.",
+        "translation": "我希望我能更高些。/ 我希望你会成功。",
+        "note": "wish虚拟/hope陈述"
       }
     ],
-    "ieltsTip": "雅思写作中混合条件句可体现对假设情况的深入分析，是高分句式。"
+    "ieltsTip": "雅思口语中wish和hope的区分是常见考点，注意虚拟语气的运用。"
   },
   "speaking": {
-    "part": "Part 1",
-    "topic": "Sports",
-    "questions": [
-      "Do you like sports?",
-      "What sports do you enjoy watching or playing?",
-      "How often do you exercise?",
-      "Did you play sports when you were a child?"
-    ],
-    "sampleAnswer": "I genuinely enjoy sports, both as a participant and a spectator. As a player, I'm particularly fond of badminton and swimming—they provide excellent cardiovascular workouts while being relatively gentle on the joints. As a spectator, I'm captivated by tennis and football, especially during major tournaments. I try to exercise at least three times a week, though work commitments sometimes interfere with this routine. As a child, I was quite active, participating in school basketball teams and spending countless afternoons cycling with friends. Those early experiences instilled in me a lifelong appreciation for physical activity and team spirit.",
+    "part": "Part 2",
+    "topic": "Describe a piece of advice you received",
+    "cueCard": "Describe a useful piece of advice you received. You should say: what the advice was / who gave it to you / when you received it / and explain why it was useful.",
+    "sampleAnswer": "The most valuable advice I've ever received came from my grandfather when I was agonizing over which university to attend. He simply said, 'Don't choose a path because it's prestigious; choose it because it genuinely interests you.' At the time, I was tempted to pursue a law degree at a top university, partly to impress others. My grandfather's words gave me the courage to follow my true passion for environmental science, even though it meant attending a less renowned institution. This advice proved invaluable because it spared me from years of potential misery in a field I didn't love, and it set me on a career path that I find genuinely fulfilling. More broadly, it taught me to make decisions based on intrinsic motivation rather than external validation, a principle that continues to guide me in both personal and professional life.",
     "keywords": [
-      "cardiovascular",
-      "captivated",
-      "tournaments",
-      "instilled",
-      "team spirit"
+      "agonizing",
+      "prestigious",
+      "intrinsic motivation",
+      "external validation",
+      "fulfilling"
     ],
-    "tips": "谈论运动时使用动作动词，体现活力。"
+    "tips": "描述建议时强调其深远影响，体现反思。"
   },
   "news": [
     {
-      "title": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
-      "description": "Israeli PM offers concessions to Eisenkot in bid to form unity govt.",
-      "link": "https://news.cgtn.com/news/2026-12-04/news-1SBAuC21ROU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Death toll from attacks in Nigeria’s Plateau State rises to 98",
+      "description": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau State has risen to at least 98, with 11 people still missing, according to a local community leader.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-07/Death-toll-from-attacks-in-Nigeria-s-Plateau-State-rises-to-98-1SGf8Q18zWo/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Ghana, South Africa reach final 2027 Women’s World Cup play-offs",
-      "description": "Ghana and South Africa have successfully cleared the final hurdle of the preliminary stage of the play-off tournament for the FIFA Women’s World Cup, Brazil 2027. Both African sides confirmed their qu",
-      "link": "https://newsaf.cgtn.com/news/2026-12-07/Ghana-South-Africa-reach-final-2027-Women-s-World-Cup-play-offs-1SERr09A9G0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Wang Yi: China, Germany should uphold dialogue and cooperation",
+      "description": "China and Germany should continue to strengthen dialogue and pursue mutually beneficial cooperation, Chinese Foreign Minister Wang Yi said on Monday, calling for closer coordination to promote the ste",
+      "link": "https://news.cgtn.com/news/2026-12-07/Wang-Yi-China-Germany-should-uphold-dialogue-and-cooperation-1SGHxiDGcKc/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Japan's expanding missile deployments raise regional security concerns",
-      "description": "Japan's plan to deploy Type-25 Hyper Velocity Gliding Projectile missiles in Hokkaido, northern Japan, has sparked concerns over a potential breach of the country's exclusively defense-oriented policy",
-      "link": "https://news.cgtn.com/news/2026-12-04/Japan-s-expanding-missile-deployments-raise-regional-security-concerns-1SAV1v5rSo0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+      "description": "Iran says US F-16 jet downed by 'friendly fire' over Strait of Hormuz",
+      "link": "https://news.cgtn.com/news/2026-12-05/news-1SCRkbCniAU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +97,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "description": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+      "description": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still re",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-      "description": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
-      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "description": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-      "description": "The authorities reported no injuries in the attack by the Yemeni-based militia on Sunday, its fifth attack to damage an office tower in Riyadh in the past month.",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "title": "Australian Arrested on Suspicion of Collecting Information for China",
+      "description": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+      "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Eisenkot says he is ready to form Israeli government",
-      "description": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "'They hate you', Zelensky warns UK about Russia",
-      "description": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "description": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "description": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +149,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 16,
-    "grammarIndex": 22,
-    "speakingIndex": 28,
+    "wordIndex": 17,
+    "grammarIndex": 23,
+    "speakingIndex": 29,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 16,
+    "wordPriorityPosition": 17,
     "wordPriorityTotal": 18
   }
 }
