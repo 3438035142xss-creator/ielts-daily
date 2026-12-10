@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-09",
-  "weekday": "Wednesday",
-  "generatedAt": "2026-12-09T09:57:59.187Z",
+  "date": "2026-12-10",
+  "weekday": "Thursday",
+  "generatedAt": "2026-12-10T13:16:52.471Z",
   "word": {
-    "word": "viable",
-    "phonetic": "/ˈvaɪəbl/",
-    "partOfSpeech": "adj.",
-    "definition": "可行的；能存活的",
-    "example": "Solar energy is now a viable alternative to fossil fuels.",
-    "exampleTranslation": "太阳能现在是化石燃料的可行替代品。",
+    "word": "obscure",
+    "phonetic": "/əbˈskjʊə(r)/",
+    "partOfSpeech": "adj./v.",
+    "definition": "模糊的；晦涩的；使模糊",
+    "example": "The origins of this tradition remain obscure to historians.",
+    "exampleTranslation": "这一传统的起源对历史学家来说仍然模糊不清。",
     "ieltsLevel": "7",
-    "priority": "high",
+    "priority": "medium",
     "movieQuote": {
-      "quote": "Is there a viable alternative?",
-      "movie": "The Matrix",
-      "year": 1999,
-      "character": "Morpheus"
+      "quote": "His motives remain obscure to all of us.",
+      "movie": "The Imitation Game",
+      "year": 2014,
+      "character": "Alan Turing"
     },
-    "youglish": "https://youglish.com/getbyword?q=viable"
+    "youglish": "https://youglish.com/getbyword?q=obscure"
   },
   "grammar": {
-    "title": "so...that与such...that",
-    "category": "结果状语",
-    "explanation": "so + 形容词/副词 + that从句；such + (a/an) + 形容词 + 名词 + that从句。so强调程度，such强调性质。",
-    "structure": "so + adj./adv. + that; such + (a/an) + adj. + n. + that",
+    "title": "there be句型",
+    "category": "特殊句式",
+    "explanation": "there be句型表存在，主语在be后。注意就近原则（be动词与其后第一个名词一致）；不能与have混用。",
+    "structure": "There + be + 主语 + 状语",
     "examples": [
       {
-        "sentence": "The film was so boring that I fell asleep.",
-        "translation": "电影太无聊了，我睡着了。",
-        "note": "so + 形容词"
+        "sentence": "There is a book and two pens on the desk.",
+        "translation": "桌上有本书和两支笔。",
+        "note": "就近原则，用is"
       },
       {
-        "sentence": "It was such a boring film that I fell asleep.",
-        "translation": "这是如此无聊的电影，我睡着了。",
-        "note": "such + 名词短语"
+        "sentence": "There exist various opinions on this issue.",
+        "translation": "在这个问题上存在各种观点。",
+        "note": "be可替换为exist/seem等"
       }
     ],
-    "ieltsTip": "雅思写作中so/such...that结构可增强表达的感染力，让论述更生动。"
+    "ieltsTip": "雅思写作中there be句型描述现象或数据时常用，但避免与have混用是基础。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Hometown",
+    "topic": "Study / Work",
     "questions": [
-      "Where is your hometown?",
-      "What do you like most about your hometown?",
-      "Is there anything you dislike about your hometown?",
-      "Would you say your hometown is a good place to live?"
+      "Are you a student or do you work?",
+      "What is your favorite subject / aspect of your job?",
+      "Why did you choose this field?",
+      "What do you plan to do in the future?"
     ],
-    "sampleAnswer": "I was born and raised in Hangzhou, a picturesque city in eastern China famous for its West Lake. What I love most is the perfect blend of natural beauty and modern convenience—you can hike in the hills in the morning and work in a high-tech office in the afternoon. If I had to name one downside, it would be the traffic congestion during rush hours, which can be rather frustrating. Overall, though, I genuinely believe it's an excellent place to settle down, thanks to its robust economy and rich cultural heritage.",
+    "sampleAnswer": "I'm currently a university student majoring in computer science. My favorite aspect is artificial intelligence—it's fascinating how machines can be trained to perform tasks that once required human intelligence. I chose this field because it's at the forefront of technological innovation and offers immense potential to solve real-world problems. In the future, I aspire to pursue a master's degree abroad and eventually work in an AI research lab.",
     "keywords": [
-      "picturesque",
-      "blend",
-      "congestion",
-      "robust",
-      "cultural heritage"
+      "major in",
+      "fascinating",
+      "forefront",
+      "innovation",
+      "aspire"
     ],
-    "tips": "Part 1 回答 2-3 句即可，注意直接切题，展示词汇多样性。"
+    "tips": "用具体例子让回答生动，避免空泛。"
   },
   "news": [
     {
-      "title": "MOFA: China, US have shared duty to uphold postwar international order",
-      "description": "A spokesperson for the Chinese Foreign Ministry said on Tuesday that China and the US have a shared responsibility to uphold the postwar international order and prevent the resurgence of militarism.",
-      "link": "https://news.cgtn.com/news/2026-12-08/MOFA-China-US-have-shared-duty-to-uphold-postwar-international-order-1SIa8RoEPPW/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "German politician: Confidence and openness drive China's modernization",
+      "description": "Ahead of the upcoming 21st G20 Summit, Hans-Peter Friedrich, former vice president of the German Bundestag, told CGTN that what has happened in China since his first visit in 2000 is \"incredible,\" att",
+      "link": "https://news.cgtn.com/news/2026-12-09/German-politician-Confidence-and-openness-drive-China-s-modernization-1SJartrdBSM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "UN refugee chief urges lasting solutions for displaced people",
-      "description": "UN High Commissioner for Refugees Barham Salih has urged world leaders to move beyond indefinite reliance on humanitarian aid and prioritize long-term solutions for millions of displaced people.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-08/UN-refugee-chief-urges-lasting-solutions-for-displaced-people-1SGy4kQaVzO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Indonesian envoy: G20 developing members must pursue their interests",
+      "description": "Indonesian envoy: G20 developing members must pursue their interests",
+      "link": "https://news.cgtn.com/news/2026-12-09/Indonesian-envoy-G20-developing-members-must-pursue-their-interests-1SJC6LIWiCQ/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "'Copyright in China 2026' exhibition held in Geneva",
-      "description": "\"Copyright in China 2026,\" an event hosted by the World Intellectual Property Organization (WIPO), was held at WIPO headquarters in Geneva, Switzerland, from November 30 to December 4.",
-      "link": "https://news.cgtn.com/news/2026-12-06/-Copyright-in-China-2026-exhibition-held-in-Geneva-1SEBfD5zLry/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Death toll from attacks in Nigeria’s Plateau State rises to 98",
+      "description": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau State has risen to at least 98, with 11 people still missing, according to a local community leader.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-07/Death-toll-from-attacks-in-Nigeria-s-Plateau-State-rises-to-98-1SGf8Q18zWo/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-      "description": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "description": "President Vladimir V. Putin used his annual news conference to issue a broadside against Ukraine’s European allies.",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Kenyan High Court Voids Health Deal With U.S.",
-      "description": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
-      "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
+      "description": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-      "description": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
-      "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "description": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "description": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 18,
-    "grammarIndex": 24,
-    "speakingIndex": 1,
+    "wordIndex": 19,
+    "grammarIndex": 25,
+    "speakingIndex": 2,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
-    "wordPriority": "high",
-    "wordPriorityPosition": 18,
-    "wordPriorityTotal": 18
+    "wordPriority": "medium",
+    "wordPriorityPosition": 1,
+    "wordPriorityTotal": 11
   }
 }
