@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-10",
-  "weekday": "Thursday",
-  "generatedAt": "2026-12-10T13:16:52.471Z",
+  "date": "2026-12-11",
+  "weekday": "Friday",
+  "generatedAt": "2026-12-11T13:54:17.232Z",
   "word": {
-    "word": "obscure",
-    "phonetic": "/əbˈskjʊə(r)/",
-    "partOfSpeech": "adj./v.",
-    "definition": "模糊的；晦涩的；使模糊",
-    "example": "The origins of this tradition remain obscure to historians.",
-    "exampleTranslation": "这一传统的起源对历史学家来说仍然模糊不清。",
-    "ieltsLevel": "7",
+    "word": "reluctant",
+    "phonetic": "/rɪˈlʌktənt/",
+    "partOfSpeech": "adj.",
+    "definition": "不情愿的；勉强的",
+    "example": "She was reluctant to share her personal information online.",
+    "exampleTranslation": "她不情愿在网上分享个人信息。",
+    "ieltsLevel": "6",
     "priority": "medium",
     "movieQuote": {
-      "quote": "His motives remain obscure to all of us.",
-      "movie": "The Imitation Game",
-      "year": 2014,
-      "character": "Alan Turing"
+      "quote": "I'm reluctant to trust anyone in this town.",
+      "movie": "Chinatown",
+      "year": 1974,
+      "character": "J.J. Gittes"
     },
-    "youglish": "https://youglish.com/getbyword?q=obscure"
+    "youglish": "https://youglish.com/getbyword?q=reluctant"
   },
   "grammar": {
-    "title": "there be句型",
-    "category": "特殊句式",
-    "explanation": "there be句型表存在，主语在be后。注意就近原则（be动词与其后第一个名词一致）；不能与have混用。",
-    "structure": "There + be + 主语 + 状语",
+    "title": "省略与替代",
+    "category": "语篇衔接",
+    "explanation": "为避免重复，英语常用省略（省略与上下文相同的部分）和替代（用do/so/one等替代上文内容）让句子简洁。",
+    "structure": "do/does/did替代动词; so替代句子; one/ones替代名词",
     "examples": [
       {
-        "sentence": "There is a book and two pens on the desk.",
-        "translation": "桌上有本书和两支笔。",
-        "note": "就近原则，用is"
+        "sentence": "—Will he come? —I hope so.",
+        "translation": "—他会来吗？—我希望如此。",
+        "note": "so替代that he will come"
       },
       {
-        "sentence": "There exist various opinions on this issue.",
-        "translation": "在这个问题上存在各种观点。",
-        "note": "be可替换为exist/seem等"
+        "sentence": "I don't like this shirt. Show me a smaller one.",
+        "translation": "我不喜欢这件衬衫。给我看件小一点的。",
+        "note": "one替代shirt"
       }
     ],
-    "ieltsTip": "雅思写作中there be句型描述现象或数据时常用，但避免与have混用是基础。"
+    "ieltsTip": "雅思口语和写作中恰当使用省略与替代，可让语言更自然、更地道。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Study / Work",
+    "topic": "Hobbies",
     "questions": [
-      "Are you a student or do you work?",
-      "What is your favorite subject / aspect of your job?",
-      "Why did you choose this field?",
-      "What do you plan to do in the future?"
+      "What do you do in your free time?",
+      "How long have you had this hobby?",
+      "Is it an expensive hobby?",
+      "Do you prefer indoor or outdoor activities?"
     ],
-    "sampleAnswer": "I'm currently a university student majoring in computer science. My favorite aspect is artificial intelligence—it's fascinating how machines can be trained to perform tasks that once required human intelligence. I chose this field because it's at the forefront of technological innovation and offers immense potential to solve real-world problems. In the future, I aspire to pursue a master's degree abroad and eventually work in an AI research lab.",
+    "sampleAnswer": "In my free time, I'm particularly fond of reading and photography. I picked up reading when I was around ten, and it's been an indispensable part of my life ever since. Photography, on the other hand, is relatively new—I started about two years ago. While cameras can be quite pricey, I manage to keep costs down by using my smartphone and focusing on composition rather than equipment. I enjoy both indoor and outdoor activities, but I lean towards outdoor ones as they help me unwind after long hours of studying.",
     "keywords": [
-      "major in",
-      "fascinating",
-      "forefront",
-      "innovation",
-      "aspire"
+      "particularly fond of",
+      "indispensable",
+      "pricey",
+      "composition",
+      "unwind"
     ],
-    "tips": "用具体例子让回答生动，避免空泛。"
+    "tips": "解释原因时使用对比结构，体现逻辑性。"
   },
   "news": [
     {
-      "title": "German politician: Confidence and openness drive China's modernization",
-      "description": "Ahead of the upcoming 21st G20 Summit, Hans-Peter Friedrich, former vice president of the German Bundestag, told CGTN that what has happened in China since his first visit in 2000 is \"incredible,\" att",
-      "link": "https://news.cgtn.com/news/2026-12-09/German-politician-Confidence-and-openness-drive-China-s-modernization-1SJartrdBSM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Colonial relics in northeast China expose Tokyo’s legacy",
+      "description": "Colonial relics in northeast China expose Tokyo’s legacy",
+      "link": "https://news.cgtn.com/news/2026-12-10/Colonial-relics-in-northeast-China-expose-Tokyo-s-legacy-1SKRxHMtpmg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Indonesian envoy: G20 developing members must pursue their interests",
-      "description": "Indonesian envoy: G20 developing members must pursue their interests",
-      "link": "https://news.cgtn.com/news/2026-12-09/Indonesian-envoy-G20-developing-members-must-pursue-their-interests-1SJC6LIWiCQ/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China to monitor EU's restrictive trade tools, safeguard interests",
+      "description": "China will closely monitor the development and implementation of the European Union's new restrictive economic and trade tools, continuously assess their impact on China, and resolutely safeguard its ",
+      "link": "https://news.cgtn.com/news/2026-12-11/China-to-monitor-EU-s-restrictive-trade-tools-safeguard-interests-1SMirVcdr3y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Death toll from attacks in Nigeria’s Plateau State rises to 98",
-      "description": "The death toll from coordinated attacks on communities in Nigeria’s central Plateau State has risen to at least 98, with 11 people still missing, according to a local community leader.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-07/Death-toll-from-attacks-in-Nigeria-s-Plateau-State-rises-to-98-1SGf8Q18zWo/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "South American leaders gather for Mercosur Summit",
+      "description": "South American leaders gather for Mercosur Summit",
+      "link": "https://newsus.cgtn.com/news/2026-12-09/South-American-leaders-gather-for-Mercosur-Summit-1SH6S6DwzmM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
-      "description": "President Vladimir V. Putin used his annual news conference to issue a broadside against Ukraine’s European allies.",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "description": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "description": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
-      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+      "description": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "description": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
+      "description": "Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "description": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 19,
-    "grammarIndex": 25,
-    "speakingIndex": 2,
+    "wordIndex": 20,
+    "grammarIndex": 26,
+    "speakingIndex": 3,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 1,
+    "wordPriorityPosition": 2,
     "wordPriorityTotal": 11
   }
 }
