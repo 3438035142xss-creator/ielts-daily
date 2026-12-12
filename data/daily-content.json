@@ -1,83 +1,78 @@
 {
-  "date": "2026-12-11",
-  "weekday": "Friday",
-  "generatedAt": "2026-12-11T13:54:17.232Z",
+  "date": "2026-12-12",
+  "weekday": "Saturday",
+  "generatedAt": "2026-12-12T13:52:26.458Z",
   "word": {
-    "word": "reluctant",
-    "phonetic": "/rɪˈlʌktənt/",
+    "word": "subsequent",
+    "phonetic": "/ˈsʌbsɪkwənt/",
     "partOfSpeech": "adj.",
-    "definition": "不情愿的；勉强的",
-    "example": "She was reluctant to share her personal information online.",
-    "exampleTranslation": "她不情愿在网上分享个人信息。",
+    "definition": "随后的；后来的",
+    "example": "Subsequent events proved that his prediction was correct.",
+    "exampleTranslation": "随后发生的事件证明了他的预测是正确的。",
     "ieltsLevel": "6",
     "priority": "medium",
     "movieQuote": {
-      "quote": "I'm reluctant to trust anyone in this town.",
-      "movie": "Chinatown",
-      "year": 1974,
-      "character": "J.J. Gittes"
+      "quote": "Subsequent events proved me right.",
+      "movie": "Spotlight",
+      "year": 2015,
+      "character": "Walter Robinson"
     },
-    "youglish": "https://youglish.com/getbyword?q=reluctant"
+    "youglish": "https://youglish.com/getbyword?q=subsequent"
   },
   "grammar": {
-    "title": "省略与替代",
-    "category": "语篇衔接",
-    "explanation": "为避免重复，英语常用省略（省略与上下文相同的部分）和替代（用do/so/one等替代上文内容）让句子简洁。",
-    "structure": "do/does/did替代动词; so替代句子; one/ones替代名词",
+    "title": "现在完成进行时",
+    "category": "时态",
+    "explanation": "现在完成进行时强调从过去某时开始一直持续到现在的动作，并可能继续下去。结构为have/has been + doing。",
+    "structure": "have/has been + 动词-ing",
     "examples": [
       {
-        "sentence": "—Will he come? —I hope so.",
-        "translation": "—他会来吗？—我希望如此。",
-        "note": "so替代that he will come"
+        "sentence": "I have been waiting for you for two hours.",
+        "translation": "我等你等了两个小时了。",
+        "note": "强调持续和等待感"
       },
       {
-        "sentence": "I don't like this shirt. Show me a smaller one.",
-        "translation": "我不喜欢这件衬衫。给我看件小一点的。",
-        "note": "one替代shirt"
+        "sentence": "She has been working on this project since January.",
+        "translation": "她从一月起就一直在做这个项目。",
+        "note": "强调持续性"
       }
     ],
-    "ieltsTip": "雅思口语和写作中恰当使用省略与替代，可让语言更自然、更地道。"
+    "ieltsTip": "雅思口语Part 2描述持续进行的动作时，现在完成进行时比现在完成时更生动。"
   },
   "speaking": {
-    "part": "Part 1",
-    "topic": "Hobbies",
-    "questions": [
-      "What do you do in your free time?",
-      "How long have you had this hobby?",
-      "Is it an expensive hobby?",
-      "Do you prefer indoor or outdoor activities?"
-    ],
-    "sampleAnswer": "In my free time, I'm particularly fond of reading and photography. I picked up reading when I was around ten, and it's been an indispensable part of my life ever since. Photography, on the other hand, is relatively new—I started about two years ago. While cameras can be quite pricey, I manage to keep costs down by using my smartphone and focusing on composition rather than equipment. I enjoy both indoor and outdoor activities, but I lean towards outdoor ones as they help me unwind after long hours of studying.",
+    "part": "Part 2",
+    "topic": "Describe a person who has influenced you",
+    "cueCard": "Describe a person who has had a significant influence on your life. You should say: who this person is / how you know them / what they are like / and explain why they have influenced you so much.",
+    "sampleAnswer": "I'd like to talk about my high school English teacher, Ms. Chen, who has profoundly shaped the person I am today. I first met her when I was fifteen, struggling with self-confidence after a string of poor grades. What struck me about Ms. Chen was her unwavering belief in every student's potential—she never gave up on anyone, no matter how poorly they performed. Rather than simply teaching grammar and vocabulary, she encouraged us to think critically and express ourselves fearlessly. I vividly remember her telling me, 'Mistakes are proof that you're trying.' That single sentence transformed my attitude towards learning. Thanks to her guidance, I not only improved my English but also developed the resilience to face challenges head-on. Even now, years after graduation, her words continue to inspire me whenever I encounter difficulties.",
     "keywords": [
-      "particularly fond of",
-      "indispensable",
-      "pricey",
-      "composition",
-      "unwind"
+      "profoundly",
+      "unwavering",
+      "critically",
+      "fearlessly",
+      "resilience"
     ],
-    "tips": "解释原因时使用对比结构，体现逻辑性。"
+    "tips": "Part 2 要讲满 1-2 分钟，注意细节描写让故事生动。"
   },
   "news": [
     {
-      "title": "Colonial relics in northeast China expose Tokyo’s legacy",
-      "description": "Colonial relics in northeast China expose Tokyo’s legacy",
-      "link": "https://news.cgtn.com/news/2026-12-10/Colonial-relics-in-northeast-China-expose-Tokyo-s-legacy-1SKRxHMtpmg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Documentary tracing roots of Xi Jinping Thought on Culture premieres",
+      "description": "Where Culture Finds Its Strength, a documentary tracing the origins of Xi Jinping Thought on Culture, premiered on CGTN channels on Friday. The program draws on firsthand accounts from those who worke",
+      "link": "https://news.cgtn.com/news/2026-12-11/Documentary-tracing-roots-of-Xi-Jinping-Thought-on-Culture-premieres-1SMClnEfy0g/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China to monitor EU's restrictive trade tools, safeguard interests",
-      "description": "China will closely monitor the development and implementation of the European Union's new restrictive economic and trade tools, continuously assess their impact on China, and resolutely safeguard its ",
-      "link": "https://news.cgtn.com/news/2026-12-11/China-to-monitor-EU-s-restrictive-trade-tools-safeguard-interests-1SMirVcdr3y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "African Kung Fu master turns passion into a cultural bridge",
+      "description": "For Chillito, a kung fu master based in Botswana, martial arts are about more than punches, kicks and self-defense. They’re a way of life built on discipline, respect, humility and perseverance.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-11/African-Kung-Fu-master-turns-passion-into-a-cultural-bridge-1SNiZ9eGCrK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "South American leaders gather for Mercosur Summit",
-      "description": "South American leaders gather for Mercosur Summit",
-      "link": "https://newsus.cgtn.com/news/2026-12-09/South-American-leaders-gather-for-Mercosur-Summit-1SH6S6DwzmM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "ROK expert: Greater cooperation would help reduce production costs",
+      "description": "ROK expert: Greater cooperation would help reduce production costs",
+      "link": "https://news.cgtn.com/news/2026-12-09/ROK-expert-Greater-cooperation-would-help-reduce-production-costs-1SJzYPX5MR2/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
-      "description": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "description": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-      "description": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "title": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
+      "description": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
-      "description": "Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "description": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "description": "A number of people are dead and hundreds injured, local officials say.",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "description": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 20,
-    "grammarIndex": 26,
-    "speakingIndex": 3,
+    "wordIndex": 21,
+    "grammarIndex": 27,
+    "speakingIndex": 4,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 2,
+    "wordPriorityPosition": 3,
     "wordPriorityTotal": 11
   }
 }
