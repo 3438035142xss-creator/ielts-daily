@@ -1,73 +1,78 @@
 {
-  "date": "2026-12-13",
-  "weekday": "Sunday",
-  "generatedAt": "2026-12-13T11:55:44.794Z",
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "generatedAt": "2026-12-14T12:44:18.252Z",
   "word": {
-    "word": "tangible",
-    "phonetic": "/ˈtændʒəbl/",
-    "partOfSpeech": "adj.",
-    "definition": "有形的；可触摸的；明确的",
-    "example": "The company needs to produce tangible results to attract investors.",
-    "exampleTranslation": "公司需要拿出明确的成果来吸引投资者。",
+    "word": "warrant",
+    "phonetic": "/ˈwɒrənt/",
+    "partOfSpeech": "v./n.",
+    "definition": "值得；保证；许可证",
+    "example": "The situation is serious enough to warrant immediate action.",
+    "exampleTranslation": "情况严重到值得立即采取行动。",
     "ieltsLevel": "7",
     "priority": "medium",
     "movieQuote": {
-      "quote": "We need tangible evidence, not theories.",
-      "movie": "Zodiac",
-      "year": 2007,
-      "character": "Robert Graysmith"
+      "quote": "We have a warrant to search the premises.",
+      "movie": "The Departed",
+      "year": 2006,
+      "character": "Colin Sullivan"
     },
-    "youglish": "https://youglish.com/getbyword?q=tangible"
+    "youglish": "https://youglish.com/getbyword?q=warrant"
   },
   "grammar": {
-    "title": "直接引语转间接引语",
-    "category": "引语",
-    "explanation": "直接引语转间接引语时，需注意：1)人称变化；2)时态呼应（主句过去时从句时态前移）；3)时间地点状语变化；4)疑问句语序变为陈述语序。",
-    "structure": "He said, \"...\" → He said (that) ...",
+    "title": "used to与be used to",
+    "category": "习惯表达",
+    "explanation": "used to + 动词原形，表示过去经常做（现已不如此）；be used to + 名词/动名词，表示习惯于做某事。",
+    "structure": "used to + do; be/get used to + doing",
     "examples": [
       {
-        "sentence": "He asked, \"Where do you live?\" → He asked where I lived.",
-        "translation": "他问：「你住哪儿？」→ 他问我住哪儿。",
-        "note": "疑问词+陈述语序"
+        "sentence": "I used to play basketball, but now I prefer reading.",
+        "translation": "我过去常打篮球，但现在更喜欢阅读。",
+        "note": "used to + do"
+      },
+      {
+        "sentence": "I am used to getting up early.",
+        "translation": "我习惯早起。",
+        "note": "be used to + doing"
       }
     ],
-    "ieltsTip": "雅思听力Section 3/4中常出现间接引语，注意时态和语序的变化。"
+    "ieltsTip": "雅思口语描述生活习惯变化时，used to和be used to是高频结构，注意区分。"
   },
   "speaking": {
     "part": "Part 2",
-    "topic": "Describe a memorable journey",
-    "cueCard": "Describe a journey you remember well. You should say: where you went / how you traveled / what you did there / and explain why it was memorable.",
-    "sampleAnswer": "The most memorable journey I've ever taken was a solo trip to Yunnan Province last summer. I flew to Kunming and then took a scenic train ride to Dali, where I spent five days exploring ancient towns, cycling around Erhai Lake, and chatting with locals. What made this trip unforgettable was a chance encounter with an elderly Bai minority artisan who invited me into his workshop and taught me the traditional art of tie-dyeing. Despite the language barrier, we communicated through gestures and laughter, and I left with a beautiful handmade scarf and a heart full of stories. This journey taught me that the most precious travel experiences often come not from famous landmarks, but from unexpected human connections.",
+    "topic": "Describe a book that influenced you",
+    "cueCard": "Describe a book you read that had a significant effect on you. You should say: what the book is / when you read it / what it is about / and explain why it affected you so much.",
+    "sampleAnswer": "I'd like to share about 'Man's Search for Meaning' by Viktor Frankl, which I read during my second year of university. The book is a powerful account of the author's experiences in Nazi concentration camps and the psychological insights he derived from them. Frankl argues that even in the most horrific circumstances, humans can find meaning through suffering, love, and courage. This idea profoundly challenged my previous belief that happiness depends on external conditions. Reading it during a particularly difficult period in my life gave me a new perspective—I realized that I have the power to choose my attitude regardless of my situation. Since then, I've recommended this book to countless friends, and its philosophy continues to guide me through life's inevitable challenges.",
     "keywords": [
-      "solo trip",
-      "scenic",
-      "chance encounter",
-      "language barrier",
-      "precious"
+      "powerful account",
+      "derived",
+      "profoundly",
+      "perspective",
+      "inevitable"
     ],
-    "tips": "讲述故事时使用过去时态，注意时间顺序词的使用。"
+    "tips": "描述书时不要只讲情节，重点放在它对你的影响。"
   },
   "news": [
     {
-      "title": "Chinese, French foreign ministers hold talks in Beijing",
-      "description": "China stands ready to share its market and development opportunities with Europe, properly resolve specific economic and trade differences through dialogue and consultation, and promote the sound and ",
-      "link": "https://news.cgtn.com/news/2026-12-11/Chinese-French-foreign-ministers-hold-talks-in-Beijing-1SMiYz4aR6E/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "DR Congo's Ebola cases exceed 13,000",
+      "description": "Government data showed 13,037 confirmed cases and 6,495 deaths as of December 10.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-11/DR-Congo-s-Ebola-cases-exceed-13-000--1SN7UqfcFiM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Creative team reflects on “Mount Everest: Beyond the Clouds”",
-      "description": "Creative team reflects on “Mount Everest: Beyond the Clouds”",
-      "link": "https://newsus.cgtn.com/news/2026-12-13/Creative-team-reflects-on-Mount-Everest-Beyond-the-Clouds--1SPjxL5LJEA/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Gaza 2026: Our coverage of the war",
+      "description": "CGTN America has extensively covered the devastating human toll of the war in Gaza. Here are some of the moments we captured in 2026",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Gaza-2026-Our-coverage-of-the-war-1SPEkPGWoxO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "G20 Miami summit: A narrowing agenda, unanswered demands",
-      "description": "Host pushes \"deregulation, energy supply, AI\" as three main themes, while the Global South cares more about debt, food security and the digital divide; South Africa’s exclusion from the summit sparks ",
-      "link": "https://news.cgtn.com/news/2026-12-12/G20-Miami-summit-A-narrowing-agenda-unanswered-demands-1SO6nP8RO8g/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Ghanaian president calls for unity to secure peace in the Sahel",
+      "description": "Ghanaian President John Dramani Mahama on Friday called on countries in West Africa and the Sahel to strengthen regional cooperation to tackle terrorism and violent extremism.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-11/Ghanaian-president-calls-for-unity-to-secure-peace-in-the-Sahel-1SMPx70lKY8/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -97,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-      "description": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "description": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-      "description": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+      "description": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Canada and India Reach Sweeping Trade Deal",
-      "description": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "description": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "description": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "What we know about the deadly Serbia factory blast",
-      "description": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -149,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 22,
-    "grammarIndex": 28,
-    "speakingIndex": 5,
+    "wordIndex": 23,
+    "grammarIndex": 29,
+    "speakingIndex": 6,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 4,
+    "wordPriorityPosition": 5,
     "wordPriorityTotal": 11
   }
 }
