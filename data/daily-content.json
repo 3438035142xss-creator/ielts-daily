@@ -1,78 +1,83 @@
 {
-  "date": "2026-12-14",
-  "weekday": "Monday",
-  "generatedAt": "2026-12-14T12:44:18.252Z",
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "generatedAt": "2026-12-15T18:35:29.738Z",
   "word": {
-    "word": "warrant",
-    "phonetic": "/ˈwɒrənt/",
+    "word": "yield",
+    "phonetic": "/jiːld/",
     "partOfSpeech": "v./n.",
-    "definition": "值得；保证；许可证",
-    "example": "The situation is serious enough to warrant immediate action.",
-    "exampleTranslation": "情况严重到值得立即采取行动。",
-    "ieltsLevel": "7",
+    "definition": "产出；屈服；产量",
+    "example": "The new farming technique yielded a record harvest this year.",
+    "exampleTranslation": "新的农业技术今年产出了创纪录的收成。",
+    "ieltsLevel": "6",
     "priority": "medium",
     "movieQuote": {
-      "quote": "We have a warrant to search the premises.",
-      "movie": "The Departed",
-      "year": 2006,
-      "character": "Colin Sullivan"
+      "quote": "The road will not yield to your impatience.",
+      "movie": "No Country for Old Men",
+      "year": 2007,
+      "character": "Llewelyn Moss"
     },
-    "youglish": "https://youglish.com/getbyword?q=warrant"
+    "youglish": "https://youglish.com/getbyword?q=yield"
   },
   "grammar": {
-    "title": "used to与be used to",
-    "category": "习惯表达",
-    "explanation": "used to + 动词原形，表示过去经常做（现已不如此）；be used to + 名词/动名词，表示习惯于做某事。",
-    "structure": "used to + do; be/get used to + doing",
+    "title": "as的多种用法",
+    "category": "连词",
+    "explanation": "as可作：1)时间状语（当...时/一边...一边）；2)原因状语（因为）；3)方式状语（按照）；4)让步状语（尽管，需倒装）；5)比较（as...as）。",
+    "structure": "as + 从句（多重含义）",
     "examples": [
       {
-        "sentence": "I used to play basketball, but now I prefer reading.",
-        "translation": "我过去常打篮球，但现在更喜欢阅读。",
-        "note": "used to + do"
+        "sentence": "As a child, he lived in the countryside. / As he was tired, he went to bed early.",
+        "translation": "小时候他住在乡下。/ 因为累了，他早睡了。",
+        "note": "时间/原因"
       },
       {
-        "sentence": "I am used to getting up early.",
-        "translation": "我习惯早起。",
-        "note": "be used to + doing"
+        "sentence": "Tired as he was, he continued working.",
+        "translation": "尽管累了，他还是继续工作。",
+        "note": "让步（倒装）"
       }
     ],
-    "ieltsTip": "雅思口语描述生活习惯变化时，used to和be used to是高频结构，注意区分。"
+    "ieltsTip": "雅思阅读中as的多义性是理解长难句的难点，需结合语境判断。"
   },
   "speaking": {
-    "part": "Part 2",
-    "topic": "Describe a book that influenced you",
-    "cueCard": "Describe a book you read that had a significant effect on you. You should say: what the book is / when you read it / what it is about / and explain why it affected you so much.",
-    "sampleAnswer": "I'd like to share about 'Man's Search for Meaning' by Viktor Frankl, which I read during my second year of university. The book is a powerful account of the author's experiences in Nazi concentration camps and the psychological insights he derived from them. Frankl argues that even in the most horrific circumstances, humans can find meaning through suffering, love, and courage. This idea profoundly challenged my previous belief that happiness depends on external conditions. Reading it during a particularly difficult period in my life gave me a new perspective—I realized that I have the power to choose my attitude regardless of my situation. Since then, I've recommended this book to countless friends, and its philosophy continues to guide me through life's inevitable challenges.",
-    "keywords": [
-      "powerful account",
-      "derived",
-      "profoundly",
-      "perspective",
-      "inevitable"
+    "part": "Part 3",
+    "topic": "Education",
+    "questions": [
+      "How has education changed in your country in recent years?",
+      "What role should technology play in education?",
+      "Do you think traditional schools will be replaced by online learning?",
+      "How can education systems better prepare students for the future?"
     ],
-    "tips": "描述书时不要只讲情节，重点放在它对你的影响。"
+    "sampleAnswer": "Education in China has undergone tremendous changes in recent years, shifting from rote memorization towards a more holistic approach that emphasizes critical thinking and creativity. Technology, in my view, should serve as a complementary tool rather than a replacement for teachers—it can personalize learning and provide access to world-class resources, but it cannot replicate the mentorship and emotional support that human educators offer. While online learning will undoubtedly continue to grow, I doubt it will completely replace traditional schools, because schools fulfill vital social functions: they teach collaboration, discipline, and citizenship. To better prepare students for the future, education systems should focus on developing adaptable skills—such as problem-solving, communication, and emotional intelligence—rather than merely transmitting knowledge that may soon become obsolete.",
+    "keywords": [
+      "undergone",
+      "holistic",
+      "complementary",
+      "mentorship",
+      "obsolete"
+    ],
+    "tips": "Part 3 要展现批判性思维，讨论多角度，避免绝对化。"
   },
   "news": [
     {
-      "title": "DR Congo's Ebola cases exceed 13,000",
-      "description": "Government data showed 13,037 confirmed cases and 6,495 deaths as of December 10.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-11/DR-Congo-s-Ebola-cases-exceed-13-000--1SN7UqfcFiM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Egypt secures $2.3 billion in IMF funding after final loan reviews",
+      "description": "The International Monetary Fund has approved about $2.3 billion in funding for Egypt following the completion of final reviews under two loan programmes.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-12/Egypt-secures-2-3-billion-in-IMF-funding-after-final-loan-reviews-1SOOJiLB5K0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Gaza 2026: Our coverage of the war",
-      "description": "CGTN America has extensively covered the devastating human toll of the war in Gaza. Here are some of the moments we captured in 2026",
-      "link": "https://newsus.cgtn.com/news/2026-12-13/Gaza-2026-Our-coverage-of-the-war-1SPEkPGWoxO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "What do Americans want to world leaders to address at G20",
+      "description": "What do Americans want to world leaders to address at G20",
+      "link": "https://newsus.cgtn.com/news/2026-12-15/What-do-Americans-want-to-world-leaders-to-address-at-G20-1SSzEQYGh6o/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Ghanaian president calls for unity to secure peace in the Sahel",
-      "description": "Ghanaian President John Dramani Mahama on Friday called on countries in West Africa and the Sahel to strengthen regional cooperation to tackle terrorism and violent extremism.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-11/Ghanaian-president-calls-for-unity-to-secure-peace-in-the-Sahel-1SMPx70lKY8/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Chinese cuisine wins UNESCO heritage status",
+      "description": "Chinese cuisine wins UNESCO heritage status",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Chinese-cuisine-wins-UNESCO-heritage-status-1SPw3qgURTq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "description": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
+      "description": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "description": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "description": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-      "description": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
-      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "description": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "description": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "description": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "description": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "description": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 23,
-    "grammarIndex": 29,
-    "speakingIndex": 6,
+    "wordIndex": 24,
+    "grammarIndex": 30,
+    "speakingIndex": 7,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 5,
+    "wordPriorityPosition": 6,
     "wordPriorityTotal": 11
   }
 }
