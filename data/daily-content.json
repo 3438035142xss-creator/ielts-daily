@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-15",
-  "weekday": "Tuesday",
-  "generatedAt": "2026-12-15T18:35:29.738Z",
+  "date": "2026-12-16",
+  "weekday": "Wednesday",
+  "generatedAt": "2026-12-16T11:10:19.841Z",
   "word": {
-    "word": "yield",
-    "phonetic": "/jiːld/",
-    "partOfSpeech": "v./n.",
-    "definition": "产出；屈服；产量",
-    "example": "The new farming technique yielded a record harvest this year.",
-    "exampleTranslation": "新的农业技术今年产出了创纪录的收成。",
-    "ieltsLevel": "6",
+    "word": "ambiguous",
+    "phonetic": "/æmˈbɪɡjuəs/",
+    "partOfSpeech": "adj.",
+    "definition": "模棱两可的；含糊的",
+    "example": "The politician gave an ambiguous answer to the reporter's question.",
+    "exampleTranslation": "这位政治家对记者的问题给出了模棱两可的回答。",
+    "ieltsLevel": "7",
     "priority": "medium",
     "movieQuote": {
-      "quote": "The road will not yield to your impatience.",
-      "movie": "No Country for Old Men",
-      "year": 2007,
-      "character": "Llewelyn Moss"
+      "quote": "His answer was deliberately ambiguous.",
+      "movie": "Tinker Tailor Soldier Spy",
+      "year": 2011,
+      "character": "George Smiley"
     },
-    "youglish": "https://youglish.com/getbyword?q=yield"
+    "youglish": "https://youglish.com/getbyword?q=ambiguous"
   },
   "grammar": {
-    "title": "as的多种用法",
-    "category": "连词",
-    "explanation": "as可作：1)时间状语（当...时/一边...一边）；2)原因状语（因为）；3)方式状语（按照）；4)让步状语（尽管，需倒装）；5)比较（as...as）。",
-    "structure": "as + 从句（多重含义）",
+    "title": "现在完成时 vs 一般过去时",
+    "category": "时态",
+    "explanation": "现在完成时强调过去动作对现在的影响或持续到现在的经历；一般过去时仅陈述过去发生的事实，与现在无关。",
+    "structure": "have/has + 过去分词 vs 动词过去式",
     "examples": [
       {
-        "sentence": "As a child, he lived in the countryside. / As he was tired, he went to bed early.",
-        "translation": "小时候他住在乡下。/ 因为累了，他早睡了。",
-        "note": "时间/原因"
+        "sentence": "I have lived in London for five years.",
+        "translation": "我在伦敦住了五年了。（现在仍住在伦敦）",
+        "note": "强调持续到现在"
       },
       {
-        "sentence": "Tired as he was, he continued working.",
-        "translation": "尽管累了，他还是继续工作。",
-        "note": "让步（倒装）"
+        "sentence": "I lived in London for five years.",
+        "translation": "我在伦敦住过五年。（现在已不住那里）",
+        "note": "仅陈述过去经历"
       }
     ],
-    "ieltsTip": "雅思阅读中as的多义性是理解长难句的难点，需结合语境判断。"
+    "ieltsTip": "雅思写作Task 1描述数据变化时，描述至今为止的变化用现在完成时；描述过去某时间点的数据用一般过去时。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Education",
+    "topic": "Environment",
     "questions": [
-      "How has education changed in your country in recent years?",
-      "What role should technology play in education?",
-      "Do you think traditional schools will be replaced by online learning?",
-      "How can education systems better prepare students for the future?"
+      "What are the most serious environmental problems in your country?",
+      "Who is more responsible for environmental protection: individuals or governments?",
+      "Do you think technological development harms or helps the environment?",
+      "What can be done to encourage people to be more environmentally friendly?"
     ],
-    "sampleAnswer": "Education in China has undergone tremendous changes in recent years, shifting from rote memorization towards a more holistic approach that emphasizes critical thinking and creativity. Technology, in my view, should serve as a complementary tool rather than a replacement for teachers—it can personalize learning and provide access to world-class resources, but it cannot replicate the mentorship and emotional support that human educators offer. While online learning will undoubtedly continue to grow, I doubt it will completely replace traditional schools, because schools fulfill vital social functions: they teach collaboration, discipline, and citizenship. To better prepare students for the future, education systems should focus on developing adaptable skills—such as problem-solving, communication, and emotional intelligence—rather than merely transmitting knowledge that may soon become obsolete.",
+    "sampleAnswer": "Air pollution and water contamination rank among the most pressing environmental challenges in China, particularly in industrial regions. While both individuals and governments share responsibility, I believe governments must take the lead, as they have the legislative power and resources to implement large-scale changes such as transitioning to renewable energy and enforcing emission standards. That said, technological development is a double-edged sword—it has caused environmental degradation through industrialization, yet it also offers solutions like solar panels and electric vehicles. To encourage eco-friendly behavior, a combination of incentives and education is most effective: subsidies for green products make sustainable choices affordable, while awareness campaigns help people understand the long-term consequences of their actions. Ultimately, environmental protection requires a collective effort across all levels of society.",
     "keywords": [
-      "undergone",
-      "holistic",
-      "complementary",
-      "mentorship",
-      "obsolete"
+      "pressing",
+      "legislative",
+      "double-edged sword",
+      "degradation",
+      "collective"
     ],
-    "tips": "Part 3 要展现批判性思维，讨论多角度，避免绝对化。"
+    "tips": "环境话题常用因果和解决方案结构，注意使用连接词。"
   },
   "news": [
     {
-      "title": "Egypt secures $2.3 billion in IMF funding after final loan reviews",
-      "description": "The International Monetary Fund has approved about $2.3 billion in funding for Egypt following the completion of final reviews under two loan programmes.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-12/Egypt-secures-2-3-billion-in-IMF-funding-after-final-loan-reviews-1SOOJiLB5K0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Fundraiser for slain Chinese chef passes $12 million",
+      "description": "A fundraiser for the family of slain Chinese chef Jie Cai “Jacky” Liang has surpassed $12 million, becoming the largest GoFundMe campaign of 2026.",
+      "link": "https://newsus.cgtn.com/news/2026-12-13/Fundraiser-for-slain-Chinese-chef-passes-12-million-1SPFItAf6qQ/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "What do Americans want to world leaders to address at G20",
-      "description": "What do Americans want to world leaders to address at G20",
-      "link": "https://newsus.cgtn.com/news/2026-12-15/What-do-Americans-want-to-world-leaders-to-address-at-G20-1SSzEQYGh6o/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "President Xi Jinping to attend Session II of G20 summit in Miami",
+      "description": "President Xi Jinping to attend Session II of G20 summit in Miami",
+      "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-Jinping-to-attend-Session-II-of-G20-summit-in-Miami-1SU1mnnKpDa/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Chinese cuisine wins UNESCO heritage status",
-      "description": "Chinese cuisine wins UNESCO heritage status",
-      "link": "https://newsus.cgtn.com/news/2026-12-13/Chinese-cuisine-wins-UNESCO-heritage-status-1SPw3qgURTq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Xi urges China-UK cooperation in finance, biomedicine, new energy, AI",
+      "description": "Chinese President Xi Jinping said on Monday that China and Britain should deepen trade and investment cooperation, further tap the potential of cooperation in finance, biomedicine, new energy, AI and ",
+      "link": "https://news.cgtn.com/news/2026-12-15/President-Xi-meets-British-PM-Burnham-in-Miami-1SSQqpXb4Pu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,8 +107,8 @@
       "category": "中文媒体"
     },
     {
-      "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
-      "description": "Global leaders at the Group of 20 gathering have sharply criticized Russia, calling for it to end the fighting. President Trump is set to dine with China’s leader, Xi Jinping, after the two-day event.",
+      "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+      "description": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
       "source": "NYT - World",
       "language": "en",
@@ -131,17 +131,17 @@
       "category": "国际综合"
     },
     {
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "description": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-      "description": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 24,
-    "grammarIndex": 30,
-    "speakingIndex": 7,
+    "wordIndex": 25,
+    "grammarIndex": 1,
+    "speakingIndex": 8,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 6,
+    "wordPriorityPosition": 7,
     "wordPriorityTotal": 11
   }
 }
