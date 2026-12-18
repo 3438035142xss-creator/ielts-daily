@@ -1,78 +1,83 @@
 {
-  "date": "2026-12-17",
-  "weekday": "Thursday",
-  "generatedAt": "2026-12-17T04:51:10.704Z",
+  "date": "2026-12-18",
+  "weekday": "Friday",
+  "generatedAt": "2026-12-18T04:10:38.500Z",
   "word": {
-    "word": "bolster",
-    "phonetic": "/ˈbəʊlstə(r)/",
-    "partOfSpeech": "v.",
-    "definition": "支持；加强",
-    "example": "The positive economic data bolstered investor confidence.",
-    "exampleTranslation": "积极的经济数据增强了投资者信心。",
-    "ieltsLevel": "7+",
+    "word": "conducive",
+    "phonetic": "/kənˈdjuːsɪv/",
+    "partOfSpeech": "adj.",
+    "definition": "有助于...的；有益的",
+    "example": "A quiet environment is conducive to effective studying.",
+    "exampleTranslation": "安静的环境有助于高效学习。",
+    "ieltsLevel": "7",
     "priority": "medium",
     "movieQuote": {
-      "quote": "We must bolster our defenses before nightfall.",
-      "movie": "The Lord of the Rings: The Two Towers",
-      "year": 2002,
-      "character": "Aragorn"
+      "quote": "This setting is hardly conducive to clear thinking.",
+      "movie": "A Beautiful Mind",
+      "year": 2001,
+      "character": "John Nash"
     },
-    "youglish": "https://youglish.com/getbyword?q=bolster"
+    "youglish": "https://youglish.com/getbyword?q=conducive"
   },
   "grammar": {
-    "title": "虚拟语气（与现在事实相反）",
-    "category": "虚拟语气",
-    "explanation": "表达与现在事实相反的假设时，if从句用一般过去时（be动词一律用were），主句用would/could/should/might + 动词原形。",
-    "structure": "If + 主语 + 过去式, 主语 + would/could + 动词原形",
+    "title": "定语从句：that vs which",
+    "category": "从句",
+    "explanation": "限制性定语从句用that或which均可；非限制性定语从句（有逗号隔开）只能用which，不能用that。",
+    "structure": "名词 + that/which + 从句（限制性）；名词, which + 从句（非限制性）",
     "examples": [
       {
-        "sentence": "If I were the mayor, I would invest more in public transport.",
-        "translation": "如果我是市长，我会投资更多在公共交通上。",
-        "note": "与现在事实相反"
+        "sentence": "The book that/which I bought yesterday is excellent.",
+        "translation": "我昨天买的那本书很棒。",
+        "note": "限制性，that/which均可"
+      },
+      {
+        "sentence": "The book, which I bought yesterday, is excellent.",
+        "translation": "这本书，我昨天买的，很棒。",
+        "note": "非限制性，只能用which"
       }
     ],
-    "ieltsTip": "雅思写作讨论解决方案时，使用虚拟语气可展现对语气的把控能力，提升语言分。"
+    "ieltsTip": "雅思阅读中正确区分限制性与非限制性定语从句，有助于准确理解句意。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Food",
+    "topic": "Travel",
     "questions": [
-      "What is your favorite food?",
-      "Do you like cooking?",
-      "Are there any foods you dislike?",
-      "Has your taste in food changed over the years?"
+      "Do you like traveling?",
+      "Where did you go on your last holiday?",
+      "Do you prefer traveling alone or with others?",
+      "What is your dream destination?"
     ],
-    "sampleAnswer": "My absolute favorite is hotpot, especially the spicy Sichuan style. I find the communal aspect of gathering around a steaming pot with friends incredibly appealing. While I enjoy cooking occasionally, I wouldn't call myself a skilled chef—I tend to stick to simple dishes like stir-fried vegetables and steamed fish. As for dislikes, I'm not particularly fond of overly sweet desserts or anything with a strong cilantro flavor. Over the years, my palate has definitely expanded; as a child, I avoided anything spicy, but now I've grown to appreciate the complexity of bold flavors.",
+    "sampleAnswer": "I'm absolutely passionate about traveling—there's nothing quite like exploring new places and immersing myself in different cultures. My last holiday took me to Xi'an, where I was captivated by the Terracotta Warriors and the city's rich historical atmosphere. When it comes to traveling companions, I prefer going with close friends; shared experiences tend to be more enjoyable, and navigating unfamiliar places together strengthens bonds. As for my dream destination, it would have to be Iceland—I've always been fascinated by its otherworldly landscapes, especially the Northern Lights and the geothermal hot springs.",
     "keywords": [
-      "communal",
-      "appealing",
-      "particularly fond of",
-      "palate",
-      "complexity"
+      "passionate",
+      "immersing",
+      "captivated",
+      "navigating",
+      "otherworldly"
     ],
-    "tips": "描述食物时多用感官词汇，让回答生动。"
+    "tips": "表达偏好时给出具体原因，避免单一答案。"
   },
   "news": [
     {
-      "title": "Global collaboration for a smarter, healthier future",
-      "description": "Cooperation and innovation are essential to tackling the challenges we face today, and health sector is no exception. As world leaders gather for the 2026 G20 Leaders' Summit in Miami, the United Stat",
-      "link": "https://news.cgtn.com/news/2026-12-14/Global-collaboration-for-a-smarter-healthier-future-1SRrjLWQ968/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "description": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Xi Jinping's key quotes on innovation at G20 summit in Miami",
-      "description": "Chinese President Xi Jinping on Tuesday delivered an important speech at Session III of the 21st G20 summit in Miami, the US state of Florida.",
-      "link": "https://news.cgtn.com/news/2026-12-16/Xi-Jinping-s-key-quotes-on-innovation-at-G20-summit-in-Miami-1SUSSZW4L0A/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China urges EU to provide fair business environment for Chinese firms",
+      "description": "China hopes the European Union (EU) will seriously address the concerns of Chinese enterprises and provide them with a fair, transparent, open and predictable business environment, a Ministry of Comme",
+      "link": "https://news.cgtn.com/news/2026-12-17/China-urges-EU-to-provide-fair-business-environment-for-Chinese-firms-1SXb2Fd31aU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "What do Americans want to world leaders to address at G20",
-      "description": "What do Americans want to world leaders to address at G20",
-      "link": "https://newsus.cgtn.com/news/2026-12-15/What-do-Americans-want-to-world-leaders-to-address-at-G20-1SSzEQYGh6o/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "International observers laud Xi's vision for global growth at G20",
+      "description": "International voices have highlighted the importance of greater openness and cooperation in driving global growth, with several experts saying the three observations made by Chinese President Xi Jinpi",
+      "link": "https://news.cgtn.com/news/2026-12-16/International-observers-laud-Xi-s-vision-for-global-growth-at-G20-1SU7KkZ6Cas/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-      "description": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "description": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "description": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "description": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
+      "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-      "description": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "description": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "description": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 26,
-    "grammarIndex": 2,
-    "speakingIndex": 9,
+    "wordIndex": 27,
+    "grammarIndex": 3,
+    "speakingIndex": 10,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 8,
+    "wordPriorityPosition": 9,
     "wordPriorityTotal": 11
   }
 }
