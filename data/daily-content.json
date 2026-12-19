@@ -1,83 +1,78 @@
 {
-  "date": "2026-12-18",
-  "weekday": "Friday",
-  "generatedAt": "2026-12-18T04:10:38.500Z",
+  "date": "2026-12-19",
+  "weekday": "Saturday",
+  "generatedAt": "2026-12-19T04:04:44.879Z",
   "word": {
-    "word": "conducive",
-    "phonetic": "/kənˈdjuːsɪv/",
+    "word": "eloquent",
+    "phonetic": "/ˈeləkwənt/",
     "partOfSpeech": "adj.",
-    "definition": "有助于...的；有益的",
-    "example": "A quiet environment is conducive to effective studying.",
-    "exampleTranslation": "安静的环境有助于高效学习。",
-    "ieltsLevel": "7",
+    "definition": "雄辩的；有说服力的",
+    "example": "She gave an eloquent speech that moved the entire audience.",
+    "exampleTranslation": "她发表了一篇雄辩的演讲，感动了全场观众。",
+    "ieltsLevel": "7+",
     "priority": "medium",
     "movieQuote": {
-      "quote": "This setting is hardly conducive to clear thinking.",
-      "movie": "A Beautiful Mind",
-      "year": 2001,
-      "character": "John Nash"
+      "quote": "Your silence has been more eloquent than any words.",
+      "movie": "The King's Speech",
+      "year": 2010,
+      "character": "King George VI"
     },
-    "youglish": "https://youglish.com/getbyword?q=conducive"
+    "youglish": "https://youglish.com/getbyword?q=eloquent"
   },
   "grammar": {
-    "title": "定语从句：that vs which",
-    "category": "从句",
-    "explanation": "限制性定语从句用that或which均可；非限制性定语从句（有逗号隔开）只能用which，不能用that。",
-    "structure": "名词 + that/which + 从句（限制性）；名词, which + 从句（非限制性）",
+    "title": "被动语态",
+    "category": "语态",
+    "explanation": "当动作的执行者不重要或未知，或想强调动作承受者时使用被动语态。结构为be + 过去分词。",
+    "structure": "主语 + be + 过去分词 (+ by + 执行者)",
     "examples": [
       {
-        "sentence": "The book that/which I bought yesterday is excellent.",
-        "translation": "我昨天买的那本书很棒。",
-        "note": "限制性，that/which均可"
+        "sentence": "The bridge was built in 1998.",
+        "translation": "这座桥建于1998年。",
+        "note": "强调承受者，执行者不重要"
       },
       {
-        "sentence": "The book, which I bought yesterday, is excellent.",
-        "translation": "这本书，我昨天买的，很棒。",
-        "note": "非限制性，只能用which"
+        "sentence": "The report will be submitted by next Friday.",
+        "translation": "报告将于下周五前提交。",
+        "note": "正式文体常用被动"
       }
     ],
-    "ieltsTip": "雅思阅读中正确区分限制性与非限制性定语从句，有助于准确理解句意。"
+    "ieltsTip": "雅思写作Task 1流程图描述和学术写作中，被动语态是体现客观性的重要手段。"
   },
   "speaking": {
-    "part": "Part 1",
-    "topic": "Travel",
-    "questions": [
-      "Do you like traveling?",
-      "Where did you go on your last holiday?",
-      "Do you prefer traveling alone or with others?",
-      "What is your dream destination?"
-    ],
-    "sampleAnswer": "I'm absolutely passionate about traveling—there's nothing quite like exploring new places and immersing myself in different cultures. My last holiday took me to Xi'an, where I was captivated by the Terracotta Warriors and the city's rich historical atmosphere. When it comes to traveling companions, I prefer going with close friends; shared experiences tend to be more enjoyable, and navigating unfamiliar places together strengthens bonds. As for my dream destination, it would have to be Iceland—I've always been fascinated by its otherworldly landscapes, especially the Northern Lights and the geothermal hot springs.",
+    "part": "Part 2",
+    "topic": "Describe a skill you want to learn",
+    "cueCard": "Describe a skill you would like to learn. You should say: what the skill is / why you want to learn it / how you would learn it / and explain how this skill would benefit you.",
+    "sampleAnswer": "A skill I've been eager to acquire is sign language. I became interested in it after watching a documentary about the deaf community, which opened my eyes to the barriers they face in daily communication. To learn it, I plan to enroll in online courses offered by reputable institutions and practice regularly with members of the deaf community through language exchange programs. Mastering sign language would benefit me in multiple ways: professionally, it would allow me to work more inclusively as an educator; personally, it would enable me to connect with a community that is often marginalized. Moreover, learning sign language would give me a deeper appreciation for the diversity of human communication and challenge my assumptions about how language works. Ultimately, I believe this skill would make me not only a more effective communicator but also a more empathetic person.",
     "keywords": [
-      "passionate",
-      "immersing",
-      "captivated",
-      "navigating",
-      "otherworldly"
+      "acquire",
+      "barriers",
+      "reputable",
+      "inclusively",
+      "marginalized"
     ],
-    "tips": "表达偏好时给出具体原因，避免单一答案。"
+    "tips": "描述未来计划时使用 would/will，注意条件句的运用。"
   },
   "news": [
     {
-      "title": "Why El Niño impacts will persist beyond the ocean warming peak",
-      "description": "Why El Niño impacts will persist beyond the ocean warming peak",
-      "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Observers back China's G20 proposals for open trade and growth for all",
+      "description": "International observers noted that the proposals put forward by China at the 21st G20 summit offer important guidance for addressing common challenges, strengthening multilateralism and advancing more",
+      "link": "https://news.cgtn.com/news/2026-12-18/Observers-back-China-s-G20-proposals-for-open-trade-and-growth-for-all-1SYFl0Sp8qY/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China urges EU to provide fair business environment for Chinese firms",
-      "description": "China hopes the European Union (EU) will seriously address the concerns of Chinese enterprises and provide them with a fair, transparent, open and predictable business environment, a Ministry of Comme",
-      "link": "https://news.cgtn.com/news/2026-12-17/China-urges-EU-to-provide-fair-business-environment-for-Chinese-firms-1SXb2Fd31aU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Xi's key quotes on building community with shared future in cyberspace",
+      "description": "Xi's key quotes on building community with shared future in cyberspace",
+      "link": "https://news.cgtn.com/news/2026-12-16/Xi-s-key-quotes-on-building-community-with-shared-future-in-cyberspace-1SVvP3idcHe/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "International observers laud Xi's vision for global growth at G20",
-      "description": "International voices have highlighted the importance of greater openness and cooperation in driving global growth, with several experts saying the three observations made by Chinese President Xi Jinpi",
-      "link": "https://news.cgtn.com/news/2026-12-16/International-observers-laud-Xi-s-vision-for-global-growth-at-G20-1SU7KkZ6Cas/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China calls for strengthening global energy cooperation at G20 summit",
+      "description": "At the G20 summit's session on \"Energy Abundance,\" China proposed stronger cooperation on energy accessibility, security, transition and minerals, calling for an efficient, inclusive, affordable and r",
+      "link": "https://news.cgtn.com/news/2026-12-16/China-calls-for-strengthening-global-energy-cooperation-at-G20-summit-1SUQThvpY9q/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "description": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+      "description": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+      "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-      "description": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
-      "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+      "description": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+      "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "description": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
+      "description": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 27,
-    "grammarIndex": 3,
-    "speakingIndex": 10,
+    "wordIndex": 28,
+    "grammarIndex": 4,
+    "speakingIndex": 11,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "medium",
-    "wordPriorityPosition": 9,
+    "wordPriorityPosition": 10,
     "wordPriorityTotal": 11
   }
 }
