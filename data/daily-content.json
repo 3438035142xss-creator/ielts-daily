@@ -1,78 +1,83 @@
 {
-  "date": "2026-12-20",
-  "weekday": "Sunday",
-  "generatedAt": "2026-12-20T03:51:56.843Z",
+  "date": "2026-12-21",
+  "weekday": "Monday",
+  "generatedAt": "2026-12-21T04:15:18.344Z",
   "word": {
-    "word": "feasible",
-    "phonetic": "/ˈfiːzəbl/",
+    "word": "quintessential",
+    "phonetic": "/ˌkwɪntɪˈsenʃl/",
     "partOfSpeech": "adj.",
-    "definition": "可行的；可能的",
-    "example": "We need to determine whether the project is feasible within budget.",
-    "exampleTranslation": "我们需要确定该项目在预算内是否可行。",
-    "ieltsLevel": "6",
-    "priority": "medium",
+    "definition": "典型的；精髓的",
+    "example": "Paris is the quintessential romantic city in many people's eyes.",
+    "exampleTranslation": "在许多人眼中，巴黎是典型的浪漫之都。",
+    "ieltsLevel": "7+",
+    "priority": "low",
     "movieQuote": {
-      "quote": "We need a feasible plan within 48 hours.",
-      "movie": "Apollo 13",
-      "year": 1995,
-      "character": "Jim Lovell"
+      "quote": "He is the quintessential English gentleman.",
+      "movie": "Kingsman: The Secret Service",
+      "year": 2014,
+      "character": "Harry Hart"
     },
-    "youglish": "https://youglish.com/getbyword?q=feasible"
+    "youglish": "https://youglish.com/getbyword?q=quintessential"
   },
   "grammar": {
-    "title": "现在分词作状语",
-    "category": "非谓语动词",
-    "explanation": "现在分词（-ing形式）作状语，可表示时间、原因、条件、让步、结果等，其逻辑主语须与主句主语一致。",
-    "structure": "现在分词(短语), 主句",
+    "title": "倒装句",
+    "category": "特殊句式",
+    "explanation": "否定副词（never, hardly, seldom, rarely等）置于句首时，主句需部分倒装（助动词提前）。",
+    "structure": "Never/Hardly/Seldom + 助动词 + 主语 + 动词",
     "examples": [
       {
-        "sentence": "Having finished the assignment, she went out for a walk.",
-        "translation": "完成作业后，她出去散步了。",
-        "note": "完成时分词表示动作先于主句"
+        "sentence": "Never have I seen such a breathtaking landscape.",
+        "translation": "我从未见过如此令人惊叹的风景。",
+        "note": "否定词提前，部分倒装"
       },
       {
-        "sentence": "Not knowing the answer, he remained silent.",
-        "translation": "因为不知道答案，他保持沉默。",
-        "note": "表原因"
+        "sentence": "Hardly had he arrived when the meeting started.",
+        "translation": "他刚到，会议就开始了。",
+        "note": "Hardly...when...结构"
       }
     ],
-    "ieltsTip": "雅思写作中合理使用分词结构，可让句子更紧凑、更有变化，避免全是并列句。"
+    "ieltsTip": "雅思写作中恰当使用倒装句，是体现语言高级感的有效手段，但不宜滥用。"
   },
   "speaking": {
-    "part": "Part 2",
-    "topic": "Describe an important decision you made",
-    "cueCard": "Describe an important decision you had to make. You should say: what the decision was / when you made it / what the result was / and explain why it was important.",
-    "sampleAnswer": "One of the most significant decisions I've ever made was choosing to study abroad for my postgraduate degree rather than entering the workforce immediately after graduation. I made this decision during the final year of my undergraduate studies, after countless discussions with my family and mentors. The result was a transformative two years in the UK, where I gained not only specialized knowledge in my field but also a broader worldview and lifelong friendships. This decision was crucial because it fundamentally altered the trajectory of my career—exposure to different educational methodologies and international perspectives made me more competitive in the job market. Moreover, living independently in a foreign country fostered my personal growth, teaching me resilience and adaptability. Looking back, I'm certain that this decision, though daunting at the time, was one of the best I've ever made.",
-    "keywords": [
-      "transformative",
-      "trajectory",
-      "exposure",
-      "competitive",
-      "daunting"
+    "part": "Part 3",
+    "topic": "Technology",
+    "questions": [
+      "How has technology affected the way people communicate?",
+      "Do you think social media brings people closer or pushes them apart?",
+      "What are the potential dangers of over-reliance on technology?",
+      "How should children be introduced to technology?"
     ],
-    "tips": "讲述决定时强调过程和结果，体现反思能力。"
+    "sampleAnswer": "Technology has fundamentally transformed communication, making it instantaneous and borderless, yet arguably more superficial. Social media is a classic double-edged sword: it enables us to maintain connections across vast distances, but it can also foster shallow interactions and social comparison, sometimes leaving users feeling more isolated than connected. Over-reliance on technology poses genuine risks, including diminished face-to-face communication skills, shortened attention spans, and privacy concerns stemming from the constant data collection. When introducing children to technology, I believe a balanced and gradual approach is essential—parents should set clear boundaries on screen time, actively engage with their children during digital activities, and ensure that technology serves as a tool for learning rather than a substitute for human interaction or outdoor play.",
+    "keywords": [
+      "instantaneous",
+      "borderless",
+      "superficial",
+      "diminished",
+      "substitute"
+    ],
+    "tips": "科技话题常用利弊对比，注意使用转折连词。"
   },
   "news": [
     {
-      "title": "Protesters rally in Tokyo against revised security documents",
-      "description": "Large numbers of Japanese people held several rallies outside the Prime Minister's Office in Tokyo on Friday afternoon, after the Japanese government approved updated versions of its three key securit",
-      "link": "https://news.cgtn.com/news/2026-12-19/Protesters-rally-in-Tokyo-against-revised-security-documents-1T0uMu39zzi/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Coming soon: The purest pursuit, CGTN's new documentary on mathematics",
+      "description": "From Newton's laws of motion to human being's exploration on the moon, mathematics has helped us decipher the workings of the universe and push the boundaries of what is possible. It is more than a wa",
+      "link": "https://news.cgtn.com/news/2026-12-20/Coming-soon-The-purest-pursuit-CGTN-s-new-documentary-on-mathematics-1T1Tau5Nc08/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Pearl Harbor Day remembered, 85 years later",
-      "description": "Pearl Harbor Day remembered, 85 years later",
-      "link": "https://newsus.cgtn.com/news/2026-12-18/Pearl-Harbor-Day-remembered-85-years-later-1SXXgzl85fq/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Within the Turning Tide Ep 2: The New Wave Trailer",
+      "description": "One e-bike. About 250 parts. 50+ suppliers. CGTN's Within the Turning Tide Ep 2 \"The New Wave\" follows an entrepreneur racing to meet surging orders as his team strives to turn supply-chain dependence",
+      "link": "https://news.cgtn.com/news/2026-12-18/Within-the-Turning-Tide-Ep-2-The-New-Wave-Trailer-1SYvdD9vZAs/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China launches probe into 3 EU firms over foreign subsidy impact",
-      "description": "China's Ministry of Commerce has conducted a preliminary foreign subsidy impact investigation into three European Union (EU) enterprise entities operating in China and issued investigation questionnai",
-      "link": "https://news.cgtn.com/news/2026-12-17/China-launches-probe-into-3-EU-firms-over-foreign-subsidy-impact-1SXahhxuIkU/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Senior Chinese official attends Thai royal cremation ceremony",
+      "description": "Chinese President Xi Jinping's Special Envoy and State Councilor Shen Yiqin attended the royal cremation ceremony of Her Majesty Queen Sirikit the Queen Mother in Bangkok on Wednesday.",
+      "link": "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "description": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "description": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+      "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "description": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "description": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-      "description": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
-      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "description": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 29,
-    "grammarIndex": 5,
-    "speakingIndex": 12,
+    "wordIndex": 30,
+    "grammarIndex": 6,
+    "speakingIndex": 13,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
-    "wordPriority": "medium",
-    "wordPriorityPosition": 11,
-    "wordPriorityTotal": 11
+    "wordPriority": "low",
+    "wordPriorityPosition": 1,
+    "wordPriorityTotal": 3
   }
 }
