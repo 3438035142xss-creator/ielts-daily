@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-21",
-  "weekday": "Monday",
-  "generatedAt": "2026-12-21T04:15:18.344Z",
+  "date": "2026-12-22",
+  "weekday": "Tuesday",
+  "generatedAt": "2026-12-22T05:45:02.319Z",
   "word": {
-    "word": "quintessential",
-    "phonetic": "/ˌkwɪntɪˈsenʃl/",
+    "word": "gregarious",
+    "phonetic": "/ɡrɪˈɡeəriəs/",
     "partOfSpeech": "adj.",
-    "definition": "典型的；精髓的",
-    "example": "Paris is the quintessential romantic city in many people's eyes.",
-    "exampleTranslation": "在许多人眼中，巴黎是典型的浪漫之都。",
+    "definition": "爱交际的；群居的",
+    "example": "His gregarious personality made him popular at social gatherings.",
+    "exampleTranslation": "他爱交际的性格使他在社交场合很受欢迎。",
     "ieltsLevel": "7+",
     "priority": "low",
     "movieQuote": {
-      "quote": "He is the quintessential English gentleman.",
-      "movie": "Kingsman: The Secret Service",
-      "year": 2014,
-      "character": "Harry Hart"
+      "quote": "She was always the gregarious one in the family.",
+      "movie": "Amélie",
+      "year": 2001,
+      "character": "Amélie Poulain"
     },
-    "youglish": "https://youglish.com/getbyword?q=quintessential"
+    "youglish": "https://youglish.com/getbyword?q=gregarious"
   },
   "grammar": {
-    "title": "倒装句",
+    "title": "强调句型",
     "category": "特殊句式",
-    "explanation": "否定副词（never, hardly, seldom, rarely等）置于句首时，主句需部分倒装（助动词提前）。",
-    "structure": "Never/Hardly/Seldom + 助动词 + 主语 + 动词",
+    "explanation": "强调句用于突出句中某一部分，结构为It is/was + 被强调部分 + that/who + 句子其余部分。",
+    "structure": "It is/was + 强调部分 + that/who + 其余",
     "examples": [
       {
-        "sentence": "Never have I seen such a breathtaking landscape.",
-        "translation": "我从未见过如此令人惊叹的风景。",
-        "note": "否定词提前，部分倒装"
+        "sentence": "It was in 2008 that the Olympics were held in Beijing.",
+        "translation": "正是在2008年奥运会在北京举办。",
+        "note": "强调时间状语"
       },
       {
-        "sentence": "Hardly had he arrived when the meeting started.",
-        "translation": "他刚到，会议就开始了。",
-        "note": "Hardly...when...结构"
+        "sentence": "It is the government that should take responsibility.",
+        "translation": "正是政府应当承担责任。",
+        "note": "强调主语"
       }
     ],
-    "ieltsTip": "雅思写作中恰当使用倒装句，是体现语言高级感的有效手段，但不宜滥用。"
+    "ieltsTip": "雅思口语Part 3和写作中使用强调句，可让观点表达更有力。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Technology",
+    "topic": "Urbanization",
     "questions": [
-      "How has technology affected the way people communicate?",
-      "Do you think social media brings people closer or pushes them apart?",
-      "What are the potential dangers of over-reliance on technology?",
-      "How should children be introduced to technology?"
+      "What are the advantages and disadvantages of living in a big city?",
+      "How can cities become more livable?",
+      "Do you think urbanization will continue in the future?",
+      "What challenges do rural areas face as cities grow?"
     ],
-    "sampleAnswer": "Technology has fundamentally transformed communication, making it instantaneous and borderless, yet arguably more superficial. Social media is a classic double-edged sword: it enables us to maintain connections across vast distances, but it can also foster shallow interactions and social comparison, sometimes leaving users feeling more isolated than connected. Over-reliance on technology poses genuine risks, including diminished face-to-face communication skills, shortened attention spans, and privacy concerns stemming from the constant data collection. When introducing children to technology, I believe a balanced and gradual approach is essential—parents should set clear boundaries on screen time, actively engage with their children during digital activities, and ensure that technology serves as a tool for learning rather than a substitute for human interaction or outdoor play.",
+    "sampleAnswer": "Living in a metropolis offers undeniable advantages: access to quality healthcare, diverse educational opportunities, and vibrant cultural life. However, these benefits come at a cost—sky-high housing prices, severe traffic congestion, and deteriorating air quality are common grievances. To make cities more livable, urban planners should prioritize green spaces, efficient public transportation, and sustainable architecture that reduces energy consumption. Urbanization will almost certainly continue, driven by economic opportunities and demographic shifts, but the challenge lies in managing this growth responsibly. As cities expand, rural areas face the dual threat of brain drain and economic decline, as young, educated individuals migrate in search of better prospects. Addressing this imbalance requires targeted policies that promote rural development and ensure equitable resource distribution.",
     "keywords": [
-      "instantaneous",
-      "borderless",
-      "superficial",
-      "diminished",
-      "substitute"
+      "metropolis",
+      "vibrant",
+      "deteriorating",
+      "brain drain",
+      "equitable"
     ],
-    "tips": "科技话题常用利弊对比，注意使用转折连词。"
+    "tips": "城市话题常用因果分析，注意使用专业词汇。"
   },
   "news": [
     {
-      "title": "Coming soon: The purest pursuit, CGTN's new documentary on mathematics",
-      "description": "From Newton's laws of motion to human being's exploration on the moon, mathematics has helped us decipher the workings of the universe and push the boundaries of what is possible. It is more than a wa",
-      "link": "https://news.cgtn.com/news/2026-12-20/Coming-soon-The-purest-pursuit-CGTN-s-new-documentary-on-mathematics-1T1Tau5Nc08/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Children's art exhibition in Paris brings cultures together",
+      "description": "Children's art exhibition in Paris brings cultures together",
+      "link": "https://news.cgtn.com/news/2026-12-21/Children-s-art-exhibition-in-Paris-brings-cultures-together-1T3JKFe2rwA/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Within the Turning Tide Ep 2: The New Wave Trailer",
-      "description": "One e-bike. About 250 parts. 50+ suppliers. CGTN's Within the Turning Tide Ep 2 \"The New Wave\" follows an entrepreneur racing to meet surging orders as his team strives to turn supply-chain dependence",
-      "link": "https://news.cgtn.com/news/2026-12-18/Within-the-Turning-Tide-Ep-2-The-New-Wave-Trailer-1SYvdD9vZAs/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Iran vows to break US naval blockade in Strait of Hormuz",
+      "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) said on Monday that the country will soon break the US naval blockade through a combined and multifaceted effort, according to the semi-official Tasnim ",
+      "link": "https://news.cgtn.com/news/2026-12-22/Iran-vows-to-break-US-naval-blockade-in-Strait-of-Hormuz-1T4G2X9sQUg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Senior Chinese official attends Thai royal cremation ceremony",
-      "description": "Chinese President Xi Jinping's Special Envoy and State Councilor Shen Yiqin attended the royal cremation ceremony of Her Majesty Queen Sirikit the Queen Mother in Bangkok on Wednesday.",
-      "link": "https://news.cgtn.com/news/2026-12-17/Senior-Chinese-official-attends-Thai-royal-cremation-ceremony--1SWjuq2cF3y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "description": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-      "description": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
-      "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "description": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "description": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
-      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+      "description": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-      "description": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
-      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+      "description": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 30,
-    "grammarIndex": 6,
-    "speakingIndex": 13,
+    "wordIndex": 31,
+    "grammarIndex": 7,
+    "speakingIndex": 14,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "low",
-    "wordPriorityPosition": 1,
+    "wordPriorityPosition": 2,
     "wordPriorityTotal": 3
   }
 }
