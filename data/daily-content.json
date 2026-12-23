@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-22",
-  "weekday": "Tuesday",
-  "generatedAt": "2026-12-22T05:45:02.319Z",
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
+  "generatedAt": "2026-12-23T04:58:22.186Z",
   "word": {
-    "word": "gregarious",
-    "phonetic": "/ɡrɪˈɡeəriəs/",
+    "word": "diligent",
+    "phonetic": "/ˈdɪlɪdʒənt/",
     "partOfSpeech": "adj.",
-    "definition": "爱交际的；群居的",
-    "example": "His gregarious personality made him popular at social gatherings.",
-    "exampleTranslation": "他爱交际的性格使他在社交场合很受欢迎。",
-    "ieltsLevel": "7+",
+    "definition": "勤奋的；用功的",
+    "example": "The diligent student completed all assignments ahead of schedule.",
+    "exampleTranslation": "这位勤奋的学生提前完成了所有作业。",
+    "ieltsLevel": "6",
     "priority": "low",
     "movieQuote": {
-      "quote": "She was always the gregarious one in the family.",
-      "movie": "Amélie",
-      "year": 2001,
-      "character": "Amélie Poulain"
+      "quote": "Stay diligent, and the truth will reveal itself.",
+      "movie": "The Pursuit of Happyness",
+      "year": 2006,
+      "character": "Chris Gardner"
     },
-    "youglish": "https://youglish.com/getbyword?q=gregarious"
+    "youglish": "https://youglish.com/getbyword?q=diligent"
   },
   "grammar": {
-    "title": "强调句型",
-    "category": "特殊句式",
-    "explanation": "强调句用于突出句中某一部分，结构为It is/was + 被强调部分 + that/who + 句子其余部分。",
-    "structure": "It is/was + 强调部分 + that/who + 其余",
+    "title": "比较级与最高级",
+    "category": "形容词副词",
+    "explanation": "比较级用于两者比较，最高级用于三者及以上。比较级前可用much, far, a lot, even, still等修饰；最高级前通常加the。",
+    "structure": "more + 多音节形容词; 形容词-er + than; the + 最高级",
     "examples": [
       {
-        "sentence": "It was in 2008 that the Olympics were held in Beijing.",
-        "translation": "正是在2008年奥运会在北京举办。",
-        "note": "强调时间状语"
+        "sentence": "Urban residents face significantly more pressure than rural dwellers.",
+        "translation": "城市居民面临比农村居民大得多的压力。",
+        "note": "more + 多音节词"
       },
       {
-        "sentence": "It is the government that should take responsibility.",
-        "translation": "正是政府应当承担责任。",
-        "note": "强调主语"
+        "sentence": "This is the most challenging task I have ever undertaken.",
+        "translation": "这是我承担过的最具挑战性的任务。",
+        "note": "最高级"
       }
     ],
-    "ieltsTip": "雅思口语Part 3和写作中使用强调句，可让观点表达更有力。"
+    "ieltsTip": "雅思写作Task 1比较数据时，比较级是核心工具，注意修饰词的使用以体现精确度。"
   },
   "speaking": {
-    "part": "Part 3",
-    "topic": "Urbanization",
+    "part": "Part 1",
+    "topic": "Music",
     "questions": [
-      "What are the advantages and disadvantages of living in a big city?",
-      "How can cities become more livable?",
-      "Do you think urbanization will continue in the future?",
-      "What challenges do rural areas face as cities grow?"
+      "What kind of music do you like?",
+      "Do you play any musical instruments?",
+      "How often do you listen to music?",
+      "Has your taste in music changed over the years?"
     ],
-    "sampleAnswer": "Living in a metropolis offers undeniable advantages: access to quality healthcare, diverse educational opportunities, and vibrant cultural life. However, these benefits come at a cost—sky-high housing prices, severe traffic congestion, and deteriorating air quality are common grievances. To make cities more livable, urban planners should prioritize green spaces, efficient public transportation, and sustainable architecture that reduces energy consumption. Urbanization will almost certainly continue, driven by economic opportunities and demographic shifts, but the challenge lies in managing this growth responsibly. As cities expand, rural areas face the dual threat of brain drain and economic decline, as young, educated individuals migrate in search of better prospects. Addressing this imbalance requires targeted policies that promote rural development and ensure equitable resource distribution.",
+    "sampleAnswer": "I have rather eclectic taste in music, but if I had to choose, I'd say I'm drawn to indie folk and classical music. I find the acoustic melodies of folk music deeply soothing, while classical compositions offer a kind of intellectual stimulation that few other genres can match. Although I don't play any instruments proficiently, I taught myself a bit of guitar during college. Music accompanies me throughout the day—I usually listen while commuting, working, or unwinding before bed. My taste has definitely evolved over time; as a teenager, I was obsessed with pop and rock, but as I've matured, I've developed an appreciation for more nuanced and sophisticated musical forms.",
     "keywords": [
-      "metropolis",
-      "vibrant",
-      "deteriorating",
-      "brain drain",
-      "equitable"
+      "eclectic",
+      "drawn to",
+      "soothing",
+      "proficiently",
+      "nuanced"
     ],
-    "tips": "城市话题常用因果分析，注意使用专业词汇。"
+    "tips": "谈论喜好时使用程度副词，体现表达的精准。"
   },
   "news": [
     {
-      "title": "Children's art exhibition in Paris brings cultures together",
-      "description": "Children's art exhibition in Paris brings cultures together",
-      "link": "https://news.cgtn.com/news/2026-12-21/Children-s-art-exhibition-in-Paris-brings-cultures-together-1T3JKFe2rwA/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Zelenskyy, Trump discuss holiday ceasefire, prisoner swap",
+      "description": "Ukrainian President Volodymyr Zelenskyy said on Tuesday he had discussed a possible ceasefire with Russia over Christmas and the New Year holidays, as well as further prisoner exchanges with US Presid",
+      "link": "https://news.cgtn.com/news/2026-12-23/Zelenskyy-Trump-discuss-holiday-ceasefire-prisoner-swap-1T6lj0Z6rvO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Iran vows to break US naval blockade in Strait of Hormuz",
-      "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) said on Monday that the country will soon break the US naval blockade through a combined and multifaceted effort, according to the semi-official Tasnim ",
-      "link": "https://news.cgtn.com/news/2026-12-22/Iran-vows-to-break-US-naval-blockade-in-Strait-of-Hormuz-1T4G2X9sQUg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Why Christmas starts in April in China’s Yiwu",
+      "description": "Why Christmas starts in April in China’s Yiwu",
+      "link": "https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Why El Niño impacts will persist beyond the ocean warming peak",
-      "description": "Why El Niño impacts will persist beyond the ocean warming peak",
-      "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+      "description": "Gerhard Stahl: Serving the people is a goal China and Germany share",
+      "link": "https://news.cgtn.com/news/2026-12-21/Gerhard-Stahl-Serving-the-people-is-a-goal-China-and-Germany-share-1T2feYIiOTS/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-      "description": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-      "description": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+      "description": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-      "description": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
-      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "description": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "description": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&amp;at_campaign=rss",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 31,
-    "grammarIndex": 7,
-    "speakingIndex": 14,
+    "wordIndex": 32,
+    "grammarIndex": 8,
+    "speakingIndex": 15,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "low",
-    "wordPriorityPosition": 2,
+    "wordPriorityPosition": 3,
     "wordPriorityTotal": 3
   }
 }
