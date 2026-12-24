@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-23",
-  "weekday": "Wednesday",
-  "generatedAt": "2026-12-23T04:58:22.186Z",
+  "date": "2026-12-24",
+  "weekday": "Thursday",
+  "generatedAt": "2026-12-24T05:04:28.022Z",
   "word": {
-    "word": "diligent",
-    "phonetic": "/ˈdɪlɪdʒənt/",
+    "word": "meticulous",
+    "phonetic": "/məˈtɪkjələs/",
     "partOfSpeech": "adj.",
-    "definition": "勤奋的；用功的",
-    "example": "The diligent student completed all assignments ahead of schedule.",
-    "exampleTranslation": "这位勤奋的学生提前完成了所有作业。",
-    "ieltsLevel": "6",
-    "priority": "low",
+    "definition": "极注意细节的；严谨的",
+    "example": "The researcher was meticulous in recording every experimental detail.",
+    "exampleTranslation": "这位研究员在记录每一个实验细节时都极为严谨。",
+    "ieltsLevel": "7+",
+    "priority": "high",
     "movieQuote": {
-      "quote": "Stay diligent, and the truth will reveal itself.",
-      "movie": "The Pursuit of Happyness",
-      "year": 2006,
-      "character": "Chris Gardner"
+      "quote": "I've always been meticulous about my work.",
+      "movie": "The Bourne Identity",
+      "year": 2002,
+      "character": "Jason Bourne"
     },
-    "youglish": "https://youglish.com/getbyword?q=diligent"
+    "youglish": "https://youglish.com/getbyword?q=meticulous"
   },
   "grammar": {
-    "title": "比较级与最高级",
-    "category": "形容词副词",
-    "explanation": "比较级用于两者比较，最高级用于三者及以上。比较级前可用much, far, a lot, even, still等修饰；最高级前通常加the。",
-    "structure": "more + 多音节形容词; 形容词-er + than; the + 最高级",
+    "title": "情态动词表推测",
+    "category": "情态动词",
+    "explanation": "must/may/might/could/can't + 动词原形表示对现在的推测；加have + 过去分词表示对过去的推测。",
+    "structure": "must/may/might/can't + have + 过去分词",
     "examples": [
       {
-        "sentence": "Urban residents face significantly more pressure than rural dwellers.",
-        "translation": "城市居民面临比农村居民大得多的压力。",
-        "note": "more + 多音节词"
+        "sentence": "He must have missed the train, for he hasn't arrived yet.",
+        "translation": "他肯定没赶上火车，因为他还没到。",
+        "note": "must have done表肯定推测"
       },
       {
-        "sentence": "This is the most challenging task I have ever undertaken.",
-        "translation": "这是我承担过的最具挑战性的任务。",
-        "note": "最高级"
+        "sentence": "She can't have finished the work so quickly.",
+        "translation": "她不可能这么快就完成工作。",
+        "note": "can't have done表否定推测"
       }
     ],
-    "ieltsTip": "雅思写作Task 1比较数据时，比较级是核心工具，注意修饰词的使用以体现精确度。"
+    "ieltsTip": "雅思阅读推理题中，理解情态动词的推测含义有助于准确判断作者态度。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Music",
+    "topic": "Weather",
     "questions": [
-      "What kind of music do you like?",
-      "Do you play any musical instruments?",
-      "How often do you listen to music?",
-      "Has your taste in music changed over the years?"
+      "What is your favorite kind of weather?",
+      "Does the weather affect your mood?",
+      "Do you prefer hot or cold weather?",
+      "What do you do on rainy days?"
     ],
-    "sampleAnswer": "I have rather eclectic taste in music, but if I had to choose, I'd say I'm drawn to indie folk and classical music. I find the acoustic melodies of folk music deeply soothing, while classical compositions offer a kind of intellectual stimulation that few other genres can match. Although I don't play any instruments proficiently, I taught myself a bit of guitar during college. Music accompanies me throughout the day—I usually listen while commuting, working, or unwinding before bed. My taste has definitely evolved over time; as a teenager, I was obsessed with pop and rock, but as I've matured, I've developed an appreciation for more nuanced and sophisticated musical forms.",
+    "sampleAnswer": "I particularly enjoy crisp autumn days with clear blue skies and a gentle breeze—that perfect transition between summer's heat and winter's chill. Weather undeniably affects my mood; sunny days leave me feeling energetic and optimistic, whereas prolonged rainy spells tend to make me somewhat lethargic. Between hot and cold, I lean towards cooler weather, as I find it easier to bundle up in layers than to escape oppressive heat. On rainy days, I relish the opportunity to stay indoors with a good book and a hot cup of tea, finding the sound of rain against the window oddly comforting.",
     "keywords": [
-      "eclectic",
-      "drawn to",
-      "soothing",
-      "proficiently",
-      "nuanced"
+      "crisp",
+      "transition",
+      "prolonged",
+      "lethargic",
+      "relish"
     ],
-    "tips": "谈论喜好时使用程度副词，体现表达的精准。"
+    "tips": "描述天气时多用形容词，营造氛围。"
   },
   "news": [
     {
-      "title": "Zelenskyy, Trump discuss holiday ceasefire, prisoner swap",
-      "description": "Ukrainian President Volodymyr Zelenskyy said on Tuesday he had discussed a possible ceasefire with Russia over Christmas and the New Year holidays, as well as further prisoner exchanges with US Presid",
-      "link": "https://news.cgtn.com/news/2026-12-23/Zelenskyy-Trump-discuss-holiday-ceasefire-prisoner-swap-1T6lj0Z6rvO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Cuba on guard amid reports of US planning potential military operation",
+      "description": "Cuba on guard amid reports of US planning potential military operation",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Cuba-on-guard-amid-reports-of-US-planning-potential-military-operation-1T7YbOQFBks/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Why Christmas starts in April in China’s Yiwu",
-      "description": "Why Christmas starts in April in China’s Yiwu",
-      "link": "https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Power cuts impact coworking spaces in Cuba",
+      "description": "Power cuts impact coworking spaces in Cuba",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Power-cuts-impact-coworking-spaces-in-Cuba-1T7YalzuT5e/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Gerhard Stahl: Serving the people is a goal China and Germany share",
-      "description": "Gerhard Stahl: Serving the people is a goal China and Germany share",
-      "link": "https://news.cgtn.com/news/2026-12-21/Gerhard-Stahl-Serving-the-people-is-a-goal-China-and-Germany-share-1T2feYIiOTS/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Yemeni army says 178 Houthi fighters killed or wounded on Taiz fronts",
+      "description": "Yemeni army says 178 Houthi fighters killed or wounded on Taiz fronts",
+      "link": "https://news.cgtn.com/news/2026-12-22/news-1T4zcFvfEv6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-      "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "description": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "description": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "description": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "description": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "description": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US and China agree to extend trade truce by six months",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 32,
-    "grammarIndex": 8,
-    "speakingIndex": 15,
+    "wordIndex": 1,
+    "grammarIndex": 9,
+    "speakingIndex": 16,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
-    "wordPriority": "low",
-    "wordPriorityPosition": 3,
-    "wordPriorityTotal": 3
+    "wordPriority": "high",
+    "wordPriorityPosition": 1,
+    "wordPriorityTotal": 18
   }
 }
