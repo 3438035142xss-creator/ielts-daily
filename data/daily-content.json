@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-25",
-  "weekday": "Friday",
-  "generatedAt": "2026-12-25T04:52:01.908Z",
+  "date": "2026-12-26",
+  "weekday": "Saturday",
+  "generatedAt": "2026-12-26T04:49:05.584Z",
   "word": {
-    "word": "ubiquitous",
-    "phonetic": "/juːˈbɪkwɪtəs/",
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
     "partOfSpeech": "adj.",
-    "definition": "无处不在的；普遍存在的",
-    "example": "Smartphones have become ubiquitous in modern society.",
-    "exampleTranslation": "智能手机在现代社会中已变得无处不在。",
-    "ieltsLevel": "7+",
+    "definition": "务实的；实用主义的",
+    "example": "We need a pragmatic approach to solve this complex problem.",
+    "exampleTranslation": "我们需要一种务实的方法来解决这个复杂问题。",
+    "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "Surveillance is ubiquitous in this city.",
-      "movie": "The Dark Knight",
-      "year": 2008,
-      "character": "Lucius Fox"
+      "quote": "We must be pragmatic about our chances.",
+      "movie": "The Martian",
+      "year": 2015,
+      "character": "Mark Watney"
     },
-    "youglish": "https://youglish.com/getbyword?q=ubiquitous"
+    "youglish": "https://youglish.com/getbyword?q=pragmatic"
   },
   "grammar": {
-    "title": "名词性从句",
+    "title": "让步状语从句",
     "category": "从句",
-    "explanation": "名词性从句包括主语从句、宾语从句、表语从句、同位语从句，在句中起名词作用。常用that, whether, if及wh-词引导。",
-    "structure": "主句 + that/whether/wh- + 从句",
+    "explanation": "although/though/even though/even if/while/whereas引导让步状语从句，表示尽管…但是…，主句不能再用but。",
+    "structure": "Although/Even though + 从句, 主句",
     "examples": [
       {
-        "sentence": "What surprised me most was his attitude.",
-        "translation": "最让我惊讶的是他的态度。",
-        "note": "主语从句"
+        "sentence": "Although the technology is advanced, it is not widely accessible.",
+        "translation": "虽然技术先进，但并未广泛普及。",
+        "note": "注意主句不用but"
       },
       {
-        "sentence": "The fact that she passed the exam delighted everyone.",
-        "translation": "她通过考试这个事实让所有人高兴。",
-        "note": "同位语从句"
+        "sentence": "While city life offers convenience, it also brings stress.",
+        "translation": "尽管城市生活便利，但也带来压力。",
+        "note": "while表让步"
       }
     ],
-    "ieltsTip": "雅思写作中名词性从句是表达复杂观点的利器，尤其主语从句开头能增强句式多样性。"
+    "ieltsTip": "雅思写作讨论利弊时，让步状语从句是体现辩证思维的必备结构。"
   },
   "speaking": {
     "part": "Part 2",
-    "topic": "Describe a place you want to visit",
-    "cueCard": "Describe a place you would like to visit. You should say: where it is / how you know about it / what you would do there / and explain why you want to visit it.",
-    "sampleAnswer": "A place that has long captivated my imagination is Kyoto, Japan's former imperial capital. I first learned about it through a travel documentary that showcased its stunning temples, serene gardens, and well-preserved traditional architecture. If I had the chance to visit, I would spend my days exploring iconic sites like Kinkaku-ji and Fushimi Inari Shrine, participating in a traditional tea ceremony, and perhaps staying in a ryokan to experience authentic Japanese hospitality. What draws me to Kyoto is its remarkable harmony between nature and human craftsmanship—every garden, every temple seems designed to evoke a sense of tranquility and contemplation. In our fast-paced modern world, I believe Kyoto offers a rare opportunity to step back in time and reconnect with a more mindful way of living.",
+    "topic": "Describe a challenging experience",
+    "cueCard": "Describe a challenge you faced and how you overcame it. You should say: what the challenge was / when it happened / how you dealt with it / and explain what you learned from the experience.",
+    "sampleAnswer": "One of the most daunting challenges I've faced was delivering a presentation in English at an international conference during my third year of university. As a non-native speaker with limited public speaking experience, the prospect of addressing an audience of experts was genuinely terrifying. To prepare, I devoted countless hours to refining my slides, rehearsing my delivery in front of a mirror, and seeking feedback from professors and peers. On the day of the presentation, my hands were shaking, but I focused on my breathing and reminded myself that I had prepared thoroughly. To my surprise, the presentation went smoothly, and the Q&A session that followed was intellectually stimulating rather than intimidating. This experience taught me that preparation is the best antidote to anxiety, and that growth often lies just beyond our comfort zones.",
     "keywords": [
-      "captivated",
-      "imperial",
-      "iconic",
-      "tranquility",
-      "contemplation"
+      "daunting",
+      "prospect",
+      "refining",
+      "antidote",
+      "comfort zones"
     ],
-    "tips": "描述地点时调动多种感官，营造画面感。"
+    "tips": "讲述挑战时突出过程和心理变化，体现成长。"
   },
   "news": [
     {
-      "title": "Expert: Eisenkot's push to reset US ties faces tests from Iran to Gaza",
-      "description": "Israel's new Prime Minister Gadi Eisenkot is seeking to repair relations with the United States, with closer policy coordination and greater restraint in regional affairs likely to shape his governmen",
-      "link": "https://news.cgtn.com/news/2026-12-24/Expert-Eisenkot-s-push-to-reset-US-ties-faces-tests-from-Iran-to-Gaza-1T8F72L2rsI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Japan's FY 2027 draft defense budget hits record 13.39 tln yen",
+      "description": "Japan's draft defense-related budget for fiscal 2027 surged to a record 13.39 trillion yen (about $83 billion), marking a sharp increase in the first year of a new five-year defense buildup program, t",
+      "link": "https://news.cgtn.com/news/2026-12-25/Japan-s-FY-2027-draft-defense-budget-hits-record-13-39-tln-yen-1T9LJG60pck/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Can US restriction on chips decide the AI race?",
-      "description": "Can US restriction on chips decide the AI race?",
-      "link": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Aid or interference? What newly released USAID files reveal",
+      "description": "Aid or interference? What newly released USAID files reveal",
+      "link": "https://news.cgtn.com/news/2026-12-25/Aid-or-interference-What-newly-released-USAID-files-reveal-1T9KlHRPvxK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Chinese FM calls on EU to view China objectively, rationally",
-      "description": "Chinese Foreign Minister Wang Yi on Tuesday expressed the hope that the European Union (EU) will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial coo",
-      "link": "https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China's top political advisor pays official goodwill visit to Cambodia",
+      "description": "China's top political advisor Wang Huning led a Communist Party of China (CPC) delegation on an official goodwill visit to Cambodia from Tuesday to Wednesday at the invitation of the Cambodian People'",
+      "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
-      "description": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
-      "link": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "description": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "description": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "description": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "description": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
-      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "title": "The Priest Who Became a D.J.",
+      "description": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss",
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 2,
-    "grammarIndex": 10,
-    "speakingIndex": 17,
+    "wordIndex": 3,
+    "grammarIndex": 11,
+    "speakingIndex": 18,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 2,
+    "wordPriorityPosition": 3,
     "wordPriorityTotal": 18
   }
 }
