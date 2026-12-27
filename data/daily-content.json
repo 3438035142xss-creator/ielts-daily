@@ -1,78 +1,83 @@
 {
-  "date": "2026-12-26",
-  "weekday": "Saturday",
-  "generatedAt": "2026-12-26T04:49:05.584Z",
+  "date": "2026-12-27",
+  "weekday": "Sunday",
+  "generatedAt": "2026-12-27T04:37:04.112Z",
   "word": {
-    "word": "pragmatic",
-    "phonetic": "/præɡˈmætɪk/",
+    "word": "resilient",
+    "phonetic": "/rɪˈzɪliənt/",
     "partOfSpeech": "adj.",
-    "definition": "务实的；实用主义的",
-    "example": "We need a pragmatic approach to solve this complex problem.",
-    "exampleTranslation": "我们需要一种务实的方法来解决这个复杂问题。",
+    "definition": "有韧性的；能迅速恢复的",
+    "example": "Children are often more resilient than adults when facing setbacks.",
+    "exampleTranslation": "面对挫折时，儿童往往比成年人更有韧性。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "We must be pragmatic about our chances.",
-      "movie": "The Martian",
-      "year": 2015,
-      "character": "Mark Watney"
+      "quote": "Human beings are remarkably resilient creatures.",
+      "movie": "Cast Away",
+      "year": 2000,
+      "character": "Chuck Noland"
     },
-    "youglish": "https://youglish.com/getbyword?q=pragmatic"
+    "youglish": "https://youglish.com/getbyword?q=resilient"
   },
   "grammar": {
-    "title": "让步状语从句",
-    "category": "从句",
-    "explanation": "although/though/even though/even if/while/whereas引导让步状语从句，表示尽管…但是…，主句不能再用but。",
-    "structure": "Although/Even though + 从句, 主句",
+    "title": "非谓语动词：不定式 vs 动名词",
+    "category": "非谓语动词",
+    "explanation": "某些动词后只能接不定式（decide, hope, agree等），某些只能接动名词（enjoy, avoid, finish等），有些两者均可但意义不同（stop, remember, forget）。",
+    "structure": "动词 + to do / 动词 + doing",
     "examples": [
       {
-        "sentence": "Although the technology is advanced, it is not widely accessible.",
-        "translation": "虽然技术先进，但并未广泛普及。",
-        "note": "注意主句不用but"
+        "sentence": "He stopped smoking. vs He stopped to smoke.",
+        "translation": "他戒烟了。/ 他停下来去抽烟。",
+        "note": "意义不同"
       },
       {
-        "sentence": "While city life offers convenience, it also brings stress.",
-        "translation": "尽管城市生活便利，但也带来压力。",
-        "note": "while表让步"
+        "sentence": "I remember locking the door. vs Remember to lock the door.",
+        "translation": "我记得锁了门。/ 记得去锁门。",
+        "note": "remember doing已做;remember to do未做"
       }
     ],
-    "ieltsTip": "雅思写作讨论利弊时，让步状语从句是体现辩证思维的必备结构。"
+    "ieltsTip": "雅思语法题和完形填空中，非谓语动词的搭配是高频考点，需要熟记。"
   },
   "speaking": {
-    "part": "Part 2",
-    "topic": "Describe a challenging experience",
-    "cueCard": "Describe a challenge you faced and how you overcame it. You should say: what the challenge was / when it happened / how you dealt with it / and explain what you learned from the experience.",
-    "sampleAnswer": "One of the most daunting challenges I've faced was delivering a presentation in English at an international conference during my third year of university. As a non-native speaker with limited public speaking experience, the prospect of addressing an audience of experts was genuinely terrifying. To prepare, I devoted countless hours to refining my slides, rehearsing my delivery in front of a mirror, and seeking feedback from professors and peers. On the day of the presentation, my hands were shaking, but I focused on my breathing and reminded myself that I had prepared thoroughly. To my surprise, the presentation went smoothly, and the Q&A session that followed was intellectually stimulating rather than intimidating. This experience taught me that preparation is the best antidote to anxiety, and that growth often lies just beyond our comfort zones.",
-    "keywords": [
-      "daunting",
-      "prospect",
-      "refining",
-      "antidote",
-      "comfort zones"
+    "part": "Part 3",
+    "topic": "Globalization",
+    "questions": [
+      "What are the main advantages of globalization?",
+      "Does globalization threaten local cultures?",
+      "How has globalization affected developing countries?",
+      "Will globalization continue in the future?"
     ],
-    "tips": "讲述挑战时突出过程和心理变化，体现成长。"
+    "sampleAnswer": "Globalization has undeniably accelerated economic growth, facilitated technological diffusion, and fostered cross-cultural understanding on an unprecedented scale. However, it also poses a genuine threat to local cultures, as dominant global trends—often Western in origin—can overshadow indigenous traditions, languages, and artistic expressions. For developing countries, globalization is a mixed blessing: it brings investment, jobs, and access to global markets, yet it can also exacerbate inequality and create dependency on foreign capital. Looking ahead, while the trajectory of globalization may shift—perhaps becoming more regional or digital—it will almost certainly persist in some form, given the deep integration of global supply chains and communication networks. The key challenge for policymakers will be ensuring that globalization's benefits are distributed more equitably while preserving cultural diversity.",
+    "keywords": [
+      "accelerated",
+      "diffusion",
+      "unprecedented",
+      "exacerbate",
+      "dependency"
+    ],
+    "tips": "全球化话题常用经济文化双角度分析。"
   },
   "news": [
     {
-      "title": "Japan's FY 2027 draft defense budget hits record 13.39 tln yen",
-      "description": "Japan's draft defense-related budget for fiscal 2027 surged to a record 13.39 trillion yen (about $83 billion), marking a sharp increase in the first year of a new five-year defense buildup program, t",
-      "link": "https://news.cgtn.com/news/2026-12-25/Japan-s-FY-2027-draft-defense-budget-hits-record-13-39-tln-yen-1T9LJG60pck/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Gaza intl. force to begin operations within 3 months, Israeli FM says",
+      "description": "Israeli Foreign Minister Yair Lapid said an international stabilization force is expected to begin operating in Gaza within three months, with disarming Hamas as its first task, Israel's state-owned b",
+      "link": "https://news.cgtn.com/news/2026-12-25/Gaza-intl-force-to-begin-operations-within-3-months-Israeli-FM-says-1T9C7GljSda/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Aid or interference? What newly released USAID files reveal",
-      "description": "Aid or interference? What newly released USAID files reveal",
-      "link": "https://news.cgtn.com/news/2026-12-25/Aid-or-interference-What-newly-released-USAID-files-reveal-1T9KlHRPvxK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Probe finds Koizumi not proactive enough after Japan officer's death",
+      "description": "An inquiry on Friday found that Japanese Defense Minister Shinjiro Koizumi was not proactive enough in seeking out more information after hearing of the death of a Ground Self-Defense Force (GSDF) off",
+      "link": "https://news.cgtn.com/news/2026-12-26/Probe-finds-Koizumi-not-proactive-enough-after-Japan-officer-s-death-1TbO4NlkSEE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China's top political advisor pays official goodwill visit to Cambodia",
-      "description": "China's top political advisor Wang Huning led a Communist Party of China (CPC) delegation on an official goodwill visit to Cambodia from Tuesday to Wednesday at the invitation of the Cambodian People'",
-      "link": "https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+      "description": "Washington has no immediate plan to take further military action against Iran, US President Donald Trump said after his meeting with Israeli Prime Minister Gadi Eisenkot in Florida.",
+      "link": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "description": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "description": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ gover",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "The Priest Who Became a D.J.",
-      "description": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "description": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News - World",
+      "language": "en",
+      "category": "英文外刊"
+    },
+    {
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
+      "source": "BBC News - World",
+      "language": "en",
+      "category": "英文外刊"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC News - World",
-      "language": "en",
-      "category": "英文外刊"
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
-      "source": "BBC News - World",
-      "language": "en",
-      "category": "英文外刊"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 3,
-    "grammarIndex": 11,
-    "speakingIndex": 18,
+    "wordIndex": 4,
+    "grammarIndex": 12,
+    "speakingIndex": 19,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 3,
+    "wordPriorityPosition": 4,
     "wordPriorityTotal": 18
   }
 }
