@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-27",
-  "weekday": "Sunday",
-  "generatedAt": "2026-12-27T04:37:04.112Z",
+  "date": "2026-12-28",
+  "weekday": "Monday",
+  "generatedAt": "2026-12-28T04:59:42.224Z",
   "word": {
-    "word": "resilient",
-    "phonetic": "/rɪˈzɪliənt/",
-    "partOfSpeech": "adj.",
-    "definition": "有韧性的；能迅速恢复的",
-    "example": "Children are often more resilient than adults when facing setbacks.",
-    "exampleTranslation": "面对挫折时，儿童往往比成年人更有韧性。",
-    "ieltsLevel": "7",
+    "word": "scrutinize",
+    "phonetic": "/ˈskruːtənaɪz/",
+    "partOfSpeech": "v.",
+    "definition": "仔细审查；详审",
+    "example": "The committee scrutinized every clause of the proposed contract.",
+    "exampleTranslation": "委员会仔细审查了拟议合同的每一个条款。",
+    "ieltsLevel": "7+",
     "priority": "high",
     "movieQuote": {
-      "quote": "Human beings are remarkably resilient creatures.",
-      "movie": "Cast Away",
-      "year": 2000,
-      "character": "Chuck Noland"
+      "quote": "They will scrutinize every detail of your story.",
+      "movie": "A Few Good Men",
+      "year": 1992,
+      "character": "Daniel Kaffee"
     },
-    "youglish": "https://youglish.com/getbyword?q=resilient"
+    "youglish": "https://youglish.com/getbyword?q=scrutinize"
   },
   "grammar": {
-    "title": "非谓语动词：不定式 vs 动名词",
-    "category": "非谓语动词",
-    "explanation": "某些动词后只能接不定式（decide, hope, agree等），某些只能接动名词（enjoy, avoid, finish等），有些两者均可但意义不同（stop, remember, forget）。",
-    "structure": "动词 + to do / 动词 + doing",
+    "title": "主谓一致",
+    "category": "一致性",
+    "explanation": "主语为单数概念时谓语用单数，复数概念用复数。注意集体名词、就近原则、就远原则等特殊情况。",
+    "structure": "主语 + 谓语（与主语数一致）",
     "examples": [
       {
-        "sentence": "He stopped smoking. vs He stopped to smoke.",
-        "translation": "他戒烟了。/ 他停下来去抽烟。",
-        "note": "意义不同"
+        "sentence": "The committee has/have reached a decision.",
+        "translation": "委员会已作出决定。",
+        "note": "强调整体用单数，强调成员用复数"
       },
       {
-        "sentence": "I remember locking the door. vs Remember to lock the door.",
-        "translation": "我记得锁了门。/ 记得去锁门。",
-        "note": "remember doing已做;remember to do未做"
+        "sentence": "Either the students or the teacher is responsible.",
+        "translation": "要么学生，要么老师负责。",
+        "note": "either...or...就近原则"
       }
     ],
-    "ieltsTip": "雅思语法题和完形填空中，非谓语动词的搭配是高频考点，需要熟记。"
+    "ieltsTip": "雅思写作中主谓一致错误是常见的失分点，写完后务必检查主谓数的一致性。"
   },
   "speaking": {
     "part": "Part 3",
-    "topic": "Globalization",
+    "topic": "Health",
     "questions": [
-      "What are the main advantages of globalization?",
-      "Does globalization threaten local cultures?",
-      "How has globalization affected developing countries?",
-      "Will globalization continue in the future?"
+      "Why are more people suffering from stress nowadays?",
+      "How can individuals maintain a healthy lifestyle?",
+      "Should governments regulate fast food?",
+      "What role does mental health play in overall well-being?"
     ],
-    "sampleAnswer": "Globalization has undeniably accelerated economic growth, facilitated technological diffusion, and fostered cross-cultural understanding on an unprecedented scale. However, it also poses a genuine threat to local cultures, as dominant global trends—often Western in origin—can overshadow indigenous traditions, languages, and artistic expressions. For developing countries, globalization is a mixed blessing: it brings investment, jobs, and access to global markets, yet it can also exacerbate inequality and create dependency on foreign capital. Looking ahead, while the trajectory of globalization may shift—perhaps becoming more regional or digital—it will almost certainly persist in some form, given the deep integration of global supply chains and communication networks. The key challenge for policymakers will be ensuring that globalization's benefits are distributed more equitably while preserving cultural diversity.",
+    "sampleAnswer": "The rising prevalence of stress can be attributed to multiple factors: demanding work schedules, constant digital connectivity that blurs the boundary between work and rest, and mounting economic pressures, particularly in urban areas. To maintain a healthy lifestyle, individuals should prioritize regular exercise, balanced nutrition, adequate sleep, and mindful practices such as meditation or simply unplugging from devices. The question of whether governments should regulate fast food is contentious; while excessive regulation risks infringing on personal choice, measures such as clearer labeling and restrictions on marketing to children seem reasonable given the public health consequences of obesity. Mental health, once stigmatized and overlooked, is now rightly recognized as inseparable from physical well-being—chronic stress, anxiety, and depression can manifest as tangible physical ailments, underscoring the need for holistic approaches to health that address both mind and body.",
     "keywords": [
-      "accelerated",
-      "diffusion",
-      "unprecedented",
-      "exacerbate",
-      "dependency"
+      "prevalence",
+      "blurs",
+      "contentious",
+      "stigmatized",
+      "holistic"
     ],
-    "tips": "全球化话题常用经济文化双角度分析。"
+    "tips": "健康话题常用因果和建议结构。"
   },
   "news": [
     {
-      "title": "Gaza intl. force to begin operations within 3 months, Israeli FM says",
-      "description": "Israeli Foreign Minister Yair Lapid said an international stabilization force is expected to begin operating in Gaza within three months, with disarming Hamas as its first task, Israel's state-owned b",
-      "link": "https://news.cgtn.com/news/2026-12-25/Gaza-intl-force-to-begin-operations-within-3-months-Israeli-FM-says-1T9C7GljSda/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
+      "description": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
+      "link": "https://news.cgtn.com/news/2026-12-26/1-killed-in-Saudi-airstrikes-on-Yemen-s-Ras-Issa-port-Houthi-media-1TbewqSe424/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Probe finds Koizumi not proactive enough after Japan officer's death",
-      "description": "An inquiry on Friday found that Japanese Defense Minister Shinjiro Koizumi was not proactive enough in seeking out more information after hearing of the death of a Ground Self-Defense Force (GSDF) off",
-      "link": "https://news.cgtn.com/news/2026-12-26/Probe-finds-Koizumi-not-proactive-enough-after-Japan-officer-s-death-1TbO4NlkSEE/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Hezbollah says its chief of staff, Abu Issa, killed in Israeli strike",
+      "description": "Hezbollah says its chief of staff, Abu Issa, killed in Israeli strike",
+      "link": "https://news.cgtn.com/news/2026-12-27/news-1TdaNEISCT6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
-      "description": "Washington has no immediate plan to take further military action against Iran, US President Donald Trump said after his meeting with Israeli Prime Minister Gadi Eisenkot in Florida.",
-      "link": "https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Gaza family on winter hardship: ‘Nothing has improved at all’",
+      "description": "Gaza family on winter hardship: ‘Nothing has improved at all’",
+      "link": "https://newsus.cgtn.com/news/2026-12-24/Gaza-family-on-winter-hardship-Nothing-has-improved-at-all--1T7IFU2KqvC/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "description": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "title": "How Ukraine Is Fighting Russia Around the World",
+      "description": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-      "description": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ gover",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "description": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+      "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-      "description": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "description": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 4,
-    "grammarIndex": 12,
-    "speakingIndex": 19,
+    "wordIndex": 5,
+    "grammarIndex": 13,
+    "speakingIndex": 20,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 4,
+    "wordPriorityPosition": 5,
     "wordPriorityTotal": 18
   }
 }
