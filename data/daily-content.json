@@ -1,78 +1,83 @@
 {
-  "date": "2026-12-29",
-  "weekday": "Tuesday",
-  "generatedAt": "2026-12-29T06:06:31.843Z",
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "generatedAt": "2026-12-30T05:11:55.230Z",
   "word": {
-    "word": "deteriorate",
-    "phonetic": "/dɪˈtɪəriəreɪt/",
+    "word": "alleviate",
+    "phonetic": "/əˈliːvieɪt/",
     "partOfSpeech": "v.",
-    "definition": "恶化；退化",
-    "example": "Air quality tends to deteriorate during the winter months.",
-    "exampleTranslation": "冬季空气质量往往会恶化。",
+    "definition": "减轻；缓解",
+    "example": "The new policy aims to alleviate poverty in rural areas.",
+    "exampleTranslation": "新政策旨在缓解农村地区的贫困问题。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "His condition continues to deteriorate.",
-      "movie": "The Doctor",
-      "year": 1991,
-      "character": "Dr. Jack MacKee"
+      "quote": "This medicine will alleviate the pain.",
+      "movie": "Patch Adams",
+      "year": 1998,
+      "character": "Patch Adams"
     },
-    "youglish": "https://youglish.com/getbyword?q=deteriorate"
+    "youglish": "https://youglish.com/getbyword?q=alleviate"
   },
   "grammar": {
-    "title": "虚拟语气（与过去事实相反）",
-    "category": "虚拟语气",
-    "explanation": "表达对过去事实的假设时，if从句用had + 过去分词，主句用would/could/should/might + have + 过去分词。",
-    "structure": "If + 主语 + had done, 主语 + would have done",
+    "title": "独立主格结构",
+    "category": "特殊句式",
+    "explanation": "独立主格结构由名词/代词 + 分词/形容词/副词/不定式/介词短语构成，其逻辑主语与主句主语不同，作状语表伴随、原因、条件等。",
+    "structure": "名词 + 分词/形容词, 主句",
     "examples": [
       {
-        "sentence": "If I had studied harder, I would have passed the exam.",
-        "translation": "如果我当初更努力学习，就会通过考试了。",
-        "note": "与过去事实相反"
+        "sentence": "Weather permitting, we will go hiking tomorrow.",
+        "translation": "天气允许的话，我们明天去远足。",
+        "note": "名词+现在分词"
+      },
+      {
+        "sentence": "The work finished, we went home happily.",
+        "translation": "工作完成了，我们高兴地回家了。",
+        "note": "名词+过去分词"
       }
     ],
-    "ieltsTip": "雅思口语讨论过去经历或后悔时，使用虚拟语气可让表达更地道。"
+    "ieltsTip": "雅思写作中独立主格结构是高级句式的体现，但需确保逻辑主语清晰。"
   },
   "speaking": {
     "part": "Part 1",
-    "topic": "Daily Routine",
+    "topic": "Friends",
     "questions": [
-      "When do you usually get up?",
-      "What part of the day do you like most?",
-      "Has your routine changed much recently?",
-      "What would you like to change about your routine?"
+      "Do you prefer spending time with friends or alone?",
+      "What do you usually do with your friends?",
+      "Do you think friends should have similar personalities?",
+      "How do you make new friends?"
     ],
-    "sampleAnswer": "I'm admittedly not a morning person, so I typically drag myself out of bed around 7:30. My favorite part of the day is undeniably the evening, when I can finally unwind after a long day and devote time to reading or pursuing personal projects. My routine has shifted considerably in recent months—I used to commute to an office, but now I work remotely, which has given me more flexibility but also blurred the boundaries between work and leisure. If I could change one thing, I would wake up earlier to exercise; I know it would boost my energy levels, but breaking the habit of late nights has proven challenging.",
+    "sampleAnswer": "I value both solitude and companionship, but I lean towards spending quality time with close friends—it's invigorating to share ideas and laughter with people who truly understand me. When we meet, we often grab coffee, explore new restaurants, or simply hang out at someone's place playing board games. While similar personalities can make friendships effortless, I actually appreciate having friends with diverse temperaments and interests—they challenge my perspectives and introduce me to new experiences. Making new friends as an adult is admittedly trickier than in school, but I find that joining clubs, attending workshops, and being open to conversations with strangers all help expand my social circle organically.",
     "keywords": [
-      "drag myself",
-      "undeniably",
-      "unwind",
-      "blurred",
-      "boost"
+      "solitude",
+      "invigorating",
+      "diverse temperaments",
+      "organically",
+      "social circle"
     ],
-    "tips": "描述日常时使用频率副词，体现自然流畅。"
+    "tips": "谈论人际关系时使用情感词汇，体现深度。"
   },
   "news": [
     {
-      "title": "CMG releases top 10 international news stories of 2026",
-      "description": "China Media Group (CMG) on Monday released the top 10 international news stories of 2026.",
-      "link": "https://news.cgtn.com/news/2026-12-28/CMG-releases-top-10-international-news-stories-of-2026-1TeNqq9Va9y/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China urges US to immediately stop its military operation against Cuba",
+      "description": "A Chinese Foreign Ministry spokesperson on Tuesday urged the United States to immediately stop its military operation against Cuba.",
+      "link": "https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Chinese premier calls for continuous close collaboration with Thailand",
-      "description": "Chinese Premier Li Qiang on Monday said China has always regarded Thailand as an important priority in its neighborhood diplomacy, and is willing to enhance communication and dialogue with Thailand an",
-      "link": "https://news.cgtn.com/news/2026-12-28/Chinese-premier-calls-for-continuous-close-collaboration-with-Thailand-1TfrCpJzZvO/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Plane crash in Nigeria kills 4",
+      "description": "A plane crash near an airport in southeastern Nigeria, killed four people and left one injured, aviation officials said on Tuesday.",
+      "link": "https://newsaf.cgtn.com/news/2026-12-29/Plane-crash-in-Nigeria-kills-4-1TgTACrwVDW/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Japan, South Korea, Europe push back against US chip export controls",
-      "description": "Japan, South Korea and the European Union have voiced concerns over recent US legislation tightening semiconductor export controls on China, warning that its provisions could undermine their policy au",
-      "link": "https://news.cgtn.com/news/2026-12-26/Japan-South-Korea-Europe-push-back-against-US-chip-export-controls-1Tc42Gf2sE0/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "El Niño-linked rains leave 101 dead, affect over 372,000 in Ecuador",
+      "description": "El Niño-linked rains leave 101 dead, affect over 372,000 in Ecuador",
+      "link": "https://news.cgtn.com/news/2026-12-28/El-Ni-o-linked-rains-leave-101-dead-affect-over-372-000-in-Ecuador-1TeChZqqcP6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-      "description": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its ",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+      "description": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for d",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-      "description": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
-      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "description": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "description": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+      "description": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "description": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "description": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 6,
-    "grammarIndex": 14,
-    "speakingIndex": 21,
+    "wordIndex": 7,
+    "grammarIndex": 15,
+    "speakingIndex": 22,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 6,
+    "wordPriorityPosition": 7,
     "wordPriorityTotal": 18
   }
 }
