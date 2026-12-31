@@ -1,83 +1,73 @@
 {
-  "date": "2026-12-30",
-  "weekday": "Wednesday",
-  "generatedAt": "2026-12-30T05:11:55.230Z",
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "generatedAt": "2026-12-31T05:14:51.728Z",
   "word": {
-    "word": "alleviate",
-    "phonetic": "/əˈliːvieɪt/",
-    "partOfSpeech": "v.",
-    "definition": "减轻；缓解",
-    "example": "The new policy aims to alleviate poverty in rural areas.",
-    "exampleTranslation": "新政策旨在缓解农村地区的贫困问题。",
-    "ieltsLevel": "7",
+    "word": "compromise",
+    "phonetic": "/ˈkɒmprəmaɪz/",
+    "partOfSpeech": "v./n.",
+    "definition": "妥协；折中；损害",
+    "example": "Both parties reached a compromise after lengthy negotiations.",
+    "exampleTranslation": "经过漫长的谈判，双方达成了妥协。",
+    "ieltsLevel": "6",
     "priority": "high",
     "movieQuote": {
-      "quote": "This medicine will alleviate the pain.",
-      "movie": "Patch Adams",
-      "year": 1998,
-      "character": "Patch Adams"
+      "quote": "We don't compromise on safety.",
+      "movie": "Sully",
+      "year": 2016,
+      "character": "Chesley Sullenberger"
     },
-    "youglish": "https://youglish.com/getbyword?q=alleviate"
+    "youglish": "https://youglish.com/getbyword?q=compromise"
   },
   "grammar": {
-    "title": "独立主格结构",
-    "category": "特殊句式",
-    "explanation": "独立主格结构由名词/代词 + 分词/形容词/副词/不定式/介词短语构成，其逻辑主语与主句主语不同，作状语表伴随、原因、条件等。",
-    "structure": "名词 + 分词/形容词, 主句",
+    "title": "间接引语",
+    "category": "引语",
+    "explanation": "间接引语转述他人话语时，需注意时态呼应（主句过去时，从句时态前移）、人称变化、时间地点状语变化。",
+    "structure": "主语 + said/told + (that) + 宾语从句",
     "examples": [
       {
-        "sentence": "Weather permitting, we will go hiking tomorrow.",
-        "translation": "天气允许的话，我们明天去远足。",
-        "note": "名词+现在分词"
-      },
-      {
-        "sentence": "The work finished, we went home happily.",
-        "translation": "工作完成了，我们高兴地回家了。",
-        "note": "名词+过去分词"
+        "sentence": "He said, \"I am tired.\" → He said (that) he was tired.",
+        "translation": "他说：「我累了。」→ 他说他累了。",
+        "note": "时态前移"
       }
     ],
-    "ieltsTip": "雅思写作中独立主格结构是高级句式的体现，但需确保逻辑主语清晰。"
+    "ieltsTip": "雅思听力中常出现间接引语转述，注意时态和人称的变化。"
   },
   "speaking": {
-    "part": "Part 1",
-    "topic": "Friends",
-    "questions": [
-      "Do you prefer spending time with friends or alone?",
-      "What do you usually do with your friends?",
-      "Do you think friends should have similar personalities?",
-      "How do you make new friends?"
-    ],
-    "sampleAnswer": "I value both solitude and companionship, but I lean towards spending quality time with close friends—it's invigorating to share ideas and laughter with people who truly understand me. When we meet, we often grab coffee, explore new restaurants, or simply hang out at someone's place playing board games. While similar personalities can make friendships effortless, I actually appreciate having friends with diverse temperaments and interests—they challenge my perspectives and introduce me to new experiences. Making new friends as an adult is admittedly trickier than in school, but I find that joining clubs, attending workshops, and being open to conversations with strangers all help expand my social circle organically.",
+    "part": "Part 2",
+    "topic": "Describe a useful invention",
+    "cueCard": "Describe an invention that has changed how people live. You should say: what it is / how it works / who uses it / and explain why it is important.",
+    "sampleAnswer": "I'd like to talk about the smartphone, arguably the most transformative invention of the 21st century. Essentially a pocket-sized computer, it combines communication, computing, photography, navigation, and countless other functions through a touch-sensitive screen and internet connectivity. Virtually everyone—from young children to the elderly—now relies on smartphones for daily tasks ranging from messaging friends to managing finances. The importance of this invention cannot be overstated: it has democratized access to information, revolutionized industries from transportation to healthcare, and connected billions of people across the globe. However, this ubiquity comes with consequences—smartphones have also contributed to shortened attention spans, digital addiction, and the erosion of face-to-face interaction. Like any powerful tool, the smartphone's impact depends entirely on how thoughtfully we choose to use it.",
     "keywords": [
-      "solitude",
-      "invigorating",
-      "diverse temperaments",
-      "organically",
-      "social circle"
+      "transformative",
+      "democratized",
+      "revolutionized",
+      "ubiquity",
+      "erosion"
     ],
-    "tips": "谈论人际关系时使用情感词汇，体现深度。"
+    "tips": "描述发明时既谈优点也谈缺点，体现思辨能力。"
   },
   "news": [
     {
-      "title": "China urges US to immediately stop its military operation against Cuba",
-      "description": "A Chinese Foreign Ministry spokesperson on Tuesday urged the United States to immediately stop its military operation against Cuba.",
-      "link": "https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
+      "description": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
+      "link": "https://news.cgtn.com/news/2026-12-30/news-1TiMUB7SIms/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Plane crash in Nigeria kills 4",
-      "description": "A plane crash near an airport in southeastern Nigeria, killed four people and left one injured, aviation officials said on Tuesday.",
-      "link": "https://newsaf.cgtn.com/news/2026-12-29/Plane-crash-in-Nigeria-kills-4-1TgTACrwVDW/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Within The Turning Tide EP3: Reshaping Chinese Manufacturing",
+      "description": "China's manufacturing sector is using motorsport to drive R&amp;D through racing. Mass-produced cars can serve as a foundation for gathering extensive data in order to refine the latest product design",
+      "link": "https://news.cgtn.com/news/2026-12-30/Within-The-Turning-Tide-EP3-Reshaping-Chinese-Manufacturing-1TgW3cD3d96/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "El Niño-linked rains leave 101 dead, affect over 372,000 in Ecuador",
-      "description": "El Niño-linked rains leave 101 dead, affect over 372,000 in Ecuador",
-      "link": "https://news.cgtn.com/news/2026-12-28/El-Ni-o-linked-rains-leave-101-dead-affect-over-372-000-in-Ecuador-1TeChZqqcP6/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Cuban president rejects dialogue under coercion",
+      "description": "Cuban President Miguel Diaz-Canel on Monday denied that Cuba had sought dialogue with the United States following US military strikes on the island, saying his country would not engage in dialogue und",
+      "link": "https://news.cgtn.com/news/2026-12-29/Cuban-president-rejects-dialogue-under-coercion-1TgdlaC2OXu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -107,49 +97,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-      "description": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for d",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-      "description": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+      "description": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-      "description": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "description": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Cuba backlash puts distance between US and European allies",
-      "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -159,16 +149,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 7,
-    "grammarIndex": 15,
-    "speakingIndex": 22,
+    "wordIndex": 8,
+    "grammarIndex": 16,
+    "speakingIndex": 23,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 7,
+    "wordPriorityPosition": 8,
     "wordPriorityTotal": 18
   }
 }
