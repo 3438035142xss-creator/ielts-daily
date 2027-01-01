@@ -1,73 +1,78 @@
 {
-  "date": "2026-12-31",
-  "weekday": "Thursday",
-  "generatedAt": "2026-12-31T05:14:51.728Z",
+  "date": "2027-01-01",
+  "weekday": "Friday",
+  "generatedAt": "2027-01-01T05:38:51.661Z",
   "word": {
-    "word": "compromise",
-    "phonetic": "/ˈkɒmprəmaɪz/",
-    "partOfSpeech": "v./n.",
-    "definition": "妥协；折中；损害",
-    "example": "Both parties reached a compromise after lengthy negotiations.",
-    "exampleTranslation": "经过漫长的谈判，双方达成了妥协。",
-    "ieltsLevel": "6",
+    "word": "discrepancy",
+    "phonetic": "/dɪsˈkrepənsi/",
+    "partOfSpeech": "n.",
+    "definition": "差异；不一致",
+    "example": "There was a discrepancy between the official report and eyewitness accounts.",
+    "exampleTranslation": "官方报告与目击者陈述之间存在差异。",
+    "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "We don't compromise on safety.",
-      "movie": "Sully",
-      "year": 2016,
-      "character": "Chesley Sullenberger"
+      "quote": "There's a discrepancy in the financial records.",
+      "movie": "The Big Short",
+      "year": 2015,
+      "character": "Michael Burry"
     },
-    "youglish": "https://youglish.com/getbyword?q=compromise"
+    "youglish": "https://youglish.com/getbyword?q=discrepancy"
   },
   "grammar": {
-    "title": "间接引语",
-    "category": "引语",
-    "explanation": "间接引语转述他人话语时，需注意时态呼应（主句过去时，从句时态前移）、人称变化、时间地点状语变化。",
-    "structure": "主语 + said/told + (that) + 宾语从句",
+    "title": "It作形式主语/宾语",
+    "category": "特殊句式",
+    "explanation": "当真正的主语或宾语较长（如不定式短语、动名词短语、主语从句）时，用it作形式主语或形式宾语，避免头重脚轻。",
+    "structure": "It + be + adj. + to do/that从句; 主语 + v. + it + adj. + to do",
     "examples": [
       {
-        "sentence": "He said, \"I am tired.\" → He said (that) he was tired.",
-        "translation": "他说：「我累了。」→ 他说他累了。",
-        "note": "时态前移"
+        "sentence": "It is essential to maintain a healthy work-life balance.",
+        "translation": "保持健康的工作生活平衡是必要的。",
+        "note": "形式主语"
+      },
+      {
+        "sentence": "I find it difficult to concentrate in noisy environments.",
+        "translation": "我发现自己在嘈杂环境中很难集中注意力。",
+        "note": "形式宾语"
       }
     ],
-    "ieltsTip": "雅思听力中常出现间接引语转述，注意时态和人称的变化。"
+    "ieltsTip": "雅思写作中it作形式主语是常见的高级句式，能让句子更平衡。"
   },
   "speaking": {
     "part": "Part 2",
-    "topic": "Describe a useful invention",
-    "cueCard": "Describe an invention that has changed how people live. You should say: what it is / how it works / who uses it / and explain why it is important.",
-    "sampleAnswer": "I'd like to talk about the smartphone, arguably the most transformative invention of the 21st century. Essentially a pocket-sized computer, it combines communication, computing, photography, navigation, and countless other functions through a touch-sensitive screen and internet connectivity. Virtually everyone—from young children to the elderly—now relies on smartphones for daily tasks ranging from messaging friends to managing finances. The importance of this invention cannot be overstated: it has democratized access to information, revolutionized industries from transportation to healthcare, and connected billions of people across the globe. However, this ubiquity comes with consequences—smartphones have also contributed to shortened attention spans, digital addiction, and the erosion of face-to-face interaction. Like any powerful tool, the smartphone's impact depends entirely on how thoughtfully we choose to use it.",
+    "topic": "Describe a goal you achieved",
+    "cueCard": "Describe a goal you set and worked hard to achieve. You should say: what the goal was / why you set it / how you achieved it / and explain how you felt when you achieved it.",
+    "sampleAnswer": "A goal that required tremendous effort was running a half marathon, which I set my sights on two years ago after years of being decidedly unfit. I chose this goal because I wanted to prove to myself that I could commit to something demanding and see it through. The training spanned six months, during which I gradually increased my weekly mileage, joined a running club for accountability, and overhauled my diet to support my physical exertion. There were moments of doubt, especially during cold winter mornings when the temptation to skip training was overwhelming. When I finally crossed the finish line, the sense of accomplishment was indescribable—part exhilaration, part relief, and a profound realization that discipline and perseverance can transform seemingly impossible aspirations into reality.",
     "keywords": [
-      "transformative",
-      "democratized",
-      "revolutionized",
-      "ubiquity",
-      "erosion"
+      "decidedly",
+      "accountability",
+      "overhauled",
+      "indescribable",
+      "perseverance"
     ],
-    "tips": "描述发明时既谈优点也谈缺点，体现思辨能力。"
+    "tips": "描述目标时强调努力过程，体现意志力。"
   },
   "news": [
     {
-      "title": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
-      "description": "M5.8 quake hits Chile-Argentina Border Region: GFZ",
-      "link": "https://news.cgtn.com/news/2026-12-30/news-1TiMUB7SIms/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Don't Trust Your Eyes | Creators in the Making",
+      "description": "One computer. 36 hours. What kind of story could you tell? At an AI filmmaking hackathon, young creators draw inspiration from Chinese history and traditional culture to bring their ideas to life.",
+      "link": "https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Within The Turning Tide EP3: Reshaping Chinese Manufacturing",
-      "description": "China's manufacturing sector is using motorsport to drive R&amp;D through racing. Mass-produced cars can serve as a foundation for gathering extensive data in order to refine the latest product design",
-      "link": "https://news.cgtn.com/news/2026-12-30/Within-The-Turning-Tide-EP3-Reshaping-Chinese-Manufacturing-1TgW3cD3d96/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Houthis say 35 dead in Saudi airstrikes on Yemen's Red Sea port city",
+      "description": "Death toll from Monday's Saudi airstrikes on the Red Sea port city of Mocha in Yemen's southwestern province of Taiz had risen to 35, with 12 others wounded, the Houthi-run health department announced",
+      "link": "https://news.cgtn.com/news/2026-12-30/Houthis-say-35-dead-in-Saudi-airstrikes-on-Yemen-s-Red-Sea-port-city--1ThWYxNTgAg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Cuban president rejects dialogue under coercion",
-      "description": "Cuban President Miguel Diaz-Canel on Monday denied that Cuba had sought dialogue with the United States following US military strikes on the island, saying his country would not engage in dialogue und",
-      "link": "https://news.cgtn.com/news/2026-12-29/Cuban-president-rejects-dialogue-under-coercion-1TgdlaC2OXu/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China urges US to immediately stop its military operation against Cuba",
+      "description": "A Chinese Foreign Ministry spokesperson on Tuesday urged the United States to immediately stop its military operation against Cuba.",
+      "link": "https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -97,49 +102,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-      "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "description": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "description": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "description": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "description": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "description": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -149,16 +154,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 8,
-    "grammarIndex": 16,
-    "speakingIndex": 23,
+    "wordIndex": 9,
+    "grammarIndex": 17,
+    "speakingIndex": 24,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 8,
+    "wordPriorityPosition": 9,
     "wordPriorityTotal": 18
   }
 }
