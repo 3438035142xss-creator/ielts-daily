@@ -1,78 +1,83 @@
 {
-  "date": "2027-01-01",
-  "weekday": "Friday",
-  "generatedAt": "2027-01-01T05:38:51.661Z",
+  "date": "2027-01-02",
+  "weekday": "Saturday",
+  "generatedAt": "2027-01-02T05:01:29.130Z",
   "word": {
-    "word": "discrepancy",
-    "phonetic": "/dɪsˈkrepənsi/",
-    "partOfSpeech": "n.",
-    "definition": "差异；不一致",
-    "example": "There was a discrepancy between the official report and eyewitness accounts.",
-    "exampleTranslation": "官方报告与目击者陈述之间存在差异。",
+    "word": "fluctuate",
+    "phonetic": "/ˈflʌktʃueɪt/",
+    "partOfSpeech": "v.",
+    "definition": "波动；起伏",
+    "example": "Oil prices fluctuated wildly throughout the year.",
+    "exampleTranslation": "全年油价波动剧烈。",
     "ieltsLevel": "7",
     "priority": "high",
     "movieQuote": {
-      "quote": "There's a discrepancy in the financial records.",
-      "movie": "The Big Short",
-      "year": 2015,
-      "character": "Michael Burry"
+      "quote": "The markets fluctuate, but the principle remains.",
+      "movie": "The Wolf of Wall Street",
+      "year": 2013,
+      "character": "Jordan Belfort"
     },
-    "youglish": "https://youglish.com/getbyword?q=discrepancy"
+    "youglish": "https://youglish.com/getbyword?q=fluctuate"
   },
   "grammar": {
-    "title": "It作形式主语/宾语",
-    "category": "特殊句式",
-    "explanation": "当真正的主语或宾语较长（如不定式短语、动名词短语、主语从句）时，用it作形式主语或形式宾语，避免头重脚轻。",
-    "structure": "It + be + adj. + to do/that从句; 主语 + v. + it + adj. + to do",
+    "title": "同位语",
+    "category": "句法",
+    "explanation": "同位语是对前面名词的补充说明，可以是名词、代词、动名词、不定式、从句等。同位语从句常用that引导。",
+    "structure": "名词 + 同位成分（名词/that从句）",
     "examples": [
       {
-        "sentence": "It is essential to maintain a healthy work-life balance.",
-        "translation": "保持健康的工作生活平衡是必要的。",
-        "note": "形式主语"
+        "sentence": "Beijing, the capital of China, is a bustling metropolis.",
+        "translation": "北京，中国的首都，是个繁华的大都市。",
+        "note": "名词作同位语"
       },
       {
-        "sentence": "I find it difficult to concentrate in noisy environments.",
-        "translation": "我发现自己在嘈杂环境中很难集中注意力。",
-        "note": "形式宾语"
+        "sentence": "The news that our team won the championship spread quickly.",
+        "translation": "我们队夺冠的消息传得很快。",
+        "note": "同位语从句"
       }
     ],
-    "ieltsTip": "雅思写作中it作形式主语是常见的高级句式，能让句子更平衡。"
+    "ieltsTip": "雅思阅读中同位语常用来解释生词或专有名词，识别同位语有助于猜词。"
   },
   "speaking": {
-    "part": "Part 2",
-    "topic": "Describe a goal you achieved",
-    "cueCard": "Describe a goal you set and worked hard to achieve. You should say: what the goal was / why you set it / how you achieved it / and explain how you felt when you achieved it.",
-    "sampleAnswer": "A goal that required tremendous effort was running a half marathon, which I set my sights on two years ago after years of being decidedly unfit. I chose this goal because I wanted to prove to myself that I could commit to something demanding and see it through. The training spanned six months, during which I gradually increased my weekly mileage, joined a running club for accountability, and overhauled my diet to support my physical exertion. There were moments of doubt, especially during cold winter mornings when the temptation to skip training was overwhelming. When I finally crossed the finish line, the sense of accomplishment was indescribable—part exhilaration, part relief, and a profound realization that discipline and perseverance can transform seemingly impossible aspirations into reality.",
-    "keywords": [
-      "decidedly",
-      "accountability",
-      "overhauled",
-      "indescribable",
-      "perseverance"
+    "part": "Part 3",
+    "topic": "Media",
+    "questions": [
+      "How has the media changed in recent years?",
+      "Do you trust the news media?",
+      "What responsibilities do journalists have?",
+      "How does social media influence public opinion?"
     ],
-    "tips": "描述目标时强调努力过程，体现意志力。"
+    "sampleAnswer": "The media landscape has been radically reshaped by digitalization, with traditional outlets losing ground to social platforms and independent content creators. Trust in mainstream media has declined in many countries, partly due to sensationalism, political bias, and the proliferation of misinformation that exploits social media algorithms. Journalists bear profound responsibilities: to verify facts rigorously, present multiple perspectives, and hold power to account—all while navigating commercial pressures and tight deadlines. Social media's influence on public opinion is profound but double-edged: it democratizes information sharing and gives voice to marginalized groups, yet it also creates echo chambers that reinforce existing beliefs and amplifies emotionally charged content at the expense of nuanced discussion. Cultivating media literacy has never been more essential.",
+    "keywords": [
+      "radically",
+      "sensationalism",
+      "proliferation",
+      "echo chambers",
+      "media literacy"
+    ],
+    "tips": "媒体话题常用变化和影响分析。"
   },
   "news": [
     {
-      "title": "Don't Trust Your Eyes | Creators in the Making",
-      "description": "One computer. 36 hours. What kind of story could you tell? At an AI filmmaking hackathon, young creators draw inspiration from Chinese history and traditional culture to bring their ideas to life.",
-      "link": "https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Cubans recall the predawn US airstrike on the port area in Havana",
+      "description": "Cubans recall the predawn US airstrike on the port area in Havana",
+      "link": "https://newsus.cgtn.com/news/2026-12-31/Cubans-recall-the-predawn-US-airstrike-on-the-port-area-in-Havana-1Tjmho6r5pm/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "Houthis say 35 dead in Saudi airstrikes on Yemen's Red Sea port city",
-      "description": "Death toll from Monday's Saudi airstrikes on the Red Sea port city of Mocha in Yemen's southwestern province of Taiz had risen to 35, with 12 others wounded, the Houthi-run health department announced",
-      "link": "https://news.cgtn.com/news/2026-12-30/Houthis-say-35-dead-in-Saudi-airstrikes-on-Yemen-s-Red-Sea-port-city--1ThWYxNTgAg/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "China voices opposition to US vehicle security act, vows response",
+      "description": "China's Ministry of Commerce (MOFCOM) on Friday voiced firm opposition as US President Donald Trump signed the Connected Vehicle Security Act of 2026 into law, stating that countermeasures will be unv",
+      "link": "https://news.cgtn.com/news/2027-01-01/China-voices-opposition-to-US-vehicle-security-act-vows-response-1TlAyNxIxmo/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
     },
     {
-      "title": "China urges US to immediately stop its military operation against Cuba",
-      "description": "A Chinese Foreign Ministry spokesperson on Tuesday urged the United States to immediately stop its military operation against Cuba.",
-      "link": "https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
+      "title": "Over 100 international law experts say attack on Cuba is unlawful",
+      "description": "More than 100 U.S.-based international law experts signed an open letter on Tuesday, Dec. 29, declaring the United States’ military attack on Cuba “manifestly unlawful”.",
+      "link": "https://newsus.cgtn.com/news/2026-12-31/Over-100-international-law-experts-say-attack-on-Cuba-is-unlawful-1TjrPBgCul2/p.html?UTM_Source=cgtn&amp;UTM_Medium=rss&amp;UTM_Campaign=World",
       "source": "CGTN - World",
       "language": "en",
       "category": "中国英文媒体"
@@ -102,49 +107,49 @@
       "category": "中文媒体"
     },
     {
-      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-      "description": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "description": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "description": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "description": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-      "description": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride.",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
       "source": "NYT - World",
       "language": "en",
       "category": "国际综合"
     },
     {
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&amp;at_campaign=rss",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss",
       "source": "BBC News - World",
       "language": "en",
       "category": "英文外刊"
@@ -154,16 +159,16 @@
     "totalWords": 32,
     "totalGrammar": 30,
     "totalSpeaking": 29,
-    "wordIndex": 9,
-    "grammarIndex": 17,
-    "speakingIndex": 24,
+    "wordIndex": 10,
+    "grammarIndex": 18,
+    "speakingIndex": 25,
     "priorityCounts": {
       "high": 18,
       "medium": 11,
       "low": 3
     },
     "wordPriority": "high",
-    "wordPriorityPosition": 9,
+    "wordPriorityPosition": 10,
     "wordPriorityTotal": 18
   }
 }
